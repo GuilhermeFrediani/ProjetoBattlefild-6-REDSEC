@@ -1,0 +1,57 @@
+50 MW LASER AZUL — (20) PONTOS
+==============================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um ponto laser azul brilhante. Melhora a precisão ao mirar (ADS)
+em movimento e melhora o hip-fire inicial."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O 50 MW Laser Azul é o bocal intermediário de trilho superior de dupla função,
+projetado para dar versatilidade em combate móvel:
+
+2.1. PRECISÃO HÍBRIDA (ADS em Movimento + Hip-fire Inicial)
+     Este laser atua em duas frentes de jogabilidade:
+     — Reduz a dispersão ociosa e o tremor da arma quando você atira se movimentando sob ADS.
+     — Garante que os primeiros 2 a 3 tiros disparados da cintura (hip-fire) saiam muito
+       mais centralizados e precisos.
+
+2.2. VISIBILIDADE INTERMEDIÁRIA ⚠️ RISCO TÁTICO
+     O laser azul é visível para os inimigos, projetando um ponto nítido de luz azul nas superfícies.
+     — No entanto, em comparação com os lasers verdes de alta potência (50 MW), a luz azul é
+       menos chamativa no ar, sendo um pouco mais discreta em ambientes abertos e iluminados.
+     — Ainda assim, pode denunciar sua aproximação em corredores ou portas escuras.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Tempo de Entrada em ADS: Sem alterações
+— Recuo Vertical/Horizontal: Sem alterações
+— Velocidade do Projétil: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds equilibradas que alternam constantemente entre tiro no quadril (CQB) e mira tática (ADS)
+✔ Jogadores agressivos que utilizam a técnica de "strafe" lateral nas trocas de tiros
+✔ Excelente complemento para fuzis versáteis
+
+✘ Não recomendado se você joga exclusivamente de forma furtiva
+✘ Se seu foco for 100% no hip-fire, o Laser Verde 50 MW é mais benéfico
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS SUPERIORES (LAZERS)
+---------------------------------------------------------
+   Laser                         | Custo | Foco Estatístico      | Visível ao Inimigo | Feixe Projetado
+   ------------------------------|-------|-----------------------|--------------------|-----------------
+   Laser Vermelho                | 10 pt | Hip-fire (Básico)     | ✘ Não              | Inexistente (Invisível)
+   5 MW Laser Verde              | 10 pt | Hip-fire (Médio)      | ✔ Sim              | Muito Fraco
+   50 MW Laser Verde             | 20 pt | Hip-fire (Alto)       | ✔ Sim              | Moderado
+   50 MW Lazer Violeta           | 10 pt | ADS em Movimento (Méd)| ✘ Não              | Inexistente (Invisível)
+   50 MW Laser Azul              | 20 pt | ADS/Hip em Movimento  | ✔ Sim              | Moderado
+   120 MW Laser Azul             | 30 pt | ADS em Movimento (Alto)| ✔ Sim              | Muito Forte

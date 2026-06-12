@@ -1,0 +1,87 @@
+M250 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+=========================================================
+Pasta: Classes de Armas › ML › M250 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 30 (Curta Distância)
+     — Exige exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 20 (Piso Mínimo)
+     — O dano decai progressivamente para 20 em longas distâncias.
+     — Garante letalidade em exatamente 5 tiros no peito (5 BTK) em combates distantes sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 30 x 1,34 = 40,2 de dano por tiro na cabeça (efetivamente 40 na prática).
+
+1.4. CAD (Cadência de Disparo): 800 RPM
+     — Cadência rápida de 800 RPM, excelente para sobrecarregar inimigos no alcance médio. Esvazia o carregador padrão de 50 balas em aproximadamente 3,75 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 65 metros
+     — Retém o dano máximo de 30 até 65 metros de distância linear.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 250 metros
+     — Limite da trajetória física da bala.
+
+1.7. VELOCIDADE DO PROJÉTIL: 700 m/s (Física de Bala)
+     — Velocidade balística inicial excelente.
+
+1.8. MULTIPLICADOR COLATERAL: x0,85
+     — Poder de penetração de corpos elevado (retém 85% do dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 280 ms
+     — Entrada de mira de 280 ms, exigindo atitude antecipada em confrontos de curto alcance.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 200 ms
+     — Atraso mecânico de 200 ms ao sair da corrida.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,50
+     — Velocidade de caminhada lateral sob mira retida em 50%.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 50 Projéteis / 2,950 segundos
+     — Carregador de tambor compacto de 50 projéteis.
+     — Recarga tática em 2,950 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 50
+     — Mobilidade padrão para a categoria de suporte tático.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 30
+     — Dispersão ampla, desencorajando o uso de disparo livre de quadril.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 42
+     — Precisão muito sólida.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 50
+     — Controle moderado. Devido à cadência elevada de 800 RPM, a arma exige compensação contínua.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,85° por disparo
+     — Coice vertical pronunciado de 0,85° por tiro devido à cadência.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 56,5° (Padrão Diagonal com Oscilação Forte)
+     — Instabilidade lateral considerável que exige compensação para baixo e para a esquerda.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura tática inimiga por 5,0 segundos ao causar dano.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — A recarga exige sair do modo ADS.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A M250 vem equipada de fábrica com:
+5.1. CANO PADRÃO 406MM — BÁSICO (10 Pontos)
+5.2. CARREGADOR PADRÃO DE 50 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

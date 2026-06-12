@@ -1,0 +1,34 @@
+M2010 ESR — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+===========================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. COMPORTAMENTO DE FERROLHO (BOLT-ACTION)
+     — Apresenta recuo vertical forte de 3,5° por disparo, gerando um coice visual acentuado na tela.
+     — No entanto, por ser uma arma de ferrolho manual, a mira retorna completamente à sua posição original durante o ciclo de animação manual do ferrolho (1,15 segundos).
+     — Dispersão lateral horizontal de 90° ocorre visualmente, mas é redefinida a 0 antes do próximo disparo ser fisicamente possível.
+
+1.2. CONCLUSÃO PRÁTICA
+     O recuo da M2010 ESR é puramente estético e não interfere na precisão dos tiros subsequentes, desde que o atirador aguarde a conclusão do ciclo do ferrolho.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA FUZIL DE PRECISÃO
+--------------------------------------------------------------
+A M2010 ESR é o rifle de precisão de ferrolho padrão por excelência, oferecendo letalidade de 1 tiro no peito a curtas/médias distâncias e estabilidade impecável.
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "AGGRESSIVE QUICK-SCOPE" (Estilo Franco-Atirador Móvel)
+     • Cano: Cano Leve de 24 — 20 pts
+     • Carregador: Carregador Rápido de 8 — 15 pts
+     • Mira: Mira Óptica de Média Distância (4x) — 10 pts
+     — Objetivo: Reduzir tempo de ADS para 400 ms e aumentar capacidade para 8 projéteis, permitindo agressividade em distâncias médias.
+
+3.2. BUILD "FRANCO-ATIRADOR EXTREMO" (Estilo Tradicional / Longa Distância)
+     • Cano: Cano Estendido de 16 — 5 pts
+     • Carregador: Carregador Rápido de 5 — 10 pts
+     • Mira: Luneta de Alta Ampliação (8x/12x) — 15 pts
+     — Objetivo: Elevar a velocidade de projétil para 1062 m/s para eliminar a queda de projétil a distâncias de até 200 metros, com recargas ágeis de 2,480s.

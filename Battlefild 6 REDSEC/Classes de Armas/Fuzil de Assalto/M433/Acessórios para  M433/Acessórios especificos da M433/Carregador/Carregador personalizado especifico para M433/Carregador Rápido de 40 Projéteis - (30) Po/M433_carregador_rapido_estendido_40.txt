@@ -1,0 +1,42 @@
+M433 — CARREGADOR RÁPIDO ESTENDIDO DE 40 PROJÉTEIS (30 PONTOS)
+================================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Carregador › Carregador personalizado especifico para M433 › Carregador Rápido de 40 Projéteis - (30) Po
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido com mag pull para recargas mais rápidas. Aumenta a capacidade à custa de velocidade de saque da arma e velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Carregador Rápido Estendido de 40 Projéteis de 30 pontos é a opção topo de linha da categoria, combinando volume de fogo estendido com ciclos de animação acelerados:
+
+2.1. O ACESSO AO RECURSO HÍBRIDO (Capacity + Speed)
+     — Integra o invólucro alongado de metal pesado para 40 projéteis com as presilhas flexíveis Magpul na base do pente.
+     — Cancela o tempo de recarga prolongado típico de carregadores estendidos através de técnicas rápidas de inserção.
+
+2.2. VELOCIDADE DE RECARGA EXCEPCIONAL ✔
+     — Reduz o tempo de recarga tática para 1,907 segundos (Bônus de -0,477s).
+     — Permite que o operador retorne a disparar as 40 balas em tempo recorde, quebrando o principal ponto fraco das builds de alta capacidade.
+
+2.3. PENALIDADES FÍSICAS DE PESO ✘
+     — Por carregar o peso máximo de metal e munição, o manuseio e a locomoção sofrem restrições:
+       • Tempo de ADS: Sobe para 283 ms (+33 ms), exigindo reações preventivas e pré-mira nas esquinas.
+       • Mobilidade Geral: Cai de 52 para 49 (-3). A velocidade de saque/coldre da arma e a velocidade de corrida tática são reduzidas.
+       • ADS Strafe Speed: A velocidade de caminhada lateral sob mira cai de x0,60 para x0,50.
+
+
+3. ANÁLISE DE COMPORTAMENTO BALÍSTICO
+-------------------------------------
+— Relação de Eficácia: O pente de 40 projéteis estende o tempo de fogo contínuo para 2,89 segundos. Nas trocas contra equipes (squads) ou inimigos com armaduras pesadas de 180 de vida, este acessório oferece a maior estabilidade de combate.
+— Custo de Pontos Pick 100: Custa 30 pontos. Embora seja a melhor opção mecânica de recarga e tamanho, exige sacrifícios financeiros substanciais no loadout global de acessórios da arma.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Acessório essencial para a função de suporte principal do esquadrão, focado em fogo de supressão e sustentação em trocas de tiro a média distância.
+✔ Recomendado quando o jogador possui acessórios de manuseio ou miras simples de baixo custo no loadout, liberando 30 pontos para o carregador.
+
+✘ Não indicado para builds focadas em mobilidade rápida (Entry Fragger / Rush / Hipfire), onde a velocidade de ADS (283 ms) e o strafe de x0,50 comprometem duelos imediatos a curta distância.

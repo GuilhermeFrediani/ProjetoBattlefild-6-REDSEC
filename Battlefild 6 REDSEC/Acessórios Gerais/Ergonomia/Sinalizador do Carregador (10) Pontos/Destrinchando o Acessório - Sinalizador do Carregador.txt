@@ -1,0 +1,59 @@
+SINALIZADOR DO CARREGADOR — (10) PONTOS
+========================================
+Pasta: Acessórios Gerais › Ergonomia
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Funil alargador (magwell flare) integrado no bocal de inserção. Acelera significativamente
+a velocidade de inserção do carregador, reduzindo o tempo de recarga (reload speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Sinalizador do Carregador (Magwell Flare) de 10 pontos é o principal modificador
+de velocidade de recarga da categoria de ergonomia:
+
+2.1. ACELERAÇÃO DA RECARGA (Reload Speed Reduction) ✔
+     O funil alargador facilita a entrada e o encaixe do carregador na arma, permitindo
+     uma inserção mais rápida e intuitiva pelo operador:
+     — Reduz diretamente o tempo total de animação de recarga (tanto recarga tática com balas
+       no pente quanto recarga completa vazia).
+     — Aumenta drasticamente sua segurança em combates prolongados contra múltiplos inimigos,
+       reduzindo a janela onde você fica vulnerável e desarmado.
+     — A escolha ideal para compensar o tempo lento de recarga de carregadores estendidos pesados
+       (como os pentes de 36 ou 40 projéteis).
+
+2.2. COMPARATIVO DE CUSTO-BENEFÍCIO (10 Pontos)
+     Custando 10 pontos, é um acessório de alto impacto para builds de ritmo acelerado e constante,
+     fornecendo uma das melhores melhorias de conforto de uso no Pick 100.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Capacidade do Carregador: Sem alterações
+— Recuo Vertical/Horizontal: Sem alterações
+— Tempo de Entrada em ADS: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Armas com tempo de recarga base lento ou em builds que utilizam carregadores de alta capacidade
+✔ Estilos de jogo agressivos ("Run & Gun") com tiroteios constantes onde recarregar rápido salva vidas
+✔ Para contra-atacar squads que coordenam avanços táticos nos momentos de recarga do oponente
+
+✘ Não recomendado se você joga de forma estática e segura com apoio de equipe
+✘ Não substitui modificadores de precisão ou estabilidade física da arma
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE ERGONOMA
+------------------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto ADS/Hip
+   --------------------------------|-------|-----------------------------|------------------------|----------------
+   Amortecedor de Reposição        |  5 pt | ↓ Recuo Visual (Weapon Shake)| Melhor rastreamento    | Neutro
+   Cobertura de Trilho             |  5 pt | ↑ Estabilidade do Manuseio  | Estabilização geral    | Neutro
+   Captura de Carregador Melhorado |  5 pt | ↑ Velocidade de Saída       | Transição pós-recarga  | Neutro
+   Sinalizador do Carregador       | 10 pt | ↑ Velocidade de Recarga     | Menor tempo de recarga | Neutro
+   Gatilho de Competição           | 15 pt | ↓ Atraso do Gatilho (Delay) | Disparo inicial rápido | Neutro

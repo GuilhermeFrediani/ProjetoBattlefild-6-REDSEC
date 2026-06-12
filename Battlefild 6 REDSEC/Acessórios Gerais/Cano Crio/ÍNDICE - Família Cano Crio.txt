@@ -1,0 +1,92 @@
+ÍNDICE GERAL — FAMÍLIA: CANO CRIO
+==================================
+Pasta: Acessórios Gerais › Cano Crio
+Última revisão: Patch 1.3.1.5 — 12/06/2026
+
+Total de acessórios documentados: 1
+Sistema de custo: Pick 100 (pontos por acessório equipado)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TABELA COMPARATIVA DE CANO CRIO
+════════════════════════════════════════════════════════════════════════════════════════════════
+ # | Acessório                     | Pts | Foco Estatístico            | Benefício Prático
+---|-------------------------------|-----|-----------------------------|-------------------------------------------
+ 1 | Cano Crio                     | 20  | ↑ Cadência (+5%)            | Redução de calor máxima, permite disparos
+   |                               |     | ↓ Superaquecimento          | prolongados sem overheating, DPS sustentado
+════════════════════════════════════════════════════════════════════════════════════════════════
+
+Legenda:
+  ↑ Melhora / Aumenta    |    ↓ Reduz / Piora    |    = Neutro (sem alteração)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ARMAS COMPATÍVEIS COM CANO CRIO
+═════════════════════════════════
+
+► CARABINAS:
+    → M277 (20pts)
+    → QBZ-192 (20pts)
+
+► FUZIL DE ASSALTO:
+    → NVO-228E (20pts)
+
+► SMT (SUBMETRALHADORAS):
+    → MP5A3 (20pts)
+    → USG-90 (20pts)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GUIA DE ESCOLHA RÁPIDA — QUANDO USAR O CANO CRIO?
+═══════════════════════════════════════════════════
+
+► QUERO SUPRESSÃO PROLONGADA:
+    → Use Cano Crio (20pts) — Permite disparos contínuos sem overheating,
+      ideal para manter pressão em múltiplos alvos ou cobertura de equipe.
+
+► QUERO MAXIMIZAR DPS SUSTENTADO:
+    → Use Cano Crio (20pts) — Aumento de 5% na cadência melhora o TTK
+      em combates prolongados contra múltiplos inimigos.
+
+► QUERO COMBATE CURTO E RÁPIDO:
+    → Prefira canos de mobilidade ou hip-fire — Cano Crio é para sustain,
+      não para burst de dano instantâneo.
+
+► QUERO ENGAGAMENTOS DE MÉDIA-LONGA DISTÂNCIA:
+    → Prefira canos estendidos — Cano Crio não melhora velocidade de projétil
+      ou alcance.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SINERGIAS RECOMENDADAS
+═════════════════════
+
+► COM CANO CRIO, USE:
+    → Empunhaduras de controle (6H64 Vertical, Liga Vertical)
+    → Bocais de supressor (para furtividade durante suppressão)
+    → Carregadores de alta capacidade (40+ projéteis)
+    → Ergonomia de recarga rápida
+
+► EVITE COM CANO CRIO:
+    → Acessórios de mobilidade pura (contraditório com suppressão)
+    → Munição de baixa capacidade (limita suppressão)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IMPACTO NO META
+═══════════════
+
+► CANO CRIO NO META ATUAL:
+    → Não substitui canos estendidos para alcance
+    → Complementa builds de suppressão e suporte
+    → Melhora sustain de fogo em combate prolongado
+    → Ideal para operadores que priorizam pressão constante
+
+► CENÁRIOS IDEAIS:
+    → Defesa de objetivos
+    → Suppressão de corredores
+    → Combate contra múltiplos alvos
+    → Operações de suporte de equipe
+
+Fonte: Patch Notes 1.3.1.5 (12/06/2026) + Dados internos REDSEC

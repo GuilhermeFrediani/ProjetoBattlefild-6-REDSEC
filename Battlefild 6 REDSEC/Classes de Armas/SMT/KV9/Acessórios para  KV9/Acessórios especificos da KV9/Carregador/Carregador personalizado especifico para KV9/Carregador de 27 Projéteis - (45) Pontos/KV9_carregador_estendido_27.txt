@@ -1,0 +1,35 @@
+KV9 — CARREGADOR DE 27 PROJÉTEIS (45 PONTOS)
+============================================
+Pasta: Classes de Armas › SMT › KV9 › Acessórios para KV9 › Acessórios especificos da KV9 › Carregador › Carregador personalizado especifico para KV9 › Carregador de 27 Projéteis - (45) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Capacidade máxima com custo extremamente alto:
+
+2.1. CAPACIDADE MÁXIMA ✔
+     — Aumenta para 27 projéteis (+10, ou +58% em relação ao padrão de 17).
+     — Com cadência de 1080 RPM, esvazia em ~1,5 segundos.
+
+2.2. PENALIDADES (mesmas do de 23)
+     — Mobilidade: 68 → 64 (-4)
+     — ADS Strafe Speed: x0,75 → x0,67 (-10,6%)
+     — Sprint-to-Fire: 100 ms → 133 ms (+33 ms)
+
+
+3. ANÁLISE DE COMPORTAMENTO
+----------------------------
+— Oferece a capacidade máxima da KV9, ideal para enfrentar grupos de inimigos sem recarregar.
+— Custo extremamente proibitivo de 45 pontos consome quase metade do loadout Pick 100, exigindo abrir mão de acessórios caros (como miras ou compensadores).
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado apenas para builds focadas exclusivamente em capacidade de fogo contínuo, onde o jogador está disposto a sacrificar outros acessórios.
+✘ Evitar para a maioria das builds, pois o custo é muito alto em comparação com o de 23 projéteis.

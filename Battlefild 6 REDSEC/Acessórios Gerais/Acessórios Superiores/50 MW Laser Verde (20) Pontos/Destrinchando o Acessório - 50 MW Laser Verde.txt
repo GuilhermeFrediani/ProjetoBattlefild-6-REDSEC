@@ -1,0 +1,60 @@
+50 MW LASER VERDE — (20) PONTOS
+===============================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um feixe e ponto laser verde brilhante de alta potência. Melhora significativamente
+a precisão do disparo sem visada (hip-fire)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O 50 MW Laser Verde é a ferramenta máxima para builds dedicadas a Hip-Fire e combate
+agressivo sem visada direta:
+
+2.1. PRECISÃO EXTREMA NO HIP-FIRE (Redução de Cone)
+     Graças à alta potência do diodo de 50 MW, este acessório oferece a maior redução
+     de dispersão inicial do tiro livre disponível no trilho superior:
+     — O cone de dispersão é reduzido drasticamente, permitindo que rajadas inteiras
+       de SMG encontrem o alvo sem precisar mirar (ADS).
+     — Excelente para limpar salas, escadarias e áreas apertadas.
+
+2.2. ALTA VISIBILIDADE DO FEIXE NO AR ⚠️ RISCO SEVERO
+     A potência de 50 MW gera um feixe de luz verde brilhante que corta o ar,
+     sendo facilmente visível em ambientes escuros, internos ou sob névoa.
+     — Inimigos podem traçar a origem do feixe de laser de volta à sua arma antes mesmo
+       de você aparecer no campo de visão.
+     — O ponto projetado em superfícies é extremamente brilhante e visível a longas
+       distâncias.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Precisão ao Mirar (ADS): Neutro (sem bônus de estabilização)
+— Tempo de Entrada em ADS: Sem alterações
+— Recuo Vertical/Horizontal: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds focadas 100% em quadril (Hip-fire Build) para curto alcance (CQB)
+✔ Estilo de jogo ultra-agressivo e de constante movimento (rushers de squad)
+✔ Combinação letal com o Supressor de Curta Distância para otimizar o combate a queima-roupa
+
+✘ Não use se você tem um estilo de jogo cauteloso ou de flanco tático silencioso
+✘ Não recomendado se você joga principalmente em ADS a médias e longas distâncias
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS SUPERIORES (LAZERS)
+---------------------------------------------------------
+   Laser                         | Custo | Foco Estatístico      | Visível ao Inimigo | Feixe Projetado
+   ------------------------------|-------|-----------------------|--------------------|-----------------
+   Laser Vermelho                | 10 pt | Hip-fire (Básico)     | ✘ Não              | Inexistente (Invisível)
+   5 MW Laser Verde              | 10 pt | Hip-fire (Médio)      | ✔ Sim              | Muito Fraco
+   50 MW Laser Verde             | 20 pt | Hip-fire (Alto)       | ✔ Sim              | Moderado
+   50 MW Lazer Violeta           | 10 pt | ADS em Movimento (Méd)| ✘ Não              | Inexistente (Invisível)
+   50 MW Laser Azul              | 20 pt | ADS/Hip em Movimento  | ✔ Sim              | Moderado
+   120 MW Laser Azul             | 30 pt | ADS em Movimento (Alto)| ✔ Sim              | Muito Forte

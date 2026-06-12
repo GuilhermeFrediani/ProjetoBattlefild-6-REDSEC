@@ -1,0 +1,38 @@
+M433 — CARREGADOR ESTENDIDO DE 40 PROJÉTEIS (25 PONTOS)
+=========================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Carregador › Carregador personalizado especifico para M433 › Carregador de 40 Projéteis - (25) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Carregador Estendido de 40 Projéteis de 25 pontos converte o fuzil de assalto M433 em uma ferramenta de supressão contínua, às custas de penalidades severas de peso e manuseio:
+
+2.1. GANHO BALÍSTICO DE SUSTENTAÇÃO
+     — Aumenta a capacidade de munição de 30 para 40 projéteis (+10 balas).
+     — Com dano base de 25, o pente agora possui potencial de fogo contínuo por aproximadamente 2,89 segundos. Permite derrubar múltiplos inimigos em sequência sem recarregar ou suprimir corredores estreitos com eficiência de metralhadora leve.
+
+2.2. PENALIDADES FÍSICAS DE PESO E MANUSEIO ✘
+     — O peso acentuado de 40 cartuchos desloca o centro de gravidade da arma para baixo e para trás:
+       • Tempo de ADS: Aumenta de 250 ms para 283 ms (Atraso severo de +33 ms), equiparando o tempo de resposta da M433 ao de metralhadoras leves (LMGs).
+       • Mobilidade Geral: Cai de 52 para 49 (-3). O saque e coldreamento da arma tornam-se mais lentos, e a velocidade de corrida padrão é reduzida.
+       • ADS Strafe Speed: A velocidade de caminhada lateral sob mira cai de x0,60 para x0,50, tornando o jogador um alvo estático e vulnerável em duelos de movimentação.
+
+
+3. ANÁLISE DE COMPORTAMENTO BALÍSTICO
+-------------------------------------
+— Tempo de Recarga: Permanece em 2,384 segundos. O recuo e tempo de troca de pente não sofrem penalidades adicionais ("debuff de tambor"). O jogador mantém a mesma janela de vulnerabilidade ao recarregar, mas aciona a animação com muito menos frequência devido ao tamanho do pente.
+— Comparativo de Custo: Este acessório custa 25 pontos. Por apenas 5 pontos a mais (30 pts), é possível adquirir a versão Rápida de 40 projéteis, que reduz a recarga para 1,907s mantendo os mesmos debuffs de ADS e Mobilidade. Isso torna este carregador de 25 pontos uma opção secundária se o orçamento permitir a versão Rápida de 30 pontos.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Excelente para jogadores na função de suporte ou defesa de área (Anchor), atuando na cobertura de companheiros e disparando sprays prolongados a média distância.
+✔ Muito forte em confrontos contra esquadrões inteiros no Battle Royale do REDSEC.
+
+✘ Evitar em builds de mobilidade rápida (Entry Fragger / Rush / Close Quarters). Os debuffs de ADS (283 ms) e Strafe (x0,50) prejudicam duelos de proximidade.

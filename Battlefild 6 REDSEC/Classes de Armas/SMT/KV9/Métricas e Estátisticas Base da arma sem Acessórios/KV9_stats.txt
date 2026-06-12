@@ -1,0 +1,87 @@
+KV9 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+==========================================================
+Pasta: Classes de Armas › SMT › KV9 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 25 (Curta Distância)
+     — Dano padrão de 25, garantindo letalidade em exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra inimigos com 100 de vida a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 12 (Piso Mínimo)
+     — O dano decai progressivamente para 12 em longas distâncias.
+     — Aumenta o TTK para 9 tiros para matar (9 BTK) sem acessórios de alcance.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Multiplicador padrão da classe, aplicando 25 x 1,34 = 33,5 de dano por tiro na cabeça (efetivamente 34 na prática).
+
+1.4. CAD (Cadência de Disparo): 1080 RPM
+     — Cadência extremamente rápida (18 disparos por segundo). Oferece um TTK absurdamente curto e mortal a curtíssimo alcance, mas esvazia o pente inicial de 17 projéteis em apenas 0,94 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Limite tridimensional de distância linear onde a arma mantém o dano máximo de 25. A partir de 54 metros, o dano decai gradualmente.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Limite da trajetória física da bala antes que a dispersão aleatória (bloom) atinja o ápice.
+
+1.7. VELOCIDADE DO PROJÉTIL: 348 m/s (Física de Bala)
+     — Velocidade de projétil modesta, característica de submetralhadoras compactas.
+
+1.8. MULTIPLICADOR COLATERAL: x0,57
+     — Capacidade de penetração de corpos baixa (retém 57% do dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 167 ms
+     — Entrada de mira instantânea de 167 ms, perfeita para combate reativo e entrada de salas (room clearing).
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 100 ms
+     — Quebra rápida da animação de corrida para disparo imediato em apenas 100 ms.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,75
+     — Excelente mobilidade lateral de 75% da velocidade padrão ao caminhar mirando.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 17 Projéteis / 2,384 segundos
+     — Capacidade nativa baixíssima de 17 projéteis, sendo a maior fraqueza da arma.
+     — O tempo de recarga tática é de 2,384 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 68
+     — Agilidade geral de ponta da categoria de submetralhadoras.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 47
+     — Dispersão tática de quadril estreita, excelente para combate a curtíssima distância.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 23
+     — Dispersão inicial alta, garantindo que o primeiro tiro seja muito preciso.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 62
+     — Controle nativo elevado (62), tornando a arma muito dócil fisicamente para compensar.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,5° por disparo
+     — Coice vertical baixíssimo de apenas 0,5° por tiro, embora a altíssima cadência (1080 RPM) exija controle ativo.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 57,6° (Padrão S-Curve Esquerda)
+     — Instabilidade lateral média, puxando inicialmente para a esquerda antes de voltar levemente para o centro.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura tática inimiga por 5,0 segundos ao atingir o oponente.
+
+4.2. RECARGA EM MIRA ABERTA: SIM
+     — Permite recarregar sem perder o alvo da mira óptica.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A KV9 vem de fábrica equipada com:
+5.1. CANO DE FÁBRICA — BÁSICO (10 Pontos)
+5.2. CARREGADOR DE 17 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

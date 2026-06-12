@@ -1,0 +1,34 @@
+DRS-AIR — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+=========================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO ASCENDENTE OSCILANTE
+     — Coice vertical de 0,8° por disparo que sobe de forma acentuada devido à natureza da metralhadora leve.
+     — A variação horizontal de 52,0° causa pequenas oscilações para a esquerda e para a direita à medida que o spray se estende.
+     — Devido à cadência moderada de 700 RPM, o padrão é muito previsível e fácil de aprender a compensar manualmente, exercendo pressão constante para baixo na mira.
+
+1.2. CONCLUSÃO PRÁTICA
+     A DRS-AIR exige controle manual ativo, mas recompensa o jogador com ótima estabilidade a médias distâncias. Excelente para fogo de supressão se apoiada ou agachada.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA ML
+------------------------------------------------
+(Mais dados serão documentados conforme a classe ML for detalhada).
+A DRS-AIR destaca-se por ser uma metralhadora leve híbrida, que pode ser configurada com carregadores de 30 projéteis mais rápidos para simular um fuzil de assalto tático ou estendida para supressão máxima.
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "SUPRESÃO MÁXIMA DE FLANCO" (Defensivo / Suporte)
+     • Cano: Cano EXT. Pesado de 20 — 5 pts
+     • Carregador: Carregador de 45 Projéteis — 35 pts
+     • Mira: Holográfica com ampliação — 15 pts
+     — Objetivo: Alcançar 45 projéteis e velocidade balística de 884 m/s. Excelente para manter o fogo sobre rotas de flanco inimigas em distâncias médias/longas.
+
+3.2. BUILD "FLEXIBILIDADE DE ASSALTO" (Ofensivo Móvel)
+     • Cano: Cano Curto de 14.5 — 15 pts
+     • Carregador: Carregador Rápido de 30 Projéteis — 10 pts
+     — Objetivo: Reduzir tempo de ADS para 245 ms e recarga rápida para 2,050s. Ideal para combates onde a movimentação ágil e reativa é necessária.

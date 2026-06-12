@@ -1,0 +1,22 @@
+USG-90 — CANO LEVE DE 264 MM (20 PONTOS)
+=========================================
+Pasta: Classes de Armas › SMT › USG-90 › Acessórios para USG-90 › Acessórios especificos da USG-90 › Cano › Canos personalizado especifico para USG-90 › Cano Leve de 264 MM - (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano aliviado de alta tecnologia projetado para maximizar a mobilidade e velocidade de movimentação em combate próximo."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. MOBILIDADE E STRAFE EXTREMOS ✔
+     — Mobilidade: 68 → 72 (+4)
+     — ADS Strafe Speed: x0,75 → x0,83 (+10,6%)
+     — Tempo de ADS: 167 ms → 155 ms (-12 ms)
+
+
+3. ANÁLISE E USO
+------------------
+✔ Perfeito para builds de run-and-gun ultra agressivas — aumenta agilidade geral e velocidade de strafe significativamente.

@@ -1,0 +1,22 @@
+KTS-100 — CARREGADOR DE 50 PROJÉTEIS (5 PONTOS)
+================================================
+Pasta: Classes de Armas › ML › KTS-100 › Acessórios para  KTS-100 › Acessórios especificos da KTS-100 › Carregador › Carregador personalizado especifico para KTS-100 › Carregador de 50 Projéteis — (5) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador intermediário que equilibra capacidade e agilidade."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. MEIO TERMO
+     — Carregador: 60 → 50 (-10)
+     — Mobilidade: 48 → 50 (+2)
+     — Tempo de Recarga: 3,450 s → 3,100 s (-350 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Um meio-termo conservador para quem quer um pouco mais de mobilidade sem abrir mão de um grande volume de fogo.

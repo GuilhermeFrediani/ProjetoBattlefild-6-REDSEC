@@ -1,0 +1,18 @@
+Destrinchando o Acessório (Teoria e Engenharia Oculta)
+======================================================
+
+1. O que significa a Descrição Oficial?
+---------------------------------------
+"Reduz a intensidade dos brilhos no bocal e esconde totalmente o avistamento no mundo ao disparar. Soldados disparando ainda têm a posição marcada no minimapa."
+
+2. O que os dados reais revelam (A Engenharia Reversa):
+------------------------------------------------------
+• Ocultação de Clarão (Mecânica Visual): Ao eliminar 100% do muzzle flash (clarão de fogo) na tela, você ganha clareza visual completa ao disparar mira aberta em ambientes escuros do REDSEC, evitando que o fogo atrapalhe o rastreamento (tracking) visual do alvo.
+
+• A Queda para 0 m no "Alcance de Disparo 3D": Na interface da arma, equipar este bocal mostra o Alcance de Disparo 3D reduzido de 54 m para 0 m. Isso significa que o avistamento 3D no mundo (aquele ícone/marcador de disparo laranja que normalmente aparece flutuando acima da cabeça de quem atira) é totalmente desativado. Nenhum inimigo verá sua marcação de disparo no espaço 3D, independentemente da distância.
+
+• Sem Furtividade no Minimapa (Radar 2D): O acessório não possui propriedades de supressão acústica. Conforme adverte a descrição oficial, disparar a arma continuará revelando sua posição exata como um ponto vermelho no radar/minimapa 2D dos inimigos que estiverem dentro do raio de detecção padrão da arma.
+
+• A Ilusão do Controle de Recuo: Embora descrições secundárias citem ganho no controle vertical, o acessório NÃO altera as métricas estatísticas de recuo ou a barra de controle da arma. O benefício de estabilização é puramente visual (menos poluição na tela ao atirar), exigindo que a compensação física do coice da arma continue sendo executada manualmente pelo jogador de forma idêntica à arma básica.
+
+• Custo de 10 Pontos: É o bocal de utilidade visual básico. O custo baixo permite manter o orçamento de pontos livre para outros slots, sendo ideal para builds agressivas e econômicas de curto/médio alcance onde a furtividade no radar não é a prioridade.

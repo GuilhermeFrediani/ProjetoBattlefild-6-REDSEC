@@ -1,0 +1,22 @@
+M4A1 — CARREGADOR DE 40 PROJÉTEIS (25 PONTOS)
+================================================
+Pasta: Classes de Armas › Carabinas › M4A1 › Acessórios para  M4A1 › Acessórios especificos da M4A1 › Carregador › Carregador personalizado especifico para M4A1 › Carregador de 40 Projéteis — (25) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido de alta capacidade projetado para combates sustentados."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CAPACIDADE E PENALIDADES
+     — Carregador: 30 → 40 (+10)
+     — Mobilidade: 60 → 55 (-5)
+     — Tempo de Recarga: 2,350 s → 2,650 s (+300 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Ideal para converter a M4A1 para supressão a longa distância.

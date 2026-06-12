@@ -1,0 +1,164 @@
+TR-7 — CANOS PERSONALIZADOS ESPECÍFICOS
+========================================
+
+
+1. CANO CURTO DE 17 — (15) PONTOS
+-----------------------------------
+Descrição oficial: "Cano modificado que melhora a precisão do disparo sem visada e permite uma transição rápida para a mira da arma, mas reduz a velocidade do projétil."
+
+TABELA COMPARATIVA:
+
+     Métrica              | TR-7 Base | + Cano Curto 17 | Impacto
+     ----------------------|-----------|-----------------|----------------------------
+     Disparo sem Visada    | 40        | 47 (+7)         | Hipfire forte como SMG
+     Precisão              | 17        | 17 (igual)      | Sem mudança
+     Controle              | 27        | 27 (igual)      | Sem mudança
+     Mobilidade            | 52        | 52 (igual)      | Sem mudança
+     Vel. do Projétil      | 648 m/s   | ~510 m/s (-21%) | Queda DRÁSTICA de velocidade
+     Recuo                 | 1,2°      | 1,2° (igual)    | Sem mudança
+     Variação              | 47,1°     | 47,1° (igual)   | Sem mudança
+
+ANÁLISE: O Cano Curto transforma a TR-7 em uma pseudo-SMG com dano de AR.
+O hipfire de 47 permite duelos de quadril a 5-10m com eficácia real.
+A penalidade de velocidade (-138 m/s) é severa: a 510 m/s, o projétil
+leva 0,196s para atingir 100m (vs 0,154s com cano padrão). A longa
+distância, o drop de bala é significativamente maior.
+
+Ideal para: ROTA 1 (Rush/CQC). NUNCA use em ROTA 2 ou 3.
+
+
+2. CANO ESTENDIDO DE 20 — (5) PONTOS
+---------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+
+     Métrica              | TR-7 Base  | + Cano Estendido 20 | Impacto
+     ----------------------|------------|---------------------|----------------------------
+     Vel. do Projétil      | 648 m/s    | ▲810 m/s (+25%)     | Maior velocidade do AR
+     Disparo sem Visada    | 40         | 40 (igual)          | Sem mudança
+     Precisão              | 17         | 17 (igual)          | Sem mudança
+     Controle              | 27         | 27 (igual)          | Sem mudança
+     Mobilidade            | 52         | 52 (igual)          | Sem mudança
+     Recuo                 | 1,2°       | 1,2° (igual)        | Sem mudança
+     Variação              | 47,1°      | 47,1° (igual)       | Sem mudança
+
+ANÁLISE: O Cano Estendido coloca a TR-7 em 810 m/s — velocidade de projétil muito alta. A 810 m/s:
+— Tempo para atingir 100m: 0,123s (vs 0,154s padrão)
+— Drop de bala a 54m: significativamente menor
+— Headshots a longa distância: muito mais fáceis
+
+O bônus de velocidade é o MAIS VALIOSO para a TR-7 porque:
+1. O dano de 20 a longa distância já é alto — com mais velocidade,
+   é mais fácil aproveitar esse dano
+2. O recuo de 1,2° limita sprays, mas tiros únicos/bursts a 810 m/s
+   são devastadores
+
+Ideal para: ROTAS 2 e 3 (Médio/Longo). O cano mais versátil da TR-7.
+
+
+3. CANO LEVE (CANELADO) DE 17 — (20) PONTOS
+----------------------------------------------
+Descrição oficial: "Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+
+     Métrica              | TR-7 Base  | + Cano Leve 17 | Impacto
+     ----------------------|------------|----------------|----------------------------
+     Mobilidade            | 52         | 56 (+4)        | Mais agilidade
+     Disparo sem Visada    | 40         | 40 (igual)     | Sem mudança
+     Precisão              | 17         | 17 (igual)     | Sem mudança
+     Controle              | 27         | 27 (igual)     | Sem mudança
+     Vel. do Projétil      | 648 m/s    | 648 m/s (igual)| Sem mudança
+     Recuo                 | 1,2°       | 1,2° (igual)   | Sem mudança
+     Variação              | 47,1°      | 47,1° (igual)  | Sem mudança
+
+ANÁLISE: O Cano Leve custa 5 pontos a mais que o Curto/Estendido e
+oferece apenas +4 de Mobilidade. Na TR-7 com recuo de 1,2°, a
+mobilidade adicional ajuda em strafes durante duelos ADS, mas o
+impacto prático é limitado comparado ao ganho de hipfire (Curto) ou
+velocidade (Estendido) pelo mesmo custo de 15 pts.
+
+Ideal para: Jogadores agressivos que strafeiam muito em ROTA 1.
+Custo-benefício inferior ao Curto e Estendido para a maioria.
+
+
+TR-7 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+================================================
+
+1. CARREGADOR DE 25 PROJÉTEIS — (2) PONTOS
+---------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | TR-7 Base   | + Carregador 25 | Impacto
+     ----------------------|-------------|-----------------|----------------------------
+     Carregador            | 20          | 25 (+5)         | +25% capacidade
+     Mobilidade            | 52          | 48 (-4)         | Penalidade leve
+     Strafe Speed          | x0,60       | x0,54 (-10%)    | Menos esquiva em mira
+     Sprint-to-Fire        | 167 ms      | 200 ms (+33ms)  | Mais lento para atirar
+     Tempo de Recarga      | 2,400s      | 2,400s (igual)  | Sem mudança
+     Recuo                 | 1,2°        | 1,2° (igual)    | Sem mudança
+
+ANÁLISE: Por APENAS 2 pontos, você ganha +5 balas. O custo é o mais
+baixo entre os acessórios da TR-7. As penalidades são idênticas ao
+Carregador de 30 (10 pts) mas com 5 balas a menos — o de 30 é
+matematicamente superior se você tiver os pontos.
+
+Ideal para: Builds com orçamento apertado (ROTA 1). Praticamente obrigatório
+porque 2 pontos é irrelevante e +5 balas é crucial para a TR-7.
+
+
+2. CARREGADOR DE 30 PROJÉTEIS — (10) PONTOS
+----------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | TR-7 Base   | + Carregador 30 | Impacto
+     ----------------------|-------------|-----------------|----------------------------
+     Carregador            | 20          | 30 (+10)        | +50% capacidade
+     Mobilidade            | 52          | 48 (-4)         | Penalidade leve
+     Strafe Speed          | x0,60       | x0,54 (-10%)    | Menos esquiva
+     Sprint-to-Fire        | 167 ms      | 200 ms (+33ms)  | Mais lento
+     Tempo de Recarga      | 2,400s      | 2,400s (igual)  | Sem mudança
+
+ANÁLISE: O Carregador de 30 é o "ponto doce" da TR-7. Com 30 balas a
+720 RPM, você tem 2,5 segundos de spray contínuo (vs 1,67s com 20).
+Isso permite matar 2 inimigos em sequência sem recarregar — algo
+impossível com o carregador padrão de 20.
+
+O custo de 10 pts é justo. As penalidades (-4 mobilidade, -10% strafe,
++33ms sprint) são moderadas e aceitáveis para a maioria das builds.
+
+Ideal para: TODAS as rotas. O carregador de 30 é quase obrigatório
+na TR-7 devido ao carregador base de apenas 20 balas.
+
+
+3. CARREGADOR RÁPIDO DE 25 PROJÉTEIS — (25) PONTOS
+------------------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | TR-7 Base   | + Carregador Rápido 25 | Impacto
+     ----------------------|-------------|------------------------|----------------------------
+     Carregador            | 20          | 25 (+5)                | +25% capacidade
+     Tempo de Recarga      | 2,400s      | 2,124s (-276ms)        | Recarga 11,5% mais rápida
+     Mobilidade            | 52          | 46 (-6)                | Penalidade forte
+     Strafe Speed          | x0,60       | x0,54 (-10%)           | Menos esquiva
+     Sprint-to-Fire        | 167 ms      | 233 ms (+66ms)         | Significativamente mais lento
+
+ANÁLISE: O Carregador Rápido oferece a mesma capacidade do Carregador
+de 25 (2 pts) mas com recarga mais rápida (2,124s vs 2,400s). Porém,
+custa 23 PONTOS A MAIS e tem penalidades mais severas (-6 mobilidade,
++66ms sprint-to-fire). 
+
+A pergunta: vale 23 pts extras por -276ms de recarga?
+— Com o carregador padrão (20 balas): você recarrega a cada 1,67s de
+  spray. Em um minuto de combate, recarrega ~15 vezes = 36s de recarga.
+— Com o Rápido (25 balas): recarrega a cada ~2,1s de spray. Em um
+  minuto, ~12 recargas = 25,5s de recarga.
+→ Economia de ~10,5s por minuto de combate intenso.
+
+Para a maioria dos jogadores, os 23 pts extras são melhor investidos
+em controle de recuo ou mobilidade. A recarga de 2,4s da TR-7 já é
+rápida para um AR.
+
+Ideal para: Apenas para jogadores EXTREMAMENTE agressivos que
+disparam constantemente e priorizam tempo de recarga acima de tudo.

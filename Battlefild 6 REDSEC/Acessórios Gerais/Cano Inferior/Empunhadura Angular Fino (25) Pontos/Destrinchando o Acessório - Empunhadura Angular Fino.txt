@@ -1,0 +1,59 @@
+EMPUNHADURA ANGULAR FINO — (25) PONTOS
+=======================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura angular de perfil fino e alta tecnologia. Melhora significativamente
+a velocidade de entrada em mira (ADS Speed) e o tempo de transição após corrida."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Angular Fino de 25 pontos é o acessório tático intermediário ideal para
+dar reatividade extrema ao atirador:
+
+2.1. EXCELENTE GANHO NA VELOCIDADE DE ADS (Mira Rápida) ✔
+     Seu design fino e materiais de polímero ultraleve reduzem a inércia frontal da arma,
+     tornando a transição para a mira óptica extremamente rápida:
+     — Melhora significativamente a velocidade de entrada em ADS em relação ao modelo ajustável simples.
+     — Perfeito para "snap targeting" (mirar e atirar no reflexo).
+
+2.2. AUMENTO NA VELOCIDADE DE SPRINT-TO-FIRE ✔
+     Acelera o tempo necessário para disparar a arma após sair de uma corrida tática:
+     — Dá uma vantagem crucial em confrontos surpresa nos corredores do REDSEC.
+
+2.3. CUSTO-BENEFÍCIO EM COMPARAÇÃO À PERFIL DISCRETO (45 Pontos)
+     Embora a Perfil Discreto de 45 pontos seja a mais rápida em ADS e ofereça controle vertical,
+     a Angular Fino de 25 pontos entrega quase a mesma agilidade tática com uma economia
+     de 20 pontos valiosos, que podem ser usados para equipar carregadores estendidos ou
+     supressores de alto nível.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical/Horizontal: Sem alterações (neutra)
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento Geral: Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de assalto ou submetralhadoras em builds de movimentação ágil e rush
+✔ Para neutralizar a lentidão provocada por miras de alta magnificação (como ópticas 3x ou 4x)
+✔ Duelos reativos de curta e média distância onde o primeiro tiro no peito decide o combate
+
+✘ Não use se sua arma tem recuo vertical ou horizontal pesado e incontrolável
+✘ Evite em builds puramente defensivas (estáticas ou sniper de longo alcance)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR (AGILIDADE)
+-----------------------------------------------------------------
+   Empunhadura                 | Custo | ADS Speed  | Sprint-to-Fire | Recuo Vert. | Recuo Horiz.
+   ----------------------------|-------|------------|----------------|-------------|--------------
+   Empunhadura Slim            | 15 pt | Neutro     | Neutro         | Neutro      | ↓ Reduz
+   Empunhadura Angular Ajust.  | 15 pt | ↑ Aumenta  | ↑ Aumenta      | Neutro      | Neutro
+   Empunhadura Angular Fino    | 25 pt | ↑↑ Aumenta | ↑ Aumenta      | Neutro      | Neutro
+   Empunhadura Perfil Discreto | 45 pt | ↑↑↑ MÁXIMO | ↑↑ Aumenta     | ↓ Reduz     | Neutro

@@ -1,0 +1,87 @@
+M2010 ESR — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+===============================================================
+Pasta: Classes de Armas › Fuzil de Precição › M2010 ESR › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 110 (Curta/Média Distância)
+     — Garante eliminação com apenas 1 tiro no peito ou cabeça (1 Bullet-to-Kill / BTK) contra alvos de 100 de vida padrão dentro de sua distância efetiva.
+
+1.2. DANO DE LONGA DISTÂNCIA: 95 (Piso Mínimo)
+     — Fora da distância linear máxima, o dano cai para 95.
+     — Garante letalidade de 1 BTK em headshots, mas exige 2 BTK no peito em distâncias extremas se o alvo tiver vida cheia (100 HP).
+
+1.3. MULTIPLICADOR HEADSHOT: x1,50
+     — Aplica 110 x 1,50 = 165 de dano por tiro na cabeça. Eliminação garantida a qualquer distância.
+
+1.4. CAD (Cadência de Disparo): 52 RPM
+     — Cadência lenta de ferrolho manual (bolt-action). Exige precisão cirúrgica de disparo, pois falhar um tiro resulta em um longo intervalo de recarregamento do ferrolho (1,15 segundos) antes do próximo disparo.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 100 metros
+     — Excelente alcance tridimensional onde a arma retém o dano máximo de 110.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 800 metros
+     — Distância máxima onde a física da trajetória do projétil é calculada com precisão.
+
+1.7. VELOCIDADE DO PROJÉTIL: 850 m/s (Física de Bala)
+     — Velocidade balística extremamente alta, permitindo atingir alvos distantes com compensação de queda e lead mínimos.
+
+1.8. MULTIPLICADOR COLATERAL: x1,00
+     — Penetração máxima de corpos. Mantém 100% do dano ao atravessar alvos, permitindo eliminações colaterais duplas ou triplas.
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 420 ms
+     — Entrada de mira muito pesada (420 ms), desencorajando duelos rápidos (quick scoping) sem o uso de canos ou acessórios de manuseio específicos.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 250 ms
+     — Atraso de 250 ms ao sair da corrida rápida para o disparo.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,30
+     — Movimentação lateral muito lenta (30% da velocidade base) ao mirar.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 5 Projéteis / 3,100 segundos
+     — Capacidade padrão reduzida de 5 projéteis.
+     — Tempo de recarga tática de 3,100 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 40
+     — Agilidade geral de movimento baixa, padrão da categoria de rifles de precisão pesados.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 10
+     — Dispersão extremamente larga e imprecisa de quadril. Praticamente inútil fora do combate à queima-roupa.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 99
+     — Precisão perfeita e pinpoint no primeiro disparo ao mirar, sem qualquer espalhamento de bloom.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 10
+     — Não aplicável diretamente ao tiro contínuo devido ao mecanismo de ferrolho tático.
+
+3.4. FORÇA DE RECUO VERTICAL: 3,5° por disparo
+     — Coice visual alto de 3,5° que tira o alvo do campo óptico temporariamente, redefinindo completamente a mira durante a animação do ferrolho.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 90,0°
+     — Movimento de recuo vertical e horizontal alto que se redefine a cada ciclo de ferrolho.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueia a cura por 5,0 segundos.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — Exige sair da mira para ciclar e recarregar a arma.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A M2010 ESR vem equipada de fábrica com:
+5.1. CANO PADRÃO 24 FULL — BÁSICO (10 Pontos)
+5.2. CARREGADOR DE 5 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA DE ALTA AMPLIAÇÃO PADRÃO + SLOTS (10 Pontos)

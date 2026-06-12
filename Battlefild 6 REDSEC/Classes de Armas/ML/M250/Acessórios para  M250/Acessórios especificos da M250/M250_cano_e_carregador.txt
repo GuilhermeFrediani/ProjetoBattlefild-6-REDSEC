@@ -1,0 +1,33 @@
+M250 — CANOS PERSONALIZADOS ESPECÍFICOS
+======================================
+
+1. CANO EXT. PESADO DE 556MM — (5) PONTOS
+-------------------------------------------
+Descrição oficial: "Cano longo e pesado que maximiza a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | M250 Base     | + Cano EXT. 556mm     | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 700 m/s       | ▲ 910 m/s (+30%)      | Velocidade balística extremamente alta
+     Recuo Vertical       | 0,85°         | ▼ 0,72° (-15%)        | Melhoria no controle vertical
+     Tempo de ADS         | 280 ms        | ⚠️ 305 ms (+25 ms)     | Entrada em mira mais lenta
+
+ANÁLISE: Altamente recomendado. Por apenas 10 pontos, melhora significativamente a precisão a distâncias extremas, reduzindo o coice vertical e elevando a velocidade do projétil para 910 m/s.
+
+
+M250 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==============================================
+
+1. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador tático de tambor reduzido que melhora significativamente a mobilidade e velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | M250 Base     | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 50            | ▼ 36 (-14)            | Redução no volume de fogo
+     Mobilidade           | 50            | ▲ 54 (+4)             | Aumento notável de agilidade geral
+     Tempo de ADS         | 280 ms        | ▼ 245 ms (-35 ms)     | Mira significativamente mais rápida
+     Tempo de Recarga     | 2,950 s       | ▼ 2,400 s (-550 ms)   | Recarga muito mais ágil
+
+ANÁLISE: Excelente conversão híbrida de fuzil de assalto. Embora sacrifique 14 projéteis, melhora drasticamente o tempo de ADS para 245 ms e a velocidade de recarga. Excelente para estilos de jogo agressivos e móveis.

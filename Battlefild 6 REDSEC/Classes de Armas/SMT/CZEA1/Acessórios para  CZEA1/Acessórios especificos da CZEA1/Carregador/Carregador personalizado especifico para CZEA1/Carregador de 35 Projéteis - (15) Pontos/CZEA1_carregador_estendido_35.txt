@@ -1,0 +1,43 @@
+CZEA1 — CARREGADOR DE 35 PROJÉTEIS (15 PONTOS)
+=============================================
+Pasta: Classes de Armas › SMT › CZEA1 › Acessórios para CZEA1 › Acessórios especificos da CZEA1 › Carregador › Carregador personalizado especifico para CZEA1 › Carregador de 35 Projéteis - (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Carregador estendido que adiciona 5 projéteis extras ao custo de penalidades em manuseio:
+
+2.1. CONCEITO DE "CARREGADOR ESTENDIDO" (Extended Magazine)
+     — Aumenta a capacidade de munição do pente, prolongando o tempo entre recargas.
+     — Adiciona peso físico à arma, prejudicando a mobilidade e a agilidade de mira.
+
+2.2. CAPACIDADE DE PROJÉTEIS ✔
+     — Aumenta a capacidade de 30 para 35 projéteis (+5 balas).
+     — Com a cadência de 981 RPM, o carregador esvazia em ~2,14 segundos (contra 1,83s do padrão), ganhando 0,31s de fogo contínuo extra.
+
+2.3. PENALIDADES EM MANUSEIO
+     — Mobilidade reduzida de 68 para 64 (-4 pontos).
+     — ADS Strafe Speed cai de x0,75 para x0,67 (-10,6%).
+     — Sprint-to-Fire aumenta de 100 ms para 133 ms (+33 ms), prejudicando a reatividade de rush.
+
+
+3. ANÁLISE DE COMPORTAMENTO BALÍSTICO
+-------------------------------------
+— O ganho de 5 projéteis oferece margem de erro extra para engajar múltiplos alvos em sequência.
+— As penalidades de mobilidade exigem um estilo de jogo mais cuidadoso, com menos corrida tática e mais uso de coberturas.
+— A penalidade de Sprint-to-Fire (+33 ms) torna a pré-mira (pre-aim) fundamental para manter a vantagem em confrontos de rush.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds de suporte ou jogadores que frequentemente enfrentam grupos de inimigos, onde a capacidade extra de munição é crucial.
+✔ Excelente para jogadores que preferem um estilo mais controlado e menos rush, usando coberturas para compensar as penalidades de mobilidade.
+
+✘ Não recomendado para builds de Entry Fragger extremamente agressivas, onde o Sprint-to-Fire rápido (100 ms) é o principal trunfo da CZEA1.
+✘ Se o foco for combates de duelo 1v1 puramente, os 15 pontos podem ser melhor investidos em acessórios que melhorem a agilidade ou a recarga rápida.

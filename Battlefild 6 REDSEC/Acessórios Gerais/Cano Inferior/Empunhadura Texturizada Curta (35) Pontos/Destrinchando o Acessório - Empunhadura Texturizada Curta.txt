@@ -1,0 +1,58 @@
+EMPUNHADURA TEXTURIZADA CURTA — (35) PONTOS
+============================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura curta antiderrapante com padrão texturizado rugoso. Melhora significativamente
+a precisão do disparo sem visada (hip-fire). Penaliza levemente a velocidade de entrada em mira (ADS Speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Texturizada Curta é a opção máxima de cano inferior dedicada a builds
+de hip-fire puro (tiro da cintura):
+
+2.1. PRECISÃO EXTREMA NO HIP-FIRE (Redução de Cone) ✔
+     O polímero de textura rugosa antiderrapante oferece a melhor aderência e controle
+     de posicionamento tático para disparo sem mirar (hip-fire):
+     — Reduz drasticamente a dispersão inicial (bloom) do disparo sem visada.
+     — Garante que rajadas longas disparadas da cintura mantenham um padrão fechado e agrupado.
+     — A escolha de elite no cano inferior para combates a curtíssima distância (0 a 10m).
+
+2.2. PENALIDADE LEVE NA VELOCIDADE DE ADS ⚠️
+     O formato largo antiderrapante tático adiciona resistência física que atrasa a entrada
+     completa na mira óptica (ADS Speed):
+     — A arma leva alguns milissegundos adicionais para atingir a mira cheia.
+     — Não recomendado se o seu estilo de jogo envolve entrar e sair da mira constantemente.
+
+2.3. CUSTO ELEVADO (35 Pontos)
+     Exige planejamento no Pick 100 devido ao custo de 35 pontos, limitando a escolha de
+     outros acessórios premium nos slots de bocal ou cano.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical/Horizontal: Sem alterações (neutra nos eixos de coice)
+— Velocidade de Movimento Geral: Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds 100% focadas em hip-fire agressivo de curtíssima distância (CQB Build)
+✔ Submetralhadoras (SMGs) de alta cadência para limpar salas e combates em corredores
+
+✘ Não use se você faz combates principalmente mirando sob ADS a médias e longas distâncias
+✘ Evite se você precisa de controle do coice (recuo vertical/horizontal) físico da arma
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR (HIP-FIRE)
+----------------------------------------------------------------
+   Empunhadura                 | Custo | Hip-fire    | ADS Speed    | Recuo Vert. | Recuo Horiz.
+   ----------------------------|-------|-------------|--------------|-------------|--------------
+   Empunhadura Com Nervura     | 20 pt | ↓ Melhora   | = Neutro     | Neutro      | Neutro
+   Empunhadura Estriada Curta  | 30 pt | ↓ Melhora   | ↑ Aumenta    | Neutro      | Neutro
+   Empunhadura Inclinada Curta | 30 pt | ↓ Melhora   | = Neutro     | Neutro      | Neutro
+   Empunhadura Texturizada C.  | 35 pt | ↓↓ MÁXIMO   | ⚠️ Piora Leve | Neutro      | Neutro

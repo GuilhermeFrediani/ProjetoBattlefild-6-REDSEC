@@ -1,0 +1,37 @@
+M250 — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+======================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO DIAGONAL COM OSCILAÇÃO FORTE
+     — Apresenta recuo vertical de 0,85° por disparo, exigindo correções ativas constantes da mira para baixo.
+     — A variação horizontal de 56,5° causa instabilidade diagonal acentuada para a direita após os primeiros 4 tiros.
+     — Devido à cadência rápida de 800 RPM, a dispersão aumenta velozmente, tornando rajadas controladas de 5-7 disparos o método mais eficaz de tiro.
+
+1.2. CONCLUSÃO PRÁTICA
+     A M250 exige excelente controle por parte do operador. Sua alta cadência oferece grande letalidade a médias distâncias, mas requer precisão nas rajadas.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA ML
+------------------------------------------------
+     Arma     | Cadência | Recuo Vert. | Variação Horiz. | Controle
+     ----------|----------|-------------|-----------------|----------
+     DRS-AIR   | 700 RPM  | 0,8°        | 52,0°           | 45
+     KTS-100   | 650 RPM  | 0,7°        | 38,0°           | 60
+     M250      | 800 RPM  | 0,85°       | 56,5°           | 50
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "METRALHADORA LEVE DE ASSALTO" (Estilo Híbrido / Mobilidade)
+     • Cano: Cano Padrão 406mm — 10 pts
+     • Carregador: Carregador de 36 Projéteis — 15 pts
+     • Mira: Holográfica Básica — 10 pts
+     — Objetivo: Reduzir tempo de ADS para 245 ms e tempo de recarga para 2,400s, com mobilidade de 54. Transforma a M250 em uma arma excelente para avanço ativo.
+
+3.2. BUILD "METRALHADORA BALÍSTICA DE SUPORTE" (Estilo Defensivo)
+     • Cano: Cano EXT. Pesado de 556mm — 5 pts
+     • Carregador: Padrão 50 Projéteis — 5 pts
+     — Objetivo: Obter velocidade de 910 m/s e menor recuo vertical (0,72°). Ótimo para fogo focado a distâncias extremas.

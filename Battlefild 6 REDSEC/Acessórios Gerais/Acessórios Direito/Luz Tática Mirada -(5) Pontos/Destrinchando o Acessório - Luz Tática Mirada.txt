@@ -1,0 +1,63 @@
+LUZ TÁTICA MIRADA — (5) PONTOS
+================================
+Pasta: Acessórios Gerais › Acessórios Direito
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Luz de alta intensidade ativada automaticamente ao mirar (ADS). Auxilia na
+estabilização visual e reduz ligeiramente o tremor da mira (aim idle sway)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Luz Tática Mirada de 5 pontos é o acessório mais barato da categoria de trilho lateral.
+Ele é voltado para atiradores que preferem combates a média distância utilizando mira óptica:
+
+2.1. ATIVAÇÃO CONDICIONAL AO MIRAR (ADS-On)
+     O feixe de luz tática permanece completamente apagado durante o movimento da arma
+     no quadril (hip-fire). No momento em que o jogador entra em modo de mira (ADS):
+     — O feixe é projetado para frente, iluminando a área visada e ofuscando a visão
+       de inimigos que estejam olhando diretamente na sua direção.
+     — Ajuda a "cegar" oponentes em janelas ou coberturas escuras durante confrontos.
+
+2.2. ESTABILIZAÇÃO BALÍSTICA E VISUAL
+     Ao mirar, a arma possui um movimento de oscilação ociosa (idle sway) natural.
+     A Luz Tática Mirada auxilia:
+     — Reduzindo levemente essa oscilação ociosa (sway), mantendo a mira estável por
+       mais tempo antes do disparo.
+     — Aumentando a precisão no primeiro tiro em alvos a média distância.
+
+2.3. Risco de Destaque Visual ⚠️
+     A partir do momento em que você mira em um corredor ou porta, a luz revelará sua
+     posição para qualquer oponente posicionado na outra extremidade. Evite ficar
+     mirando por longos períodos em cantos previsíveis ("hardscoping"), pois seu feixe
+     deixará claro onde sua mira está apontada.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Disparo sem Visada (Hip-fire): Neutro (sem bônus de dispersão ou recuperação)
+— Tempo de ADS: Sem penalidades de peso
+— Recuo Vertical/Horizontal: Sem alterações
+— Velocidade do Projétil: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de Assalto e DMRs focados em combates a média distância em áreas urbanas
+✔ Para economizar pontos no sistema Pick 100 (apenas 5 pontos de custo)
+✔ Limitar a linha de visão de snipers inimigos ao mirar na direção de suas lentes térmicas
+
+✘ Não use para builds focadas em velocidade ou corrida com disparo a curta distância (hip-fire)
+✘ Não use se você planeja flanquear silenciosamente mirando pelos cantos
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DIREITOS
+----------------------------------------------
+   Acessório                             | Custo | Efeito Visual        | Benefício Balístico    | Visibilidade Inimiga
+   --------------------------------------|-------|----------------------|------------------------|----------------------
+   Luz Tática Mirada                     |  5 pt | Ofuscamento em ADS   | Redução de Tremor ADS  | Alta (apenas ao mirar)
+   Lanterna                              | 10 pt | Ofuscamento Contínuo | Recuperação de Hip-Fire | Altíssima (Contínua)
+   Luz Tática Disparo sem Visada         | 15 pt | Ofuscamento no Hip   | Precisão de Hip-Fire   | Média-Alta (em disparo)

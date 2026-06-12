@@ -1,0 +1,76 @@
+QBZ-192 — MÉTRICAS E ESTATÍSTICAS BASE
+======================================
+Dano: 25 | Cadência: 771 | Carregador: 30
+Disparo sem Visada: 047 | Precisão: 031 | Controle: 038 | Mobilidade: 060
+Modos de Disparo: AUTO / ÚNICO
+Tempo de Recarga: 2,567s | Veloc. do Projétil: 644 m/s | Tempo de ADS: 200 ms
+Multip. Cabeça: x1,34 | Dano Longa Distância: 14 | Alcance 3D: 54 m
+Alcance Preciso 2D: 150 m | Atraso Regen Vida: 5,0 s | Multip. Colateral: x0,75
+Recarga Mira Aberta: NÃO | Multip. Velocidade Mira Aberta: x0,67
+Recuperação de Corrida: 133 ms | Quantidade de Recuo: 0,8° | Variação de Recuo: 23,5°
+
+
+QBZ-192 — CANOS PERSONALIZADOS ESPECÍFICOS
+==========================================
+
+1. CANO 14.5 COMUM ESTENDIDO — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Canô comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | QBZ-192 Base  | + Cano 14.5 Estendido | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 644 m/s       | ▲ 805 m/s (+25%)      | Projétil significativamente mais rápido
+
+ANÁLISE: Excelente custo-benefício de 15 pontos. Aumenta a velocidade balística para 805 m/s sem penalidades em nenhuma outra métrica, garantindo projéteis mais rápidos e tempo de impacto reduzído em longas distâncias.
+
+
+QBZ-192 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==================================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+---------------------------------------------------
+Descrição oficial: "Carregador padrão mag pull para recargas mais rápidas."
+
+TABELA COMPARATIVA:
+     Métrica              | QBZ-192 Base  | + Carregador 30 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de Recarga     | 2,567 s       | ▼ ~2,100 s (-467 ms)  | Recarga rápida sub-2,2 segundos
+     Carregador           | 30            | 30 (igual)            | Capacidade padrão mantida
+
+ANÁLISE: Excelente upgrade de 10 pontos. Reduz drasticamente a recarga tática, mantendo a capacidade padrão de 30 projéteis. Essencial para quem joga em rotações agressivas.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | QBZ-192 Base  | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)             | +20% de capacidade
+     Mobilidade           | 60            | ▼ ~58 (-2)            | Pequena perda de agilidade
+
+ANÁLISE: Um meio-termo confortável para garantir eliminações de múltiplos alvos com penalidades muito suaves. Ideal para operadores que precisam de volume de fogo extra.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | QBZ-192 Base  | + Carregador de 40    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Mobilidade           | 60            | ▼ ~54 (-6)            | Penalidade de peso perceptível
+
+ANÁLISE: Custo elevado de 25 pontos de build. Indicada para táticas de supressão onde o operador segura linhas de visão com mais balas, aceitando perdas em mobilidade.
+
+
+QBZ-192 — BOCAIS (ACESSÓRIOS DE BOCA)
+=====================================
+NOTA: A QBZ-192 possui 3 bocais específicos que não estão catalogados neste documento de canos e carregadores.
+São eles:
+- Compensador Linear (10 pts): Reduz recuo horizontal em favor de vertical mais estável. Precisão 031→034, Controle 038→035, Variação de Recuo 23,5°→18,0°.
+- Esconde-Flash (10 pts): Reduz brilho no bocal e esconde avistamento no mundo ao disparar. Minimapa ainda marca posição.
+- Supressor Padrão (20 pts): Esconde avistamento no mundo e reduz alcance no minimapa. Reduz precisão do disparo sem visada (047→040).

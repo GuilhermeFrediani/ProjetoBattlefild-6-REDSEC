@@ -1,0 +1,88 @@
+CZEA1 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+============================================================
+Pasta: Classes de Armas › SMT › CZEA1 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 25 (Curta Distância)
+     — O valor de 25 garante que a CZEA1 precise de exatamente 4 tiros para matar (4 Bullets-to-Kill / BTK) no peito a curta distância contra inimigos com 100 de vida padrão.
+
+1.2. DANO DE LONGA DISTÂNCIA: 12 (Piso Mínimo)
+     — Após a queda progressiva de dano, o dano mínimo estabiliza em 12 por tiro no peito.
+     — Aumenta o TTK para 9 tiros para matar (9 BTK) em combates distantes sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 25 x 1,34 = 33,5 de dano por tiro na cabeça (efetivamente 34 na prática).
+     — Exige pelo menos 3 headshots puros (34 x 3 = 102) para matar um inimigo com 100 de vida, ou combinações com munições especiais para reduzir o BTK.
+
+1.4. CAD (Cadência de Disparo): 981 RPM
+     — Taxa de disparos por minuto extremamente alta para a categoria, oferecendo um TTK fantástico em curtas distâncias, mas esvaziando o carregador padrão de 30 balas em aproximadamente 1,83 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Limite tridimensional de distância linear onde a arma mantém o dano máximo de 25. A partir de 54 metros, o dano cai gradualmente até o piso de 12.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Distância limite em que a física da bala viaja em trajetória previsível. Além de 150m, a dispersão aleatória (bloom) é máxima.
+
+1.7. VELOCIDADE DO PROJÉTIL: 360 m/s (Física de Bala)
+     — Velocidade típica de submetralhadoras (SMG), exigindo compensação de movimento inimigo (lead) a médias distâncias.
+
+1.8. MULTIPLICADOR COLATERAL: x0,57
+     — Taxa de penetração de corpos baixa, retendo apenas 57% do dano ao atravessar o primeiro alvo.
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 167 ms
+     — Tempo extremamente ágil de entrada em mira (167 ms), garantindo reatividade de topo de linha para duelos de curta distância.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 100 ms
+     — Atraso mecânico de apenas 100 ms para iniciar o disparo a partir da corrida.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,75
+     — Velocidade de caminhada lateral sob mira retida em excelentes 75% da velocidade básica de caminhada.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 30 Projéteis / 2,217 segundos
+     — Capacidade padrão de 30 projéteis.
+     — A recarga tática leva 2,217 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 68
+     — Excelente agilidade de movimento geral típica da classe de submetralhadoras.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 47
+     — Dispersão de hipfire muito contida, altamente confiável para combates rápidos à queima-roupa sem mirar.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 20
+     — Precisão de dispersão inicial padrão.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 50
+     — Estabilidade geral razoável, porém a cadência altíssima de 981 RPM faz com que a arma exija controle tátil preciso.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,7° por disparo
+     — Impulso vertical contido por disparo (0,7°), mas acumulado de forma veloz devido à cadência.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 59,1° (Padrão Oscilante em S)
+     — Instabilidade lateral considerável que faz a arma oscilar levemente para a esquerda antes de subir de forma diagonal para a direita.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Quando um oponente é atingido, o início da regeneração dele é travado por 5,0 segundos.
+
+4.2. RECARGA EM MIRA ABERTA: SIM
+     — Permite recarregar sem sair da mira óptica (ADS), mantendo a visão do alvo.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A CZEA1 vem equipada por padrão com:
+5.1. CANO DE FÁBRICA — BÁSICO (10 Pontos)
+5.2. CARREGADOR DE 30 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

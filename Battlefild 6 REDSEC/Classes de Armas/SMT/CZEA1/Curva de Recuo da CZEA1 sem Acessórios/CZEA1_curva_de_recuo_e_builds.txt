@@ -1,0 +1,45 @@
+CZEA1 — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+======================================================
+Pasta: Classes de Armas › SMT › CZEA1 › Curva de Recuo da CZEA1 sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+
+
+1. ANÁLISE DE COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+---------------------------------------------------
+A partir dos testes práticos de disparos sem acessórios (conforme registrado nas capturas de trajetória de recuo), o padrão de dispersão da CZEA1 exibe as seguintes características físicas:
+
+1.1. COMPORTAMENTO DIAGONAL OSCILANTE (Curva em S)
+     — Os primeiros 3-5 disparos sobem de forma quase reta, demonstrando um coice vertical de 0,7° por disparo que é de fácil compensação.
+     — A partir do 6º disparo, a arma apresenta uma oscilação mecânica para a esquerda, mudando o padrão e forçando um padrão diagonal que segue para o lado direito ao final do spray.
+     — O ângulo de variação de 59,1° indica que sprays longos exigem controle do operador desenhando um padrão inverso (compensando para baixo e depois ajustando a oscilação lateral).
+
+1.2. CONCLUSÃO PRÁTICA
+     A CZEA1 é extremamente letal em rajadas curtas de até 5 disparos. O uso de disparos contínuos sem controle além de 15 metros resultará em tiros perdidos devido ao bloom e desvio lateral.
+
+
+2. COMPORTAMENTO COM ACESSÓRIOS DE CONTROLE (REDSEC)
+---------------------------------------------------
+Para corrigir a oscilação em S e aproveitar a cadência absurda de 981 RPM, recomenda-se combinar:
+
+2.1. CORREÇÃO HORIZONTAL (Eixo X)
+     — Empunhaduras angulares ajudam a suavizar a transição lateral do recuo (reduzindo a dispersão nos tiros subsequentes da rajada).
+
+2.2. CORREÇÃO VERTICAL (Eixo Y)
+     — Freios de boca ou empunhaduras verticais de fábrica atenuam o coice inicial de 0,7° por tiro, permitindo manter a mira estável e concentrada no tronco superior e cabeça do adversário.
+
+
+3. RECOMENDAÇÃO DE BUILDS COMPETITIVAS
+--------------------------------------
+3.1. BUILD "RUSH & STRAFE" (Mobilidade Máxima - ROTA 1)
+     • Cano: Cano Pesado (7.7" Fino) — 20 pts
+     • Carregador: Carregador Rápido de 35 Projéteis — 20 pts
+     • Mira: Mira de Ferro Padrão — 5 pts
+     • Acessório Geral: Invólucro de Polímero (Leve) — 10 pts
+     — Objetivo: Maximizar a esquiva lateral (Strafe) e reatividade, compensando a penalidade do carregador rápido com o cano fino.
+
+3.2. BUILD "EQUILIBRADA / EXTENDIDA" (Combates a Média Distância - ROTA 2)
+     • Cano: Cano Estendido (16.2" Cortado) — 5 pts
+     • Carregador: Carregador de 35 Projéteis — 15 pts
+     • Mira: Mira Óptica de Baixo Custo — 10 pts
+     • Cano Inferior: Empunhadura Angular — 25 pts
+     — Objetivo: Aumentar a velocidade do projétil para 450 m/s e estabilizar o recuo horizontal para estender a eficiência da CZEA1 até 25 metros.

@@ -1,0 +1,34 @@
+GRT-BC — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+=========================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO DIAGONAL SUAVE
+     — Apresenta recuo vertical moderado de 0,7° por disparo que sobe de forma constante.
+     — A variação horizontal de 48,0° gera um desvio diagonal linear para a direita que é extremamente fácil de prever.
+     — A cadência de 750 RPM faz a arma subir de forma ágil, mas a regularidade do padrão diagonal permite compensações com empuxo diagonal para a esquerda do analógico/mouse.
+
+1.2. CONCLUSÃO PRÁTICA
+     A GRT-BC é muito amigável para combate de média distância. A consistência de seu padrão diagonal a torna altamente eficaz para rajadas contínuas de 10 a 15 projéteis.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA CARABINAS
+------------------------------------------------------
+(Mais dados serão documentados à medida que a classe for detalhada).
+A GRT-BC equilibra de forma exemplar manuseio leve (ADS de 200 ms) e alcance tático de 60 metros.
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "CARABINA TÁTICA LEVE" (Estilo CQC / Ofensivo Dinâmico)
+     • Cano: Cano Leve de 10 — 20 pts
+     • Carregador: Carregador de 30 Rápido — 10 pts
+     • Mira: Mira holográfica básica — 10 pts
+     — Objetivo: Reduzir tempo de ADS para 175 ms e recarga rápida para 1,980s. Excelente para rush agressivo em locais urbanos.
+
+3.2. BUILD "EQUILÍBRIO DE MÉDIA DISTÂNCIA" (Estilo Versátil / Alcance)
+     • Cano: Cano Estendido 14.5 ALT — 5 pts
+     • Carregador: Carregador de 36 Projéteis — 15 pts
+     — Objetivo: Alcançar 750 m/s de velocidade de projétil e alcance de 72m, com 36 projéteis no carregador. Ideal para confrontos versáteis em mapas médios.

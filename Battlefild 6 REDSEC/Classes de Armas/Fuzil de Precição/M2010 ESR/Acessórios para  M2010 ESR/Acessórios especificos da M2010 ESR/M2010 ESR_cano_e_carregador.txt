@@ -1,0 +1,59 @@
+M2010 ESR — CANOS PERSONALIZADOS ESPECÍFICOS
+=============================================
+
+1. CANO LEVE DE 24 — (20) PONTOS
+--------------------------------
+Descrição oficial: "Cano com design aliviado estriado de tamanho completo que melhora a velocidade de mira e a mobilidade sem comprometer o alcance."
+
+TABELA COMPARATIVA:
+     Métrica              | M2010 ESR Base| + Cano Leve 24        | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de ADS         | 420 ms        | ▼ 380 ms (-40 ms)     | Entrada de mira mais rápida e ágil
+     Mobilidade           | 40            | ▲ 43 (+3)             | Ligeiramente mais móvel
+     Veloc. do Projétil   | 850 m/s       | 850 m/s (igual)       | Sem alteração
+
+ANÁLISE: Altamente recomendado para estilos de jogo de franco-atirador ativo (quick scoping / agilidade). Permite entrar em mira 40 ms mais rápido, o que faz grande diferença sob pressão, mantendo a precisão perfeita.
+
+
+2. CANO ESTENDIDO DE 16 — (5) PONTOS
+-------------------------------------
+Descrição oficial: "Cano pesado encurtado com passo de rosca otimizado que melhora a velocidade do projétil ao custo de mobilidade e velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | M2010 ESR Base| + Cano Estendido 16   | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 850 m/s       | ▲ 1062 m/s (+25%)     | Velocidade balística extrema
+     Tempo de ADS         | 420 ms        | ⚠️ 450 ms (+30 ms)     | Mira visivelmente mais lenta
+     Mobilidade           | 40            | ▼ 37 (-3)             | Menor agilidade geral
+
+ANÁLISE: Embora tenha "16" no nome (indicando cano mais curto), sua descrição de passo de rosca pesado otimiza o ganho balístico, elevando a velocidade de projétil para impressionantes 1062 m/s. Ideal para distâncias extremas onde o lead e a queda de projétil tornam-se virtualmente inexistentes.
+
+
+M2010 ESR — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+====================================================
+
+1. CARREGADOR RÁPIDO DE 5 — (10) PONTOS
+---------------------------------------
+Descrição oficial: "Carregador com presilha de extração rápida que reduz sensivelmente o tempo de recarga mantendo a capacidade padrão."
+
+TABELA COMPARATIVA:
+     Métrica              | M2010 ESR Base| + Carregador Rápido 5 | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 5             | 5 (igual)             | Mesma capacidade
+     Tempo de Recarga     | 3,100 s       | ▼ 2,480 s (-620 ms)   | Recarga 20% mais rápida
+
+ANÁLISE: Excelente escolha por apenas 10 pontos. Reduz o tempo de recarga da sniper para menos de 2,5 segundos, diminuindo o tempo de vulnerabilidade do atirador.
+
+
+2. CARREGADOR RÁPIDO DE 8 — (15) PONTOS
+---------------------------------------
+Descrição oficial: "Carregador tático estendido de recarga rápida que aumenta a capacidade geral e otimiza as recargas ao custo de manuseio."
+
+TABELA COMPARATIVA:
+     Métrica              | M2010 ESR Base| + Carregador Rápido 8 | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 5             | ▲ 8 (+3)              | +60% de capacidade
+     Tempo de Recarga     | 3,100 s       | ▼ 2,750 s (-350 ms)   | Recarga mais rápida que a base
+     Tempo de ADS         | 420 ms        | ⚠️ 440 ms (+20 ms)     | Leve penalidade de mira
+
+ANÁLISE: A melhor opção de carregador para a M2010 ESR. Aumenta substancialmente a capacidade de 5 para 8 projéteis, reduzindo a frequência de recarga geral e acelerando o tempo de recarga base. A leve penalidade de ADS (+20 ms) é facilmente compensada com outros acessórios.

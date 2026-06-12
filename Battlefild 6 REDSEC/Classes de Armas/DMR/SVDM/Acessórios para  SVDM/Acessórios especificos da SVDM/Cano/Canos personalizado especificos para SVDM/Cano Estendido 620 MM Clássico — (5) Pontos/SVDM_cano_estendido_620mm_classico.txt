@@ -1,0 +1,22 @@
+SVDM — CANO ESTENDIDO 620 MM CLÁSSICO (5 PONTOS)
+================================================
+Pasta: Classes de Armas › DMR › SVDM › Acessórios para  SVDM › Acessórios especificos da SVDM › Cano › Canos personalizado especificos para SVDM › Cano Estendido 620 MM Clássico — (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano longo de precisão clássica que maximiza a velocidade do projétil e estende a letalidade."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. VELOCIDADE DE PROJÉTIL E ALCANCE
+     — Veloc. do Projétil: 800 m/s → 1000 m/s (+25%)
+     — Alcance 3D: 75 m → 90 m (+20%)
+     — Tempo de ADS: 230 ms → 250 ms (+20 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Excelente escolha para combates de longa distância com baixíssima penalidade de ADS.

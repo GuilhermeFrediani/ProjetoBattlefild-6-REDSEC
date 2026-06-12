@@ -1,0 +1,45 @@
+CZEA1 — CARREGADOR RÁPIDO DE 35 PROJÉTEIS (20 PONTOS)
+====================================================
+Pasta: Classes de Armas › SMT › CZEA1 › Acessórios para CZEA1 › Acessórios especificos da CZEA1 › Carregador › Carregador personalizado especifico para CZEA1 › Carregador de 35 Projéteis - (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido com mag pull para recargas mais rápidas. Aumenta a capacidade à custa de velocidade de movimento e de saque da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Combina capacidade aumentada com recarga rápida, mas com penalidades acentuadas em agilidade:
+
+2.1. CONCEITO DE "MAG PULL"
+     — Alças flexíveis na base do carregador permitem puxar o pente vazio de forma instantânea e inserir o novo mais rápido.
+     — Reduz o tempo de recarga tática significativamente.
+
+2.2. VELOCIDADE DE RECARGA ✔
+     — Reduz o tempo de recarga de 2,217 segundos para 1,962 segundos (-255 ms, ou 11,5% mais rápido).
+     — Permite retomar a prontidão de fogo em menos de 2 segundos após esvaziar o pente.
+
+2.3. CAPACIDADE EXTRA ✔
+     — Aumenta para 35 projéteis (+5 balas), prolongando o engajamento contínuo.
+
+2.4. PENALIDADES ACENTUADAS
+     — Mobilidade cai de 68 para 62 (-6 pontos).
+     — ADS Strafe Speed cai para x0,67 (-10,6%).
+     — Sprint-to-Fire aumenta de 100 ms para 167 ms (+67 ms), tornando o rush tática muito menos ágil.
+
+
+3. ANÁLISE DE COMPORTAMENTO BALÍSTICO
+-------------------------------------
+— O combo de capacidade extra e recarga rápida permite manter a agressividade por mais tempo em combates contra múltiplos inimigos.
+— A penalidade de Sprint-to-Fire (+67 ms) exige que o jogador use pré-mira (pre-aim) ao entrar em ambientes desconhecidos, pois a reatividade de rush diminui consideravelmente.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds de agressividade contínua, onde o jogador precisa engajar grupos de inimigos sem recarregar com frequência.
+✔ Excelente para jogadores que sabem usar coberturas curtas para recarregar com segurança e compensar as penalidades de mobilidade.
+
+✘ Não recomendado para builds de Entry Fragger puras, onde o Sprint-to-Fire de 100 ms é essencial para ganhar o primeiro tiro no 1v1.
+✘ Custo elevado (20 pontos), exigindo trade-offs significativos em outros slots de acessórios.

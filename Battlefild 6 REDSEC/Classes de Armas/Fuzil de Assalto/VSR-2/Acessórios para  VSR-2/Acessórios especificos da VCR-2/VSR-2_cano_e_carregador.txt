@@ -1,0 +1,184 @@
+VSR-2 — CANOS PERSONALIZADOS ESPECÍFICOS
+==========================================
+
+
+1. CANO BÁSICO DE 18 — (10) PONTOS
+--------------------------------------
+Descrição: Cano padrão básico que aumenta a velocidade do projétil.
+
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Cano Básico 18  | Impacto
+     ----------------------|-------------|-------------------|----------------------------
+     Vel. do Projétil      | 563 m/s     | ▲704 m/s (+25%)   | Salto significativo
+     Disparo sem Visada    | 47          | 47 (igual)        | Sem mudança
+     Precisão              | 18          | 18 (igual)        | Sem mudança
+     Controle              | 45          | 45 (igual)        | Sem mudança
+     Mobilidade            | 52          | 52 (igual)        | Sem mudança
+     Recuo                 | 0,8°        | 0,8° (igual)      | Sem mudança
+     Variação              | 64,9°       | 64,9° (igual)     | Sem mudança
+
+ANÁLISE: O Cano Básico 18 custa APENAS 10 pts (5 a menos que o cano
+de fábrica de 16) e já sobe a velocidade para 704 m/s. Para a VSR-2
+que tem a velocidade mais lenta (563 m/s), esse +141 m/s é MASSIVO:
+— Drop de bala a 30m: significativamente reduzido
+— Headshots a 20-30m: muito mais viáveis
+— O cano de fábrica de 16 (15 pts) custa 5 pts a mais sem bônus
+
+O Cano Básico 18 é o MELHOR CUSTO-BENEFÍCIO da VSR-2. Por 10 pts,
+resolve parcialmente a maior fraqueza da arma (velocidade baixa).
+
+Ideal para: TODAS as rotas. Se não tiver pontos para o Estendido,
+o Básico 18 é essencial. Substitui o cano de fábrica (15 pts) com
+economia de 5 pts + bônus de velocidade.
+
+
+2. CANO ESTENDIDO DE 20 — (5) PONTOS
+-----------------------------------------
+Descrição: Cano comprido que aumenta a velocidade do projétil.
+
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Cano Estendido 20 | Impacto
+     ----------------------|-------------|----------------------|----------------------------
+     Vel. do Projétil      | 563 m/s     | →880 m/s (+56%)      | A MAIOR velocidade de AR!
+     Disparo sem Visada    | 47          | 47 (igual)           | Sem mudança
+     Precisão              | 18          | 18 (igual)           | Sem mudança
+     Controle              | 45          | 45 (igual)           | Sem mudança
+     Mobilidade            | 52          | 52 (igual)           | Sem mudança
+     Recuo                 | 0,8°        | 0,8° (igual)         | Sem mudança
+     Variação              | 64,9°       | 64,9° (igual)        | Sem mudança
+
+ANÁLISE: 880 m/s — velocidade de projétil extremamente alta.
+Isso compensa parcialmente a variação de 64,9°:
+— A 880 m/s, o projétil atinge 54m em 0,061s (quase instantâneo)
+— O drop de bala a 54m é mínimo
+— Burst de 4-5 tiros a 880 m/s = tiros chegão ao alvo antes dele
+  se mover significativamente
+
+O Cano Estendido é OBRIGATÓRIO para ROTA 2 (Field Control).
+Para ROTA 1, o Básico 18 (10 pts) é suficiente e mais econômico.
+
+Ideal para: ROTA 2. O cano que transforma a VSR-2 de "CQC only"
+para "CQC + médio alcance viável".
+
+
+3. CANO LEVE DE 18 — (20) PONTOS
+------------------------------------
+Descrição: Cano aliviado que melhora a precisão da mira enquanto se move.
+
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Cano Leve 18    | Impacto
+     ----------------------|-------------|-------------------|----------------------------
+     Mobilidade            | 52          | 56 (+4)           | Mais agilidade
+     Disparo sem Visada    | 47          | 40 (-7)           ! Penalidade GRAVE no hipfire
+     Precisão              | 18          | 18 (igual)        | Sem mudança
+     Controle              | 45          | 45 (igual)        | Sem mudança
+     Vel. do Projétil      | 563 m/s     | 563 m/s (igual)   | Sem mudança
+     Recuo                 | 0,8°        | 0,8° (igual)      | Sem mudança
+     Variação              | 64,9°       | 64,9° (igual)     | Sem mudança
+
+ANÁLISE: O Cano Leve oferece +4 Mobilidade (52→56) mas COBRA -7 de
+Hipfire (47→40). Para a VSR-2, essa troca é CATASTRÓFICA:
+— O hipfire de 47 é a MAIOR VANTAGEM da VSR-2
+— Perder 7 pontos de hipfire (47→40) destrói a identidade CQC da arma
+— A mobilidade de 56 NÃO compensa a perda do hipfire
+
+A VSR-2 sem hipfire 47 perde sua principal característica de combate
+de curta distância. Perde-se o que torna a arma única.
+
+Ideal para: NUNCA. O Cano Leve destrói a identidade da VSR-2.
+Use o Básico 18 (10 pts) ou Estendido 20 (15 pts) em vez disso.
+
+
+VSR-2 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==================================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+------------------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Carregador Rápido 30 | Impacto
+     ----------------------|-------------|------------------------|----------------------------
+     Carregador            | 30          | 30 (igual)             | Sem mudança
+     Tempo de Recarga      | 2,434s      | 2,154s (-280ms)        | 11,5% mais rápido
+     Mobilidade            | 52          | 50 (-2)                | Penalidade leve
+     Sprint-to-Fire        | 167 ms      | 200 ms (+33ms)         | Ligeiramente mais lento
+     Strafe Speed          | x0,60       | x0,60 (igual)          | Sem mudança
+
+ANÁLISE: A VSR-2 queima 30 balas a 900 RPM em apenas 2,0 segundos.
+Depois disso, você precisa recarregar. A recarga de 2,434s → 2,154s
+significa que você fica vulnerável por menos tempo. Para uma arma que
+consome munião tão rápido, essa redução é valiosa.
+
+As penalidades são leves (-2 mob, +33ms sprint) e aceitáveis.
+
+Ideal para: ROTA 1 e ROTA 2. O melhor carregador custo-benefício.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+-----------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Carregador 36    | Impacto
+     ----------------------|-------------|--------------------|----------------------------
+     Carregador            | 30          | 36 (+6)            | +20% capacidade
+     Mobilidade            | 52          | 49 (-3)            | Penalidade leve
+     Strafe Speed          | x0,60       | x0,54 (-10%)       | Menos esquiva
+     Sprint-to-Fire        | 167 ms      | 200 ms (+33ms)     | Mais lento
+     Tempo de Recarga      | 2,434s      | 2,434s (igual)     | Sem mudança
+
+ANÁLISE: +6 balas a 900 RPM = +0,4s de spray adicional. A VSR-2
+passa de 2,0s para 2,4s de spray contínuo. Útil para ROTA 1 onde
+você enfrenta múltiplos inimigos em sequência.
+
+Ideal para: ROTA 1 com múltiplos engajamentos. O Carregador Rápido
+de 30 (10 pts) é mais eficiente, mas o de 36 é bom se sobrar pontos.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+-----------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Carregador 40    | Impacto
+     ----------------------|-------------|--------------------|----------------------------
+     Carregador            | 30          | 40 (+10)           | +33% capacidade
+     Mobilidade            | 52          | 49 (-3)            | Penalidade leve
+     Strafe Speed          | x0,60       | x0,54 (-10%)       | Menos esquiva
+     Sprint-to-Fire        | 167 ms      | 200 ms (+33ms)     | Mais lento
+     Tempo de Recarga      | 2,434s      | 2,434s (igual)     | Sem mudança
+
+ANÁLISE: 40 balas a 900 RPM = 2,67s de spray. Mais 0,67s que o
+padrão. Por 25 pts, é caro. A VSR-2 já desperdiça muitas balas
+na Fase 2 — mais balas não necessariamente = mais kills. Os 25 pts
+são melhor investidos em controle de recuo (Angular Fino = 25 pts).
+
+Ideal para: Apenas se o orçamento permitir após essentials. O
+Carregador de 36 (15 pts) oferece valor similar por menos.
+
+
+4. CARREGADOR RÁPIDO DE 40 PROJÉTEIS — (30) PONTOS
+------------------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | VSR-2 Base  | + Carregador Rápido 40 | Impacto
+     ----------------------|-------------|------------------------|----------------------------
+     Carregador            | 30          | 40 (+10)               | +33% capacidade
+     Tempo de Recarga      | 2,434s      | 2,154s (-280ms)        | Recarga mais rápida
+     Mobilidade            | 52          | 46 (-6)                | Penalidade FORTE
+     Strafe Speed          | x0,60       | x0,54 (-10%)           | Menos esquiva
+     Sprint-to-Fire        | 167 ms      | 233 ms (+66ms)         | Significativamente mais lento
+
+ANÁLISE: 30 pts = 30% do Pick 100. Penalidades pesadas (-6 mob,
++66ms sprint). A VSR-2 a 900 RPM com -6 mobilidade e +66ms sprint
+fica SIGNIFICATIVAMENTE mais lenta para entrar em combate.
+
+Para uma arma que DEPENDE de velocidade de entrada (Sprint-to-Fire
+rápido para CQC), o Carregador Rápido de 40 é CONTRAPRODUTIVO.
+Você ganha capacidade e recarga mas perde a agressividade que
+define a VSR-2.
+
+Ideal para: NÃO RECOMENDADO. O Carregador Rápido de 30 (10 pts)
+oferece a mesma melhoria de recarga com penalidades mínimas.
+Use os 20 pts economizados em controle de recuo ou mobilidade.

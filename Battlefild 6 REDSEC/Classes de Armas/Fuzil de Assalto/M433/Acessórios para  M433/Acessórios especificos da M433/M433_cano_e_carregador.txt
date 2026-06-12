@@ -1,0 +1,118 @@
+M433 — MÉTRICAS E ESTATÍSTICAS BASE
+===================================
+Dano: 25 | Cadência: 830 | Carregador: 30
+Disparo sem Visada: 040 | Precisão: 020 | Controle: 043 | Mobilidade: 052
+Modos de Disparo: AUTO / ÚNICO
+Tempo de Recarga: 2,384s | Veloc. do Projétil: 670 m/s | Tempo de ADS: 250 ms
+Multip. Cabeça: x1,35 | Dano Longa Distância: 16 | Alcance 3D: 54 m
+Alcance Preciso 2D: 150 m | Atraso Regen Vida: 5,0 s | Multip. Colateral: x0,75
+Recarga Mira Aberta: NÃO | Multip. Velocidade Mira Aberta: x0,60
+Recuperação de Corrida: 167 ms | Quantidade de Recuo: 0,8° | Variação de Recuo: 50,9°
+
+
+M433 — CANOS PERSONALIZADOS ESPECÍFICOS
+=======================================
+
+1. CANO CANELADO DE 16,5" LEVE — (20) PONTOS
+---------------------------------------------
+Descrição oficial: "Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano Canelado 16.5" | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 52            | ▲ 56 (+4)             | ADS Strafe Speed de x0,60 para x0,64
+     Precisão em Mov. ADS | 1,00x         | ▲ 0,85x (Dispersão)   | Disparos em movimento muito mais fechados
+
+ANÁLISE: Excelente para builds agressivas e dinâmicas de strafe a distâncias médias e curtas. Evita o bloom de movimento sob mira sem penalizar o tempo de ADS de 250 ms.
+
+
+2. CANO PADRÃO DE 14,5" CURTO — (15) PONTOS
+---------------------------------------------
+Descrição oficial: "Cano curto que melhora a precisão do disparo sem visada e permite uma transição rápida para a mira da arma, mas reduz a velocidade do projétil."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano Curto 14.5"    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Disparo sem Visada   | 40            | ▲ 47 (+7)             | Dispersão do hipfire reduzida em ~18%
+     Veloc. do Projétil   | 670 m/s       | ▼ 536 m/s (-134 m/s)  | Exige compensar distância além de 35m
+
+ANÁLISE: Indicado exclusivamente para CQC (Rush / limpeza de salas). O bônus em hipfire é excelente para curtas distâncias, mas o cano mais curto penaliza seriamente a velocidade balística.
+
+
+3. CANO PROTÓTIPO DE 18,9" ESTENDIDO — (15) PONTOS
+---------------------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano Protótipo 18.9"| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 670 m/s       | ▲ 837 m/s (+167 m/s)  | Trajetória balística quase hitscan
+
+ANÁLISE: Recomendado para médio e longo alcance. Proporciona projéteis extremamente velozes que reduzem a necessidade de compensar gravidade e lead, mantendo o ADS estável em 250 ms.
+
+
+M433 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==============================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+---------------------------------------------------
+Descrição oficial: "Carregador padrão mag pull para recargas mais rápidas."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador 30 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de Recarga     | 2,384 s       | ▼ ~1,900 s (-484 ms)  | Recarga tática rápida sub-2,0s
+     Carregador           | 30            | 30 (igual)            | Capacidade padrão mantida
+
+ANÁLISE: Excelente para builds agressivas que exigem transições rápidas e recarga sob pressão.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)             | +20% de capacidade
+     Tempo de ADS         | 250 ms        | ▼ 267 ms (+17 ms)     | Levíssimo atraso no ADS
+     ADS Strafe Speed     | x0,60         | ▼ x0,55 (-0,05)       | Movimento lateral sob mira mais lento
+
+ANÁLISE: O meio-termo perfeito para o Battle Royale do REDSEC. Oferece volume de fogo extra ideal para lidar com múltiplos oponentes com penalidades ergonômicas leves.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador de 40    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Tempo de ADS         | 250 ms        | ▼ 285 ms (+35 ms)     | Atraso perceptível no ADS
+     ADS Strafe Speed     | x0,60         | ▼ x0,50 (-0,10)       | Redução notável na mobilidade de mira
+
+ANÁLISE: Custo alto de 25 pontos e penalidades significativas de peso. Recomendado apenas se o volume de fogo extra for essencial para estratégias defensivas de supressão.
+
+
+4. CARREGADOR RÁPIDO DE 40 PROJÉTEIS — (30) PONTOS
+---------------------------------------------------
+Descrição oficial: "Carregador estendido com mag pull para recargas mais rápidas. Aumenta a capacidade à custa de velocidade de saque da arma e velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador 40 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Tempo de Recarga     | 2,384 s       | ▼ ~2,080 s (-304 ms)  | Recarga mais ágil mesmo estendida
+     Tempo de ADS         | 250 ms        | ▼ 290 ms (+40 ms)     | Pior tempo de ADS da categoria
+     ADS Strafe Speed     | x0,60         | ▼ x0,48 (-0,12)       | Grande peso lateral mirando
+
+ANÁLISE: Custo máximo de 30 pontos. Traz o máximo de balas com tempo de recarga excelente para situações intensas, mas cobra um preço ergonômico e de mobilidade muito severo.
+
+
+M433 — BOCAIS (ACESSÓRIOS DE BOCA)
+==================================
+NOTA: A M433 pode utilizar acessórios gerais de boca:
+- Compensador Linear (10 pts): Otimiza o recuo horizontal diagonal, ajudando a conter o desvio lateral característico a partir do 7º tiro.
+- Esconde-Flash (10 pts): Reduz a assinatura visual no disparo para manter a discrição sem afetar os dados de balística.
+- Supressor Padrão (20 pts): Elimina assinatura de disparo no minimapa e no mundo, sacrificando 7 pontos de dispersão do hipfire (40 → 33 na escala do jogo).

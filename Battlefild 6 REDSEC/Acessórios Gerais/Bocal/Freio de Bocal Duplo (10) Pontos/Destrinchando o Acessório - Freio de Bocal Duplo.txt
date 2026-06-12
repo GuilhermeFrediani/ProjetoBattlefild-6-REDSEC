@@ -1,0 +1,81 @@
+FREIO DE BOCAL DUPLO — (10) PONTOS
+=====================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Melhora o recuo vertical da arma."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Freio de Bocal Duplo é o bocal de controle de recuo vertical mais eficiente
+no ponto de equilíbrio custo/benefício. Com DOIS orifícios laterais simétricos,
+ele distribui os gases de escapamento de forma equilibrada — sem criar deriva
+lateral e sem penalidade no hipfire.
+
+2.1. MELHORA O RECUO VERTICAL (Médio)
+     Dois orifícios posicionados simetricamente nos lados do bocal expelem gases
+     simultaneamente para cima e para as laterais de forma balanceada. Isso gera
+     uma contra-força mais forte que o Freio de Boca Único (apenas 1 orifício)
+     sem criar desequilíbrio direcional. A mira sobe menos por tiro disparado,
+     tornando os sprays verticais mais fáceis de compensar manualmente.
+
+     → Ganho prático: O padrão de spray fica mais curto na direção vertical.
+       Armas de recuo moderado-alto passam a ser mais administráveis durante
+       rajadas de 10–15 tiros, especialmente em médio alcance (20–50 m).
+
+2.2. SEM PENALIDADE NO HIPFIRE
+     Diferente do Freio de Boca Único, os dois orifícios simétricos garantem
+     que os gases sejam expelidos de forma idêntica nos dois lados — não há
+     força direcional residual que interfira na trajetória do projétil durante
+     o hipfire. O hipfire permanece exatamente igual ao da arma sem acessório.
+
+     → Significa que este bocal é seguro para builds de curta distância que
+       precisam atirar da cintura eventualmente.
+
+2.3. DIFERENÇA PARA O FREIO DE BOCA ÚNICO
+     Único: 5 pts, melhora básica, PENALIZA hipfire
+     Duplo: 10 pts, melhora MÉDIA, SEM penalidade hipfire
+     → Se você tem 10 pontos disponíveis, o Duplo é sempre superior ao Único.
+
+2.4. TRADE-OFFS — O QUE PIORA?
+     ⚠️ Sem ocultação de minimapa — totalmente detectável ao disparar
+     ⚠️ Sem ocultação 3D — indicador de disparo aparece para inimigos
+     ⚠️ Não age sobre recuo horizontal, buildup ou recovery
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Velocidade do Projétil
+— Tempo de ADS
+— Mobilidade
+— Hipfire (neutro — sem penalidade)
+— Detecção no Minimapa (mantida)
+— Detecção 3D (mantida)
+— Recuo Horizontal
+— Acúmulo de Recuo (buildup)
+— Recuperação de Recuo (recovery)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds versáteis que precisam de controle de recuo sem sacrificar hipfire
+✔ Armas de alta cadência vertical como ARs e LMGs em médio alcance
+✔ Substituto direto e superior ao Freio de Boca Único quando há 10 pontos
+✔ Complemento ao Compensador Linear: Duplo cuida do recuo vertical, Linear
+  cuida do horizontal — combinação eficiente de 20 pts totais
+
+✘ Não use se a prioridade for buildup/recovery (Freio Compensado é melhor)
+✘ Não use se precisar de furtividade (qualquer supressor é necessário)
+
+
+5. COMPARATIVO RÁPIDO — BOCAIS DE RECUO VERTICAL
+-------------------------------------------------
+   Bocal                | Custo | Recuo Vert. | Hipfire   | Buildup | Recovery
+   ---------------------|-------|-------------|-----------|---------|--------
+   Freio de Boca Único  |  5 pt | ↓ Básico    | ↑ Piora   | —       | —
+   Freio de Bocal Duplo | 10 pt | ↓ Médio     | = Neutro  | —       | —
+   Freio Compensado     | 20 pt | ↓ Médio     | = Neutro  | ↓ Alto  | ↑ Sim

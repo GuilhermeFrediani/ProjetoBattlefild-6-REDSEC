@@ -1,0 +1,138 @@
+TR-7 — CURVA DE RECUO E ROTAS DE BUILD
+========================================
+
+
+PARTE 1: ANÁLISE DO SPRAY DA TR-7
+------------------------------------
+
+1.1. PARÂMETROS DE RECUO
+     — Quantidade de Recuo: 1,2° por tiro (MAIOR entre todos os ARs)
+     — Variação de Recuo: 47,1° (moderada)
+     — Cadência: 720 RPM (83,3 ms entre tiros)
+
+1.2. FASES DO SPRAY
+
+     FASE 1 — SUBIDA VERTICAL PURA (Tiros 1-4)
+     A TR-7 tem um recuo vertical de 1,2° por tiro — recuo vertical elevado. Isso significa que:
+     — Tiro 1: 1,2° acima do ponto de mira
+     — Tiro 2: 2,4° acumulado
+     — Tiro 3: 3,6° acumulado
+     — Tiro 4: 4,8° acumulado — já acima da zona da cabeça a 20m
+
+     Em apenas 4 tiros, a mira já acumula 4,8° de subida — uma subida
+     rápida e intensa.
+
+     Na prática: se você mira no peito, os tiros 1-2 ficam no peito,
+     o 3º atinge o pescoço, o 4º já passou da cabeça. Isso SIGNIFICA
+     que os tiros 3-4 são headshots NATURAIS se você mirar no tórax
+     e NÃO compensar o recuo.
+
+     → ESTRATÉGIA: Mira no peito → deixa o recuo subir → tiros 3-4
+       são headshots automáticos → 3 BTK garantido com 1-2 HS!
+
+     FASE 2 — SERPENTINA HORIZONTAL (Tiros 5+)
+     Após o 4º tiro, a variação de 47,1° entra em ação. O spray começa
+     a oscilar para esquerda e direita com violência. A cadência de 720
+     RPM oferece um intervalo de 83,3ms entre tiros, o que dá algum tempo
+     para ajustar, mas a amplitude de 47,1° é grande
+     o suficiente para que os tiros 5+ raramente acertem o alvo.
+
+     → Na Fase 2, a TR-7 vira uma "mangueira de incêndio" — spray
+       imprevisível que desperdiça as valiosas 20 balas do carregador.
+
+1.3. IMPLICAÇÃO CRÍTICA — BURST É OBRIGATÓRIO
+     A TR-7 DEVE ser atirada em bursts de 4-5 tiros. A Fase 1 (vertical)
+     é sua força — ela sobe naturalmente para a cabeça. A Fase 2 é sua
+     ruína — desperdiça balas. Estratégia ideal:
+
+     — Mire no peito do inimigo
+     — Dispare 4 tiros em burst (0,33 segundos)
+     — Os tiros 3-4 sobem naturalmente para a cabeça
+     — Solte o gatilho, deixe a mira baixar
+     — Repita
+
+     Com 20 balas a 4 por burst: 5 bursts por carregador. Cada burst
+     dura 250ms. É uma arma de PRECISÃO violenta, não de spray.
+
+
+PARTE 2: ROTAS DE BUILD
+--------------------------
+
+ROTA 1 — RUSH / CQC (0-20m) — "O DEMOLIDOR"
+Objetivo: Maximizar o TTK de 3 BTK em combate fechado
+
+Prioridade de acessórios:
+— Bocal: Freio de Boca Único (5 pts) — +5 hipfire por apenas 5 pts
+  Ou: Esconde-Flash (10 pts) — furtividade + utilidade
+— Cano: Cano Curto 17 (15 pts) — Hipfire +7 (40→47), preço de Vel Proj
+— Empunhadura: Empunhadura Dobrável (10 pts) — custo baixo, ajuda
+— Munição: FMJ Padrão (5 pts) — economia de pontos
+
+Build sugerida (Pick 100):
+  Cano Curto 17        15 pts
+  Freio de Boca Único   5 pts
+  Empunhadura Dobrável 10 pts
+  FMJ Padrão            5 pts
+  Mira Padrão           5 pts
+  Carregador Padrão    20 pts → Carregador de 25 (2 pts)
+  ─────────────────────────────
+  Total: 42 pts (sobram 58 pts para mira/scopes)
+
+Na ROTA 1, a TR-7 é MONSTRO: dano 33 + hipfire 47 + 3 BTK garantido.
+Em CQC, a Fase 2 do spray é irrelevante — os 4 primeiros tiros matam.
+
+ROTA 2 — FIELD CONTROL / MÉDIO (20-54m) — "O MARCANTE"
+Objetivo: Domar o recuo de 1,2° e manter precisão a média distância
+
+Prioridade de acessórios:
+— Bocal: Compensador de Flash (20 pts) — -25% recuo vert. (1,2°→0,9°)
+  Ou: Compensador Linear (10 pts) — -10% vert. (1,2°→1,08°)
+— Cano: Cano Estendido 20 (5 pts) — +162 m/s projétil = menos drop
+— Empunhadura: Angular Fino (25 pts) — -15% vert + -25% horiz (máximo controle)
+  Ou: 6H64 Vertical (20 pts) — -15% vert + -10% horiz
+— Munição: FMJ Padrão (5 pts) — economia
+
+Build sugerida (Pick 100):
+  Cano Estendido 20         5 pts
+  Compensador de Flash      20 pts
+  Empunhadura 6H64 Vertical 20 pts
+  FMJ Padrão                 5 pts
+  Mira 1,25X Zoom           10 pts
+  Carregador Padrão          5 pts
+  ─────────────────────────────
+  Total: 75 pts
+
+Com Comp. Flash + 6H64: recuo 1,2° × 0,75 × 0,85 = 0,765° por tiro
+→ O recuo efetivo cai para 0,765° por tiro — valor muito controlável.
+
+ROTA 3 — SNIPER SUPPORT / LONGO (54m+) — "O ATIRADOR"
+Objetivo: Maximizar a vantagem de dano 20 a longa distância
+
+Prioridade de acessórios:
+— Bocal: Supressor Padrão (20 pts) — furtividade + controle
+— Cano: Cano Estendido 20 (5 pts) — 810 m/s de projétil
+— Empunhadura: Angular Completa (25 pts) — máximo controle horizontal
+— Mira: 4,00X+ Zoom — essencial para longo alcance
+— Munição: Núcleo de Tungstênio (5 pts) — varamento through cover
+
+Build sugerida (Pick 100):
+  Cano Estendido 20          5 pts
+  Supressor Padrão           20 pts
+  Empunhadura Angular Comp.  25 pts
+  Mira 4,50X Zoom            10 pts
+  Núcleo de Tungstênio        5 pts
+  ─────────────────────────────
+  Total: 75 pts
+
+Na ROTA 3, a TR-7 se comporta como uma DMR de alta cadência.
+Dano 20 a longa distância = 5 BTK, TTK de 333ms — excelente.
+
+
+PARTE 3: NOTA SOBRE AS IMAGENS DE RECUO
+-----------------------------------------
+As 4 imagens de trajetória de recuo na pasta mostram o spray visual
+da TR-7 sem acessórios. A análise acima foi derivada dos valores
+numéricos de recuo (1,2°) e variação (47,1°) confirmados pelas imagens:
+— Padrão vertical acentuado nos primeiros tiros
+— Transição rápida para serpentina horizontal moderada
+— Confirmação de que bursts curtos são a tática ideal

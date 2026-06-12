@@ -1,0 +1,25 @@
+USG-90 — CANO EXT. PESADO DE 407 MM (5 PONTOS)
+================================================
+Pasta: Classes de Armas › SMT › USG-90 › Acessórios para USG-90 › Acessórios especificos da USG-90 › Cano › Canos personalizado especifico para USG-90 › Cano EXT.Pesado de 407 MM — (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano estendido e pesado que maximiza a velocidade do projétil e o controle de recuo vertical, ao custo de velocidade de transição de mira."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. VELOCIDADE DE PROJÉTIL E RECUO MELHORADOS ✔
+     — Velocidade do Projétil: 400 m/s → 520 m/s (+30%)
+     — Recuo Vertical: 0,6° → 0,51° (-15%)
+
+2.2. LEVES PENALIDADES
+     — Tempo de ADS: 167 ms → 183 ms (+16 ms)
+     — Mobilidade: 68 → 66 (-2)
+
+
+3. ANÁLISE E USO
+------------------
+✔ Excelente para combates a média distância — velocidade de projétil alta e recuo reduzido tornam a arma um laser. As penalidades são muito suaves e aceitáveis.

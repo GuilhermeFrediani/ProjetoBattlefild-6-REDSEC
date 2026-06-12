@@ -1,0 +1,22 @@
+M2010 ESR — CARREGADOR RÁPIDO DE 8 PROJÉTEIS (15 PONTOS)
+============================================================
+Pasta: Classes de Armas › Fuzil de Precição › M2010 ESR › Acessórios para  M2010 ESR › Acessórios especificos da M2010 ESR › Carregador › Carregador personalizado especificos para M2010 ESR › Carregador Rápido de 8 — (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador tático estendido de recarga rápida que aumenta a capacidade geral e otimiza as recargas ao custo de manuseio."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CAPACIDADE E RECARGA
+     — Carregador: 5 → 8 (+3)
+     — Tempo de Recarga: 3,100 s → 2,750 s (-350 ms)
+     — Tempo de ADS: 420 ms → 440 ms (+20 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ A melhor opção de carregador para a M2010 ESR. Aumenta a capacidade para 8 projéteis.

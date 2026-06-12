@@ -1,0 +1,24 @@
+USG-90 — CANO PESADO DE 264 MM (10 PONTOS)
+==========================================
+Pasta: Classes de Armas › SMT › USG-90 › Acessórios para USG-90 › Acessórios especificos da USG-90 › Cano › Canos personalizado especifico para USG-90 › Cano Pesado de 264 MM - (10) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano reforçado de tamanho padrão que melhora a estabilidade de recuo lateral sem alterar a velocidade do projétil."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. CONTROLE DE RECUO LATERAL MELHORADO ✔
+     — Variação de Recuo: 40,0° → 34,0° (-15%)
+     — Controle de Recuo: 58 → 61 (+3)
+
+2.2. SEM PENALIDADES
+     — Nenhuma alteração em tempo de ADS, mobilidade, ou velocidade de projétil.
+
+
+3. ANÁLISE E USO
+------------------
+✔ Melhor custo-benefício absoluto dos acessórios da USG-90 — upgrade de precisão horizontal sem nenhum trade-off por apenas 10 pontos.

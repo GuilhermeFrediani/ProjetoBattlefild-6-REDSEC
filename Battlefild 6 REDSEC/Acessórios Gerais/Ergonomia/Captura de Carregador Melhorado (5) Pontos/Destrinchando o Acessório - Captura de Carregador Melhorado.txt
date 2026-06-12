@@ -1,0 +1,60 @@
+CAPTURA DE CARREGADOR MELHORADO — (5) PONTOS
+=============================================
+Pasta: Acessórios Gerais › Ergonomia
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Retém o carregador com desengate aprimorado de alta velocidade. Melhora a prontidão
+de combate e a transição da arma após efetuar a recarga."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Captura de Carregador Melhorado (Enhanced Magazine Release) de 5 pontos é um acessório
+de trilho de manuseio focado em reduzir o tempo de ociosidade do soldado após a recarga:
+
+2.1. PRONTIDÃO DE COMBATE PÓS-RECARGA ✔
+     Quando um carregador vazio é retirado e um novo é inserido, existe uma pequena janela de tempo
+     (fração de segundo) onde a arma já está recarregada visualmente, mas o operador ainda está
+     concluindo a animação (como dar o tapa no ferrolho ou ajustar a pegada):
+     — Este acessório reduz o tempo de transição após o carregador travar no lugar.
+     — Permite que você atire ou corra frações de segundo mais rápido assim que as balas novas
+       são contadas na interface do jogo.
+     — Garante que você consiga reagir imediatamente se for surpreendido por um inimigo
+       durante o término da animação de recarga.
+
+2.2. ECONOMIA MÁXIMA (5 Pontos)
+     É um modificador tático prático de baixíssimo custo, muito útil para builds focadas
+     em manuseio e movimentação ágil.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Tempo de Recarga Bruto: Sem alterações (não acelera o movimento da animação de recarga em si;
+  para isso, utilize o Sinalizador de Carregador de 10 pts)
+— Recuo Vertical/Horizontal: Sem alterações
+— Tempo de Entrada em ADS: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds agressivas de rush onde recargas rápidas sob fogo são frequentes e perigosas
+✔ Para complementar a agilidade de armas que possuem recargas lentas por natureza
+✔ Quando restam 5 pontos Pick 100 e você deseja melhorar a reatividade após recarregar
+
+✘ Não recomendado se você costuma recarregar sempre em locais seguros/protegidos
+✘ Não substitui modificadores diretos de tempo de animação de recarga
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE ERGONOMA
+------------------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto ADS/Hip
+   --------------------------------|-------|-----------------------------|------------------------|----------------
+   Amortecedor de Reposição        |  5 pt | ↓ Recuo Visual (Weapon Shake)| Melhor rastreamento    | Neutro
+   Cobertura de Trilho             |  5 pt | ↑ Estabilidade do Manuseio  | Estabilização geral    | Neutro
+   Captura de Carregador Melhorado |  5 pt | ↑ Velocidade de Saída       | Transição pós-recarga  | Neutro
+   Sinalizador do Carregador       | 10 pt | ↑ Velocidade de Recarga     | Menor tempo de recarga | Neutro
+   Gatilho de Competição           | 15 pt | ↓ Atraso do Gatilho (Delay) | Disparo inicial rápido | Neutro

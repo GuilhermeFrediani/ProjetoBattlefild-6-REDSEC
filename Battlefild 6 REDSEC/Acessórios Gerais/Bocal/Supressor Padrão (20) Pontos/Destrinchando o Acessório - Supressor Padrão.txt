@@ -1,0 +1,87 @@
+SUPRESSOR PADRÃO — (20) PONTOS
+================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Remove o avistamento do mapa e oculta o avistamento no mundo ao disparar.
+Reduz a velocidade do projétil."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Supressor Padrão é o acessório de furtividade baseline — o ponto de entrada
+para builds stealth. Ele opera em duas frentes com um custo real de desempenho:
+
+2.1. REMOVE DO AVISTAMENTO NO MINIMAPA 2D
+     Ao disparar com o Supressor Padrão, você NÃO aparece como ponto vermelho
+     no minimapa 2D dos inimigos, desde que o alvo esteja a mais de 21 metros
+     de distância de você.
+
+     Limiar de proximidade (Patch 1.3.1.5): ~21 metros
+     → Inimigos dentro de 21 m ainda podem detectar os tiros no minimapa.
+       Isso é um design intencional para evitar que furtividade seja absoluta em CQB.
+
+     → Ganho prático: Você flanqueia, atira, e o inimigo não vê de onde veio o tiro
+       no radar. Tempo de reação do inimigo aumenta substancialmente, pois ele
+       precisa deduzir a posição pelo ângulo de dano ou som ambiente.
+
+2.2. OCULTA O AVISTAMENTO 3D NO MUNDO
+     Assim como o Esconde-Flash e o Compensador de Flash, o Alcance de Disparo
+     3D vai a 0 m. O indicador visual flutuante que normalmente aparece acima do
+     atirador na perspectiva inimiga é completamente eliminado ao disparar.
+
+     → Ganho prático: Ocultar o 3D E o minimapa ao mesmo tempo é o diferencial
+       dos supressores versus os bocais de ocultação simples (Esconde-Flash).
+
+2.3. REDUZ A VELOCIDADE DO PROJÉTIL ⚠️ PENALIDADE REAL
+     Esta é a trade-off mais importante do Supressor Padrão. O mecanismo interno
+     de absorção de gases do supressor retarda os propelentes antes de expeli-los,
+     o que reduz a velocidade de saída do projétil do cano.
+
+     O que isso significa na prática:
+     — Projéteis levam mais tempo para chegar ao alvo em médio/longo alcance
+     — Lead (antecipação do alvo em movimento) precisa ser maior
+     — Queda balística é ligeiramente mais pronunciada em distâncias longas
+     — Em armas que já têm baixa velocidade de projétil, a penalidade é mais sentida
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Tempo de ADS (sem penalidade, diferente de supressores mais pesados)
+— Mobilidade
+— Hipfire (sem penalidade)
+— Recuo (sem mudança em vertical, horizontal, buildup ou recovery)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds de flanqueamento e jogo furtivo em qualquer alcance
+✔ Situações onde a posição deve permanecer oculta após cada abate
+✔ Melhor custo-benefício de furtividade (20 pts vs. 25-30 dos supressores premium)
+✔ Armas de alta velocidade de projétil base onde a penalidade de velocidade
+  tem menor impacto absoluto (ex.: ARs com cano longo que já boost a velocidade)
+
+✘ Não use em armas de baixa velocidade de projétil (penalidade é muito sentida)
+✘ Não use se recuo for o maior problema — outros bocais são melhores
+✘ Não use dentro de 21 m em situações onde a posição não pode ser revelada
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA DE SUPRESSORES
+------------------------------------------------
+   Bocal                         | Custo | Minimapa | 3D Spot | Vel. Proj. | ADS  | Sway
+   -------------------------------|-------|----------|---------|-----------|------|-----
+   Supressor Padrão               | 20 pt | ✔ Oculta | ✔ Oculta| ↓ Reduz   | =    | =
+   Supresor Longo                 | 25 pt | ✔ Oculta | ✔ Oculta| ↑ Aumenta | = / ↓| ↑ Piora
+   Supressor Leve                 | 30 pt | ✔ Oculta | ✔ Oculta| = Neutro  | ↑ Melhor| =
+   Supressor para Curta Distância | 30 pt | ✔ Oculta | ✔ Oculta| ↓ Reduz   | =    | = / Hipfire ↑
+
+
+6. NOTA SOBRE O CUSTO NO PICK 100
+-----------------------------------
+O Supressor Padrão de 20 pts é o mais acessível da família. Os demais supressores
+custam 25–30 pts e entregam especializações diferentes (velocidade, ADS, hipfire).
+Para a maioria dos jogadores, o Padrão é o ponto de entrada ideal antes de investir
+em variantes premium para uma arma específica.

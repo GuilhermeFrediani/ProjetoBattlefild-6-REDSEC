@@ -1,0 +1,41 @@
+KV9 — CARREGADOR DE 23 PROJÉTEIS (25 PONTOS)
+============================================
+Pasta: Classes de Armas › SMT › KV9 › Acessórios para KV9 › Acessórios especificos da KV9 › Carregador › Carregador personalizado especifico para KV9 › Carregador de 23 Projéteis - (25) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Essencial para mitigar a fraqueza crítica de capacidade da KV9:
+
+2.1. CONCEITO DE "CARREGADOR ESTENDIDO"
+     — Aumenta a capacidade para 23 projéteis (+35% em relação ao padrão de 17), prolongando o tempo entre recargas.
+     — Adiciona peso, prejudicando a mobilidade e a agilidade de mira.
+
+2.2. CAPACIDADE EXTRA ✔
+     — Aumenta de 17 para 23 projéteis (+6).
+     — Com a cadência de 1080 RPM, o pente esvazia em ~1,28 segundos (contra 0,94s do padrão), ganhando 0,34s de fogo contínuo extra — crucial para a KV9.
+
+2.3. PENALIDADES
+     — Mobilidade cai de 68 para 64 (-4).
+     — ADS Strafe Speed cai para x0,67 (-10,6%).
+     — Sprint-to-Fire aumenta para 133 ms (+33 ms).
+
+
+3. ANÁLISE DE COMPORTAMENTO
+----------------------------
+— O ganho de 6 projéteis resolve a maior fraqueza da KV9, permitindo duelos mais seguros sem recarregar a cada engajamento.
+— As penalidades exigem um estilo mais controlado, com menos rush extremo.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para quase todas as builds de KV9, pois resolve sua fraqueza crítica de capacidade.
+✔ Excelente para manter a agressividade contínua.
+
+✘ Penalidades em mobilidade prejudicam builds de Entry Fragger puras.

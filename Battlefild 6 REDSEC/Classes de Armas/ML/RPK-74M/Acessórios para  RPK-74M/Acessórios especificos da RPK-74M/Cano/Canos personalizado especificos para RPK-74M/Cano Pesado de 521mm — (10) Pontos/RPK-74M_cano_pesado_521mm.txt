@@ -1,0 +1,24 @@
+RPK-74M — CANO PESADO DE 521MM (10 PONTOS)
+============================================
+Pasta: Classes de Armas › ML › RPK-74M › Acessórios para  RPK-74M › Acessórios especificos da RPK-74M › Cano › Canos personalizado especificos para RPK-74M › Cano Pesado de 521mm — (10) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano reforçado que reduz o recuo da arma ao custo de velocidade de mira."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CONTROLE DE RECUO
+     — Recuo Vertical: 0,65° → 0,55° (-15%)
+     — Variação de Recuo Horizontal: 35,0° → 31,5° (-10%)
+
+2.2. PENALIDADE DE ADS
+     — Tempo de ADS: 280 ms → 305 ms (+25 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Ideal para maximizar a estabilidade de tiro a médias e longas distâncias com recuo baixíssimo.

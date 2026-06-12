@@ -1,0 +1,88 @@
+SVDM — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+=========================================================
+Pasta: Classes de Armas › DMR › SVDM › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 48 (Curta Distância)
+     — Garante eliminação com exatamente 3 tiros no peito (3 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância. Headshots aplicam multiplicador massivo.
+
+1.2. DANO DE LONGA DISTÂNCIA: 38 (Piso Mínimo)
+     — O dano decai progressivamente para 38 em longas distâncias.
+     — Garante letalidade em exatamente 3 tiros no peito (3 BTK) mesmo a longa distância, mantendo consistência linear exemplar.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,50
+     — Aplica 48 x 1,50 = 72 de dano por tiro na cabeça a curta distância (efetivamente 2 BTK se um dos tiros for headshot: 72 + 48 = 120).
+     — A longa distância, headshots causam 38 x 1,50 = 57 de dano.
+
+1.4. CAD (Cadência de Disparo): 300 RPM
+     — Mecanismo semiautomático com cadência máxima de 300 RPM. Exige ritmo de gatilho preciso para gerenciar a estabilização de mira entre cada disparo. Esvazia o carregador padrão de 30 balas em aproximadamente 6,00 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 75 metros
+     — Alcance linear excelente de 75 metros para reter o dano máximo de 48.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 400 metros
+     — Limite mecânico do projétil semiautomático.
+
+1.7. VELOCIDADE DO PROJÉTIL: 800 m/s (Física de Bala)
+     — Velocidade balística inicial excelente, garantindo impacto quase instantâneo a médias distâncias.
+
+1.8. MULTIPLICADOR COLATERAL: x0,70
+     — Penetração moderada de corpos (retém 70% do dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 230 ms
+     — Entrada em mira de 230 ms, consideravelmente mais rápida que a classe ML e Rifles de Precisão, garantindo reatividade para combates inesperados.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 150 ms
+     — Tempo de transição de corrida para disparo de 150 ms.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,60
+     — Velocidade de caminhada lateral sob mira retida em ótimos 60%.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 30 Projéteis / 2,600 segundos
+     — Carregador padrão tático estendido de 30 projéteis (excelente volume para DMR).
+     — Tempo de recarga tática de 2,600 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 58
+     — Mobilidade equilibrada, oferecendo agilidade típica de atirador designado.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 25
+     — Dispersão ampla ao disparar de quadril. Hipfire recomendado apenas em extrema emergência.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 75
+     — Precisão inicial altíssima de spread ao mirar, garantindo agrupamentos excelentes.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 45
+     — Controle moderado. A cadência semiautomática exige disciplina no ritmo do gatilho.
+
+3.4. FORÇA DE RECUO VERTICAL: 1,2° por disparo
+     — Coice vertical pronunciado de 1,2° a cada tiro, necessitando de controle ativo para alinhar o tiro subsequente.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 45,0° (Padrão Centralizador Rápido)
+     — Oscilação lateral moderada, com centralização automática rápida entre disparos cadenciados.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura tática inimiga por 5,0 segundos ao causar dano.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — A recarga exige sair do modo ADS.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A SVDM vem equipada de fábrica com:
+5.1. CANO DE FÁBRICA 409MM — BÁSICO (10 Pontos)
+5.2. CARREGADOR PADRÃO DE 30 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA DE ALTA AMPLIAÇÃO INICIAL + SLOTS (10 Pontos)

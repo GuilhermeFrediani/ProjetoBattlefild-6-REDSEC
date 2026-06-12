@@ -1,0 +1,78 @@
+SUPRESSOR LEVE — (30) PONTOS
+==============================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Remove o avistamento do mapa e oculta o avistamento no mundo ao disparar.
+Melhora a velocidade de ADS."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Supressor Leve é o supressor focado em MOBILIDADE e AGILIDADE. Construído com
+materiais mais leves e estrutura minimalista, ele entrega furtividade completa
+sem sacrificar a velocidade de entrada em mira — sendo o preferido de jogadores
+agressivos que precisam de furtividade E reatividade em combate.
+
+2.1. REMOVE DO MINIMAPA 2D E OCULTA 3D
+     Limiar de proximidade: ~21 metros (mesmo de todos os supressores)
+     → Furtividade completa além de 21 m: sem ponto no radar, sem 3D spot.
+
+2.2. MELHORA A VELOCIDADE DE ADS ✔ GANHO EXCLUSIVO DESTA VARIANTE
+     O design leve reduz o peso total do cano + bocal, diminuindo a inércia
+     que o jogador precisa vencer para entrar em modo de mira. Isso se traduz
+     em milissegundos a menos para atingir o ADS completo.
+
+     O que isso significa na prática:
+     — A arma "abre" para a mira mais rápido a cada vez que você aperta o botão
+     — Vantagem em combates de médio alcance onde "quem mira primeiro" vence
+     — Muito valorizado em SMGs e ARs de jogo agressivo (rush + flanco)
+     — Compensa parcialmente a lentidão natural de ARs mais pesadas
+
+     → Este é o ÚNICO supressor que melhora o tempo de ADS. Os outros
+       supressores são neutros ou têm penalidade de oscilação (Longo).
+
+2.3. SEM PENALIDADE DE VELOCIDADE DE PROJÉTIL
+     Diferente do Supressor Padrão (que reduz velocidade) e do Longo
+     (que aumenta mas com sway), o Supressor Leve mantém a velocidade de
+     projétil neutra em relação à arma base. Não há perda nem ganho balístico.
+
+2.4. POR QUE CUSTA 30 PONTOS?
+     É o mais caro entre os supressores intermediários pois combina furtividade
+     completa + ganho de handling (ADS) sem penalidade de velocidade nem sway.
+     É o supressor mais premium para builds agressivas stealth.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Velocidade do Projétil (neutro)
+— Mobilidade de movimento
+— Hipfire
+— Recuo (buildup, recovery, vertical, horizontal)
+— Oscilação da arma (neutro — diferente do Supressor Longo)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds stealth + agressivas onde mobilidade e ADS rápido são prioridade
+✔ SMGs de alto RPM em flanqueamento: furtividade no radar + ADS ágil
+✔ ARs de jogo agressivo (rush + close peek) que precisam de furtividade
+✔ Jogadores que precisam de furtividade mas sentem que o ADS com supressores
+  normais é lento demais para seu ritmo de jogo
+
+✘ Não use se quiser boost de velocidade de projétil (use Supressor Longo)
+✘ Não use em builds de sniping onde ADS speed não compensa o custo de 30 pts
+✘ O custo alto (30 pts) exige avaliação cuidadosa no Pick 100
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA DE SUPRESSORES
+------------------------------------------------
+   Bocal                         | Custo | Minimapa | Vel. Proj. | ADS Speed  | Sway
+   -------------------------------|-------|----------|-----------|-----------|------
+   Supressor Padrão               | 20 pt | ✔ Oculta | ↓ Reduz   | = Neutro  | =
+   Supresor Longo                 | 25 pt | ✔ Oculta | ↑ Aumenta | = Neutro  | ↑ Piora
+   Supressor Leve                 | 30 pt | ✔ Oculta | = Neutro  | ↑ MELHORA | =
+   Supressor para Curta Distância | 30 pt | ✔ Oculta | ↓ Reduz   | = Neutro  | = / Hipfire↑

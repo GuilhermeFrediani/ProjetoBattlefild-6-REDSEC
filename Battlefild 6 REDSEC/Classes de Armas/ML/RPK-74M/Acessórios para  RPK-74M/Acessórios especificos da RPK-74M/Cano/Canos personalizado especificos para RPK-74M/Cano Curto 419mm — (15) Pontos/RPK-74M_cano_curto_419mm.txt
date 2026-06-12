@@ -1,0 +1,24 @@
+RPK-74M — CANO CURTO 419MM (15 PONTOS)
+============================================
+Pasta: Classes de Armas › ML › RPK-74M › Acessórios para  RPK-74M › Acessórios especificos da RPK-74M › Cano › Canos personalizado especificos para RPK-74M › Cano Curto 419mm — (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano curto projetado para dar agilidade à metralhadora leve às custas de velocidade balística."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. AGILIDADE TIPO SMT
+     — Mobilidade: 52 → 56 (+4)
+     — Tempo de ADS: 280 ms → 245 ms (-35 ms)
+
+2.2. PENALIDADE BALÍSTICA
+     — Velocidade do Projétil: 730 m/s → 620 m/s (-15%)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Melhor escolha para converter a RPK-74M em um rifle tático de assalto agressivo.

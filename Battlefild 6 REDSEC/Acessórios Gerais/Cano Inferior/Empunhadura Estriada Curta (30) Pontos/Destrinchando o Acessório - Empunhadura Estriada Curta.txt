@@ -1,0 +1,57 @@
+EMPUNHADURA ESTRIADA CURTA — (30) PONTOS
+=========================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura curta e compacta com superfície estriada. Melhora a dispersão (spread)
+ao atirar sem mirar (hip-fire) e melhora a velocidade de entrada em mira (ADS Speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Estriada Curta de 30 pontos é um acessório híbrido de alta versatilidade
+focado na transição rápida de combate a curta distância:
+
+2.1. PRECISÃO NO HIP-FIRE (Tiro no Quadril) ✔
+     O formato curto com ranhuras estriadas oferece um apoio firme e rápido para a mão de suporte:
+     — Reduz o diâmetro da dispersão inicial do tiro livre (hip-fire), permitindo que tiros
+       "da cintura" acertem com maior consistência.
+
+2.2. MELHORIA NA VELOCIDADE DE ADS (Mira Rápida) ✔
+     Seu design encurtado e leveza estrutural reduzem o peso na ponta inferior da arma:
+     — Aumenta a velocidade de entrada em mira (ADS Speed) para situações onde o combate
+       exige uma transição instantânea de quadril para mira óptica.
+
+2.3. CUSTO PREMIUM INTERMEDIÁRIO (30 Pontos)
+     Custando 30 pontos, ela é voltada para builds híbridas de assalto agressivo. É a escolha
+     ideal para quem deseja alta reatividade (ADS) e precisão de quadril (Hip-fire) sem precisar
+     equipar lasers chamativos ou empunhaduras de 45 pts.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical/Horizontal: Sem alterações (neutra nos eixos de coice)
+— Velocidade de Movimento Geral: Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de assalto e SMGs em builds híbridas e agressivas ("Run & Gun")
+✔ Combates dinâmicos a curta e média distância que exigem disparos de quadril seguidos
+  de mira rápida (ADS)
+
+✘ Não use se o principal problema da sua arma for o controle físico de recuo vertical/horizontal
+✘ Evite se você joga exclusivamente em modo defensivo/estático de longa distância
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Hip-fire   | ADS Speed | Recuo Vert. | Recuo Horiz.
+   ----------------------------|-------|------------|-----------|-------------|--------------
+   Empunhadura Com Nervura     | 20 pt | ↓ Melhora  | = Neutro  | Neutro      | Neutro
+   Empunhadura Estriada Curta  | 30 pt | ↓ Melhora  | ↑ Aumenta | Neutro      | Neutro
+   Empunhadura Pequena Dobráv. | 20 pt | ↓ Melhora  | ⚠️ Piora   | Neutro      | ↓ Reduz
+   Empunhadura Perfil Discreto | 45 pt | Neutro     | ↑↑ MÁXIMO | ↓ Reduz     | Neutro

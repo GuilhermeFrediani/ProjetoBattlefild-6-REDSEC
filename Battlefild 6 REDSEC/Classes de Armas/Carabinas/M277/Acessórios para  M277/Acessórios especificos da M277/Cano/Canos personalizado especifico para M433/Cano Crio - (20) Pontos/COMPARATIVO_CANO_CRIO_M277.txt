@@ -1,0 +1,52 @@
+COMPARATIVO - CANO CRIO (20 PONTOS) vs CANOS EXISTENTES - M277
+
+=== CANO CRIO (20 PONTOS) ===
+- Custo: 20 Pontos
+- Efeito Principal: Redução de calor máxima, Cadência +5%
+- Tipo: Cano Criogênico
+- Vantagem: Permite disparos prolongados sem overheating, aumenta DPS sustentado
+
+=== CANOS EXISTENTES NA M277 ===
+
+1. Cano Fuzil 16 Estendido (15pts)
+   - Vel +25% (725 m/s), Alcance 3D +20% (72m), ADS +15ms
+   - Foco: Velocidade de projétil e alcance
+
+2. Cano 16 Ext. Pesado (10pts)
+   - Vel +30% (754 m/s), Recuo Vert -15% (0.61°), ADS +25ms
+   - Foco: Velocidade máxima + controle de recuo
+
+3. Cano 13 Pesado (10pts)
+   - Recuo Vert -12.5% (0.63°), ADS +5ms
+   - Foco: Controle de recuo puro
+
+4. Cano 13 Leve (20pts)
+   - Mobilidade +3 (65), ADS Strafe +10.7%, ADS -15ms (175ms)
+   - Foco: Mobilidade e agilidade
+
+=== ANÁLISE COMPARATIVA ===
+
+CUSTO-BENEFÍCIO:
+- Cano Crio (20pts) vs Cano 13 Leve (20pts): Mesmo custo, focos diferentes
+  * Crio: DPS sustentado (cadência +5%)
+  * Leve: Mobilidade e agilidade
+
+- Cano Crio (20pts) vs Canos de 10-15pts: Custo maior, mas efeito único
+  * Redução de calor é irrelevante em combate curto
+  * Brilha em suppressão prolongada e combate contra múltiplos alvos
+
+USO IDEAL:
+- Cano Crio: Suppressão, combate prolongado, múltiplos alvos
+- Cano Estendido: Engajamentos de média-longa distância
+- Cano Pesado: Controle de recuo para precisão
+- Cano Leve: Rush e mobilidade
+
+RECOMENDAÇÃO:
+- Para builds de suppressão e suporte: Cano Crio
+- Para builds versáteis: Cano Estendido ou Pesado
+- Para builds de rush: Cano Leve
+
+=== IMPACTO NO META ===
+- Cano Crio não substitui Cano Estendido para alcance
+- Complementa builds de suppressão que já usam acessórios de controle
+- Sinergia com empunhaduras de controle e bocais de supressor

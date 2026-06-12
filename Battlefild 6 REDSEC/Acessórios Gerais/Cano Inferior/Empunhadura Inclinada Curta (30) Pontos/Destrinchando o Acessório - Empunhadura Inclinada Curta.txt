@@ -1,0 +1,56 @@
+EMPUNHADURA INCLINADA CURTA — (30) PONTOS
+==========================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura curta com inclinação ergonômica tática. Melhora a dispersão (spread)
+ao atirar sem mirar (hip-fire) e melhora a velocidade de movimento ao mirar (ADS strafe speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Inclinada Curta de 30 pontos foi projetada para dar agilidade de movimento
+lateral e precisão a curta distância em uma única peça:
+
+2.1. PRECISÃO NO HIP-FIRE (Tiro no Quadril) ✔
+     O formato curto com inclinação anatômica oferece um apoio de mão de suporte firme,
+     reduzindo a dispersão (cone de fogo) inicial ao disparar da cintura (hip-fire):
+     — Aumenta a taxa de acerto em CQB a curtíssima distância (0 a 10m).
+
+2.2. AUMENTO NA VELOCIDADE DE STRAFE EM ADS (Movimentação Lateral) ✔
+     Esta é a vantagem ergonômica marcante:
+     — Permite que você ande lateralmente (strafe) mais rápido enquanto está mirando (ADS).
+     — Torna o jogador um alvo mais ágil e evasivo durante as trocas de tiros.
+
+2.3. HÍBRIDO COMPLETO DE CURTO ALCANCE (30 Pontos)
+     Custando 30 pontos, ela une o bônus de hip-fire com o bônus de velocidade de movimentação
+     lateral (strafe), tornando-se uma escolha excelente para combates urbanos dinâmicos.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical/Horizontal: Sem alterações (neutra)
+— Tempo de Entrada em ADS: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds ágeis de SMG ou AR para combate reativo próximo em arenas fechadas
+✔ Jogadores que utilizam a movimentação de strafe lateral constante durante trocas de tiros
+✔ Combinação excelente com lasers para otimizar o combate de quadril móvel
+
+✘ Não use em armas voltadas a confrontos estáticos ou de longo alcance
+✘ Evite se você precisa de controle do coice (recuo vertical/horizontal) físico da arma
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Hip-fire   | ADS Strafe Speed | Recuo Vert. | Recuo Horiz.
+   ----------------------------|-------|------------|------------------|-------------|--------------
+   Empunhadura Slim            | 15 pt | Neutro     | ↑ Aumenta        | Neutro      | ↓ Reduz
+   Empunhadura Inclinada Curta | 30 pt | ↓ Melhora  | ↑ Aumenta        | Neutro      | Neutro
+   Empunhadura Estriada Curta  | 30 pt | ↓ Melhora  | Neutro (ADS Speed)| Neutro     | Neutro
+   Empunhadura Perfil Discreto | 45 pt | Neutro     | Neutro           | ↓ Reduz     | Neutro

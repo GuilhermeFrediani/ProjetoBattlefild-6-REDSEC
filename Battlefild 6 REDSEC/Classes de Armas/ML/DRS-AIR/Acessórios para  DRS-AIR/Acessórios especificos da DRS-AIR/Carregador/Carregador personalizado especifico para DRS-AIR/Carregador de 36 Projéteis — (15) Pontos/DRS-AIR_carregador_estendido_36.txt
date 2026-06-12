@@ -1,0 +1,23 @@
+DRS-AIR — CARREGADOR DE 36 PROJÉTEIS (15 PONTOS)
+=================================================
+Pasta: Classes de Armas › ML › DRS-AIR › Acessórios para  DRS-AIR › Acessórios especificos da DRS-AIR › Carregador › Carregador personalizado especifico para DRS-AIR › Carregador de 36 Projéteis — (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido com maior capacidade de projéteis ao custo de velocidade de movimento."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CAPACIDADE AUMENTADA
+     — Carregador: 30 → 36 (+6, +20%)
+
+2.2. LEVE PENALIDADE DE PESO
+     — Mobilidade: 50 → 48 (-2)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Upgrade confortável para lidar com múltiplos oponentes sem comprometer excessivamente a agilidade.

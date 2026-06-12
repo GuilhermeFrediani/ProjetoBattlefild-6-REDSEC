@@ -1,0 +1,23 @@
+SVDM — CARREGADOR DE 20 PROJÉTEIS (45 PONTOS)
+================================================
+Pasta: Classes de Armas › DMR › SVDM › Acessórios para  SVDM › Acessórios especificos da SVDM › Carregador › Carregador personalizado especificos para SVDM › Carregador de 20 Projéteis — (45) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador de tambor de alta capacidade e balística aprimorada de letalidade."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. DANO E CAPACIDADE
+     — Carregador: 30 → 20 (-10)
+     — Dano Base (DAN): 48 → 52 (+4)
+     — Mobilidade: 58 → 54 (-4)
+     — Tempo de Recarga: 2,600 s → 3,000 s (+400 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Custo massivo, mas o ganho de dano para 52 permite eliminar inimigos com exatamente 2 tiros no peito (2 BTK) a curta distância.

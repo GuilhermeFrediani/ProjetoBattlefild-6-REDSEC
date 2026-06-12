@@ -1,0 +1,183 @@
+NVO-228E — CANOS PERSONALIZADOS ESPECÍFICOS
+============================================
+
+
+1. CANO CURTO DE 409mm — (15) PONTOS
+---------------------------------------
+Descrição oficial: "Cano modificado que melhora a precisão do disparo sem visada e permite uma transição rápida para a mira da arma, mas reduz a velocidade do projétil."
+
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Cano Curto 409mm | Impacto
+     ----------------------|---------------|--------------------|----------------------------
+     Disparo sem Visada    | 40            | 47 (+7)            | Hipfire forte como SMG
+     Vel. do Projétil      | 671 m/s       | ~536 m/s (-20%)    | Queda severa de velocidade
+     Precisão              | 24            | 24 (igual)         | Sem mudança
+     Controle              | 41            | 41 (igual)         | Sem mudança
+     Mobilidade            | 52            | 52 (igual)         | Sem mudança
+     Recuo                 | 0,8°          | 0,8° (igual)       | Sem mudança
+     Variação              | 36,8°         | 36,8° (igual)      | Sem mudança
+
+ANÁLISE: O Cano Curto dá hipfire 47 — hipfire elevado para combate de quadril.
+Para a NVO-228E (que já tem a melhor precisão ADS), o hipfire 47
+permite duelos sem mira a 5-10m sem sacrifício de controle.
+A queda de velocidade (-135 m/s) é grave, mas aceitável em CQC.
+
+Ideal para: ROTA 1 (CQC). Em ROTA 2/3, o Estendido é sempre superior.
+
+
+2. CANO ESTENDIDO DE 458mm — (5) PONTOS
+-------------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Cano Estendido 458mm | Impacto
+     ----------------------|---------------|------------------------|----------------------------
+     Vel. do Projétil      | 671 m/s       | ▲830 m/s (+24%)        | Velocidade excepcional
+     Disparo sem Visada    | 40            | 40 (igual)             | Sem mudança
+     Precisão              | 24            | 24 (igual)             | Sem mudança
+     Controle              | 41            | 41 (igual)             | Sem mudança
+     Mobilidade            | 52            | 52 (igual)             | Sem mudança
+     Recuo                 | 0,8°          | 0,8° (igual)           | Sem mudança
+     Variação              | 36,8°         | 36,8° (igual)          | Sem mudança
+
+ANÁLISE: 830 m/s + variação 36,8° = uma combinação de alta precisão.
+A 830 m/s, o projétil atinge 100m em 0,120s. Com variação de apenas
+36,8°, a bala vai EXATAMENTE onde você mira. É o cano definitivo
+para a NVO-228E em ROTAS 2 e 3.
+
+Ideal para: ROTAS 2 e 3. O melhor cano para a identidade da arma.
+
+
+3. CANO LEVE DE 409mm — (20) PONTOS
+--------------------------------------
+Descrição oficial: "Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Cano Leve 409mm | Impacto
+     ----------------------|---------------|-------------------|----------------------------
+     Mobilidade            | 52            | 56 (+4)           | Mais agilidade
+     Disparo sem Visada    | 40            | 40 (igual)        | Sem mudança
+     Precisão              | 24            | 24 (igual)        | Sem mudança
+     Controle              | 41            | 41 (igual)        | Sem mudança
+     Vel. do Projétil      | 671 m/s       | 671 m/s (igual)   | Sem mudança
+     Recuo                 | 0,8°          | 0,8° (igual)      | Sem mudança
+     Variação              | 36,8°         | 36,8° (igual)     | Sem mudança
+
+ANÁLISE: O Cano Leve dá +4 Mobilidade (52→56) por 20 pts. Na NVO-228E
+que já tem controle excelente, a mobilidade adicional é um luxu. O
+Cano Estendido (5 pts) oferece mais valor prático (830 m/s) por menos
+pontos. O Cano Leve só faz sentido em builds agressivas com Polímero.
+
+Ideal para: Builds agressivas ROTA 1 que combinam com Invólucro de
+Polímero para strafe máximo. Custo-benefício inferior ao Estendido.
+
+
+4. CANO CRIO — (20) PONTOS
+--------------------------
+Descrição oficial: "Cano criogênico que reduz drasticamente o calor gerado durante disparos prolongados, permitindo cadência aumentada sem overheating."
+
+TABELA COMPARATIVA:
+     Métrica              | NVO-228E Base | + Cano Crio           | Impacto
+     ----------------------|---------------|-----------------------|----------------------------
+     Cadência             | 654 RPM       | ▲ ~687 RPM (+5%)      | DPS sustentado aumentado
+     Superaquecimento     | Alto          | ▼ Mínimo              | Disparos prolongados sem pausa
+     Veloc. do Projétil   | 671 m/s       | 671 m/s (igual)       | Sem alteração
+     Recuo Vertical       | 0,8°          | 0,8° (igual)          | Sem alteração
+
+ANÁLISE: Cano especializado para suppressão prolongada. Aumenta a cadência em 5% e elimina praticamente o superaquecimento, permitindo fogo contínuo sem interrupções. Ideal para combate contra múltiplos alvos ou defesa de objetivos. Não melhora velocidade de projétil ou alcance.
+
+Ideal para: Builds de suppressão e suporte (ROTA 2/3). Para builds versáteis, o Cano Estendido (5 pts) ainda é superior.
+
+
+NVO-228E — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+====================================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+------------------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Carregador Rápido 30 | Impacto
+     ----------------------|---------------|------------------------|----------------------------
+     Carregador            | 30            | 30 (igual)             | Sem mudança na capacidade
+     Tempo de Recarga      | 2,500s        | 2,212s (-288ms)        | 11,5% mais rápido
+     Mobilidade            | 52            | 50 (-2)                | Penalidade leve
+     Sprint-to-Fire        | 167 ms        | 200 ms (+33ms)         | Ligeiramente mais lento
+     Strafe Speed          | x0,60         | x0,60 (igual)          | Sem mudança
+
+ANÁLISE: O Carregador Rápido de 30 mantém a capacidade mas reduz a
+recarga em 288ms. Como a NVO-228E NÃO recarrega em mira aberta, a
+recarga de 2,5s é mais prejudicial que nas outras ARs. Reduzir para
+2,212s é valioso — especialmente considerando que você precisa sair
+de ADS para recarregar.
+
+Ideal para: Todas as rotas. O Carregador Rápido de 30 é o melhor
+custo-benefício da NVO-228E — resolve a fraqueza principal (recarga).
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+----------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Carregador 36  | Impacto
+     ----------------------|---------------|------------------|----------------------------
+     Carregador            | 30            | 36 (+6)          | +20% capacidade
+     Mobilidade            | 52            | 48 (-4)          | Penalidade moderada
+     Strafe Speed          | x0,60         | x0,54 (-10%)     | Menos esquiva
+     Sprint-to-Fire        | 167 ms        | 200 ms (+33ms)   | Mais lento
+     Tempo de Recarga      | 2,500s        | 2,500s (igual)   | Sem mudança
+
+ANÁLISE: +6 balas por 15 pts, com penalidades de mobilidade. Na
+NVO-228E de 654 RPM, 36 balas = 3,3s de spray. Útil em ROTA 2 para
+engajamentos múltiplos. Mas o Carregador Rápido de 30 (10 pts) resolve
+a recarga por menos pontos, e a capacidade de 30 já é suficiente
+para 3-4 kills com o dano de 33.
+
+Ideal para: ROTA 2 onde engajamentos múltiplos são comuns. O Carregador
+de 36 é bom, mas o Rápido de 30 é melhor custo-benefício.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+----------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Carregador 40  | Impacto
+     ----------------------|---------------|------------------|----------------------------
+     Carregador            | 30            | 40 (+10)         | +33% capacidade
+     Mobilidade            | 52            | 48 (-4)          | Penalidade moderada
+     Strafe Speed          | x0,60         | x0,54 (-10%)     | Menos esquiva
+     Sprint-to-Fire        | 167 ms        | 200 ms (+33ms)   | Mais lento
+     Tempo de Recarga      | 2,500s        | 2,500s (igual)   | Sem mudança
+
+ANÁLISE: Mesmas penalidades do Carregador de 36 mas com +4 balas
+adicionais por 10 pts extras. 40 balas a 654 RPM = 3,67s de spray
+contínuo. Útil para supressão sustentada, mas 25 pts é caro. Os 10
+pontos extras sobre o Carregador de 36 são melhor investidos em
+qualquer acessório de controle.
+
+Ideal para: Jogadores que valorizam capacidade máxima e não se
+importam com o custo. Para a maioria, o Carregador de 36 (15 pts)
+ou o Rápido de 30 (10 pts) são melhores escolhas.
+
+
+4. CARREGADOR RÁPIDO DE 40 PROJÉTEIS — (30) PONTOS
+------------------------------------------------------
+TABELA COMPARATIVA:
+
+     Métrica              | NVO-228E Base | + Carregador Rápido 40 | Impacto
+     ----------------------|---------------|------------------------|----------------------------
+     Carregador            | 30            | 40 (+10)               | +33% capacidade
+     Tempo de Recarga      | 2,500s        | ~2,212s (-288ms)       | Recarga mais rápida
+     Mobilidade            | 52            | ~46 (-6)               | Penalidade forte
+     Strafe Speed          | x0,60         | x0,54 (-10%)           | Menos esquiva
+     Sprint-to-Fire        | 167 ms        | ~233 ms (+66ms)        | Significativamente mais lento
+
+ANÁLISE: O "tudo em um" — capacidade + recarga rápida. Porém, a 30
+pontos, consome 30% do Pick 100. As penalidades acumuladas (-6 mob,
++66ms sprint, -10% strafe) são pesadas. Para a NVO-228E que já é
+lenta (654 RPM), a perda de mobilidade adicional é sentida.
+
+Ideal para: Apenas builds focadas em supressão sustentada (ROTA 2/3).
+Para a maioria, o Rápido de 30 (10 pts) + pontos em mira é superior.

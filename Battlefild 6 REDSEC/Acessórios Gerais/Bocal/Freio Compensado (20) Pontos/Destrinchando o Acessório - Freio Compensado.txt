@@ -1,0 +1,82 @@
+FREIO COMPENSADO — (20) PONTOS
+================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Minimiza o acúmulo de recuo e melhora a recuperação do recuo."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Freio Compensado é o bocal mais poderoso para controle de recuo SUSTENTADO.
+Diferente dos freios simples que atuam apenas sobre o valor bruto de recuo,
+o Freio Compensado age sobre o COMPORTAMENTO do recuo ao longo do tempo:
+
+2.1. MINIMIZA O ACÚMULO DE RECUO (Recoil Buildup)
+     O acúmulo de recuo é a intensificação progressiva do coice a cada tiro.
+     Sem controle, o tiro 1 é suave, o tiro 10 já bate com força 3x maior.
+     O Freio Compensado tem orifícios múltiplos que distribuem os gases de
+     escape de forma mais uniforme, reduzindo o efeito "estica de mola" — a
+     arma não "escala" tão rápido para o recuo máximo durante rajadas longas.
+
+     → Ganho prático: Do tiro 1 ao tiro 20, a intensidade do coice permanece
+       mais CONSISTENTE. Muito mais fácil compensar manualmente pois o valor
+       a compensar não aumenta tanto ao longo da rajada.
+
+2.2. MELHORA A RECUPERAÇÃO DO RECUO (Recoil Recovery)
+     Após o último tiro de uma rajada, a mira precisa voltar ao centro.
+     O Freio Compensado acelera esse reset. Para jogadores que usam tap fire
+     ou burst fire (rafadas curtas com pausas), isso significa que a janela
+     entre rajadas é menor — o seguinte burst começa com a mira mais próxima
+     da posição original, resultando em maior precisão acumulada.
+
+     → Ganho prático: Burst fire e tap fire ficam muito mais letais. O ritmo
+       de disparo pode ser mais rápido sem sacrificar precisão.
+
+2.3. DIFERENÇA CHAVE FRENTE AO FREIO DE BOCAL DUPLO
+     O Freio de Bocal Duplo reduz recuo vertical bruto — é um "amortecedor".
+     O Freio Compensado vai além: ele controla a PROGRESSÃO e o RESET do recuo.
+     Em confrontos de média/longa distância onde rajadas de 10+ tiros são comuns,
+     o Freio Compensado entrega mira mais controlável durante e após o spray.
+
+2.4. TRADE-OFFS — O QUE PIORA?
+     ⚠️ Custo de 20 pontos (alto — equivale a acessórios de alto impacto)
+     ⚠️ Sem ocultação de minimapa ou 3D Spot — totalmente detectável ao disparar
+     ⚠️ Não age sobre recuo horizontal
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Velocidade do Projétil
+— Tempo de ADS
+— Mobilidade
+— Hipfire
+— Detecção no Minimapa (mantida)
+— Detecção 3D (mantida)
+— Recuo Horizontal
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Confrontos de médio-longo alcance com disparo automático (25–60 m+)
+✔ Armas de alta cadência onde o buildup de recuo escala rápido (ex.: LMGs, ARs)
+✔ Jogadores que preferem fazer spray longo contínuo em vez de burst
+✔ Builds competitivas de controle onde furtividade não é prioridade
+✔ Complemento perfeito com Compensador Linear: Freio Compensado cuida do
+  buildup/recovery vertical, Compensador Linear cuida do drift horizontal
+
+✘ Não use em pistolas ou shotguns (mecânica de buildup não se aplica)
+✘ Não use se precisar de furtividade (supressor é necessário nesses casos)
+✘ Avalie bem o custo de 20 pts no sistema Pick 100
+
+
+5. COMPARATIVO RÁPIDO — BOCAIS DE CONTROLE SEM OCULTAÇÃO
+----------------------------------------------------------
+   Bocal                     | Custo | Recuo Vert. | Buildup     | Recovery
+   --------------------------|-------|-------------|-------------|--------
+   Freio de Boca Único       |  5 pt | ↓ Básico    | —           | —
+   Freio de Bocal Duplo      | 10 pt | ↓ Médio     | —           | —
+   Freio Compensado          | 20 pt | ↓ Médio     | ↓ ALTO      | ↑ SIM

@@ -1,0 +1,66 @@
+CZEA1 — CANOS PERSONALIZADOS ESPECÍFICOS
+==========================================
+
+1. CANO ESTENDIDO (16.2" CORTADO) — (5) PONTOS
+----------------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | CZEA1 Base    | + Cano Estendido 16.2" | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Veloc. do Projétil   | 360 m/s       | ▲ 450 m/s (+25%)       | Projétil mais rápido
+     Tempo de ADS         | 167 ms        | 167 ms (igual)         | Sem alteração
+     Dano                 | 25            | 25 (igual)             | Sem alteração
+     Recuo Vertical       | 0,7°          | 0,7° (igual)           | Sem alteração
+     Variação de Recuo    | 59,1°         | 59,1° (igual)          | Sem alteração
+
+ANÁLISE: O Cano Estendido de 16.2" aumenta a velocidade do projétil em +25% (para 450 m/s), melhorando o hit registration a distâncias médias (20-35m). É uma excelente opção tática de baixo custo (5 pts) para jogadores que desejam estender a eficácia da CZEA1 fora de cenários estritamente de combate urbano fechado (CQC).
+
+
+2. CANO PESADO (7.7" FINO) — (20) PONTOS
+-----------------------------------------
+Descrição oficial: "Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | CZEA1 Base    | + Cano Pesado 7.7"     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Mobilidade           | 68            | ▲ 72 (+4)              | Maior agilidade geral
+     Tempo de ADS         | 167 ms        | 167 ms (igual)         | Sem alteração
+     Disparo sem Visada   | 47            | 47 (igual)             | Sem alteração
+     Veloc. do Projétil   | 360 m/s       | 360 m/s (igual)        | Sem alteração
+
+ANÁLISE: Embora chamado de "Cano Pesado", o acessório é um cano aliviado de 7.7" que otimiza a movimentação e eleva a Mobilidade de 68 para 72. É altamente indicado para builds focadas em flancos rápidos e combate ultra reativo de corrida.
+
+
+CZEA1 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+=================================================
+
+1. CARREGADOR DE 35 PROJÉTEIS — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | CZEA1 Base    | + Carregador de 35     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 35 (+5)              | Maior capacidade de fogo
+     Mobilidade           | 68            | ▼ 64 (-4)              | Penalidade de peso
+     ADS Strafe Speed     | x0,75         | ▼ x0,67 (-10,6%)       | Movimento mais lento mirando
+     Sprint-to-Fire       | 100 ms        | ⚠️ 133 ms (+33 ms)    | Pior tempo de reação
+
+ANÁLISE: Adiciona +5 projéteis ao carregador ao custo de penalidades em mobilidade e tempo de reação (sprint-to-fire sobe para 133 ms e velocidade mirando cai). Recomendado apenas se o jogador precisar de margem de erro extra para engajar múltiplos alvos.
+
+
+2. CARREGADOR RÁPIDO DE 35 PROJÉTEIS — (20) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador estendido com mag pull para recargas mais rápidas. Aumenta a capacidade à custa de velocidade de movimento e de saque da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | CZEA1 Base    | + Carregador Rápido 35 | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 35 (+5)              | Maior capacidade de fogo
+     Tempo de Recarga     | 2,217 s       | ▼ 1,962 s (-255 ms)    | Recarga 11.5% mais veloz
+     Mobilidade           | 68            | ▼ 62 (-6)              | Penalidade de peso acentuada
+     ADS Strafe Speed     | x0,75         | ▼ x0,67 (-10,6%)       | Movimento mais lento mirando
+     Sprint-to-Fire       | 100 ms        | ⚠️ 167 ms (+67 ms)    | Pior tempo de reação geral
+
+ANÁLISE: Combina capacidade aumentada com recarga tática reduzida para menos de 2 segundos (1,962 s). Excelente para manter a agressividade contínua, embora a penalidade de Sprint-to-Fire (+67 ms) mude sensivelmente o ritmo do rush de corrida tática, exigindo pré-mira.

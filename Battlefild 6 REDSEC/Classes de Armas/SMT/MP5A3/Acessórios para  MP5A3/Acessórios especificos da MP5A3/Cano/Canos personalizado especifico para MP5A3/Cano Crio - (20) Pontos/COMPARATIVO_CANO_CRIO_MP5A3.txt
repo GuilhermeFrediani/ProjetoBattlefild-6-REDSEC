@@ -1,0 +1,34 @@
+COMPARATIVO - CANO CRIO (20 PONTOS) vs CANOS EXISTENTES - MP5A3
+
+=== CANO CRIO (20 PONTOS) ===
+- Custo: 20 Pontos
+- Efeito Principal: Redução de calor máxima, Cadência +5%
+- Tipo: Cano Criogênico
+- Vantagem: Permite disparos prolongados sem overheating, aumenta DPS sustentado
+
+=== CANOS EXISTENTES NA MP5A3 ===
+
+1. Cano Estendido 245mm (15pts)
+   - Vel +25% (540 m/s)
+   - Foco: Velocidade de projétil
+
+=== ANÁLISE COMPARATIVA ===
+
+CUSTO-BENEFÍCIO:
+- Cano Crio (20pts) vs Cano Estendido (15pts): Custo maior
+  * Crio: DPS sustentado (cadência +5%)
+  * Estendido: Velocidade de projétil
+
+USO IDEAL:
+- Cano Crio: Combate prolongado, suppressão em CQC
+- Cano Estendido: Engajamentos de média distância
+
+RECOMENDAÇÃO:
+- Para builds de suppressão em CQC: Cano Crio
+- Para builds versáteis: Cano Estendido
+
+=== IMPACTO NO META ===
+- MP5A3 já tem cadência alta (771 RPM)
+- Cano Crio aumenta para ~810 RPM (771 * 1.05)
+- TTK reduzido em CQC contra múltiplos alvos
+- Sinergia com carregador de 40 projéteis

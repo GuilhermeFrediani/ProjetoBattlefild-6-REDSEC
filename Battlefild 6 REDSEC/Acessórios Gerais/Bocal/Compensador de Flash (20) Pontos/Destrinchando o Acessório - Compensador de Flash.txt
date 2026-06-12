@@ -1,0 +1,86 @@
+COMPENSADOR DE FLASH — (20) PONTOS
+====================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Limita a intensidade do brilho no bocal e esconde totalmente o avistamento no
+mundo ao disparar. Reduz o acúmulo de recuo e melhora a recuperação do recuo."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Compensador de Flash é o bocal híbrido mais completo da categoria não-silenciada.
+Ele opera em três frentes simultâneas:
+
+2.1. OCULTAÇÃO DO AVISTAMENTO NO MUNDO (3D SPOTTING)
+     Igual ao Esconde-Flash simples, o Alcance de Disparo 3D da arma cai
+     para 0 m. Isso elimina completamente o indicador visual 3D (o ícone de
+     disparo) que normalmente aparece flutuando acima do atirador na tela dos
+     inimigos ao disparar, impedindo o rastreamento visual da posição.
+
+     ⚠️ ATENÇÃO: A posição CONTINUA marcada no minimapa 2D ao disparar.
+     O Compensador de Flash NÃO é um supressor — dispare com consciência tática
+     de que inimigos próximos verão o ponto vermelho no radar.
+
+2.2. REDUÇÃO DO ACÚMULO DE RECUO (Recoil Buildup)
+     O acúmulo de recuo é a intensificação progressiva do coice durante rajadas
+     sustentadas. Quanto mais tiros em sequência, mais violento fica o recuo.
+     O Compensador de Flash aplica defletores internos de gases que desaceleram
+     essa progressão — a arma "esquenta" mais devagar durante o spray contínuo,
+     mantendo os tiros 8–15 da rajada mais próximos do padrão dos primeiros tiros.
+
+     → Ganho prático: Rajadas longas em automático ficam mais controláveis.
+       O padrão de spray se torna mais linear e previsível do início ao fim.
+
+2.3. MELHORA DA RECUPERAÇÃO DO RECUO (Recoil Recovery)
+     Após cessar o disparo, a mira precisa retornar ao centro (posição neutra).
+     O Compensador de Flash acelera essa recuperação. Isso é crítico para o
+     estilo de jogo "Burst Fire" (rajadas curtas): a arma reseta mais rápido
+     entre as rajadas, permitindo disparos de acompanhamento mais precisos e
+     consistentes.
+
+     → Ganho prático: Tap Fire e burst fire ficam muito mais eficientes.
+       A mira volta ao centro antes do próximo puxão de gatilho.
+
+2.4. POR QUE CUSTA 20 PONTOS?
+     O custo duplo em relação ao Esconde-Flash simples (10 pts) reflete que
+     este acessório entrega DOIS benefícios balísticos reais (buildup + recovery)
+     além da ocultação 3D visual — tornando-o o bocal de maior custo-benefício
+     fora da categoria silenciadores.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Velocidade do Projétil: sem alteração
+— Tempo de ADS: sem penalidade de peso ou lentidão
+— Mobilidade da arma: sem penalidade de movimentação
+— Hipfire (Disparo sem Visada): sem alteração
+— Detecção no Minimapa 2D: mantida (soldados são marcados ao disparar)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Médio alcance com fogo automático sustentado (20–54 m)
+✔ Estilo de jogo agressivo que exige rajadas rápidas e follow-ups
+✔ Quando se deseja ocultar a posição do jogador no mundo 3D sem pagar o custo
+  de mobilidade ou hipfire dos supressores
+✔ Complemento ideal para builds com cano longo que ganham velocidade de projétil
+  (mais acertos exigem controle de spray pós-tiro 7+)
+
+✘ Não use se a prioridade for FURTIVIDADE NO RADAR (use supressor)
+✘ Não substitui empunhaduras para controle de recuo HORIZONTAL (variação lateral)
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA DE BOCAIS NÃO-SILENCIADOS
+-----------------------------------------------------------
+   Bocal                     | Custo | 3D Spot | Buildup | Recovery | Hipfire
+   --------------------------|-------|---------|---------|----------|--------
+   Freio de Boca Único       |  5 pt | ✘ Revela| ↓ Básico| — (sem)  | ↑ Piora
+   Freio de Bocal Duplo      | 10 pt | ✘ Revela| ↓ Médio | — (sem)  | Neutro
+   Freio Compensado          | 20 pt | ✘ Revela| ↓ Alto  | ↑ Sim    | Neutro
+   Compensador Linear        | 10 pt | ✘ Revela| ↓ Hor.  | — (sem)  | Neutro
+   Esconde-Flash             | 10 pt | ✔ Oculta| — (sem) | — (sem)  | Neutro
+   Compensador de Flash      | 20 pt | ✔ Oculta| ↓ Alto  | ↑ Sim    | Neutro

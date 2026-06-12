@@ -1,0 +1,65 @@
+50 MW LAZER VIOLETA — (10) PONTOS
+=================================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um feixe de diodo violeta furtivo. Melhora a precisão ao mirar (ADS)
+enquanto estiver em movimento."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O 50 MW Lazer Violeta é um dos acessórios mais cobiçados para o combate móvel de
+média distância:
+
+2.1. PRECISÃO EM MOVIMENTO SOB ADS (ADS Moving Accuracy) ✔ GANHO EXCLUSIVO
+     Diferente dos lasers vermelhos e verdes que beneficiam apenas o hip-fire,
+     o Laser Violeta é projetado para atuar quando você entra em modo de mira (ADS).
+     — Reduz a penalidade de dispersão e oscilação causada ao disparar enquanto
+       se desloca lateralmente (strafe).
+     — Mantém os tiros mais centrados no alvo mesmo se você estiver caminhando ou correndo
+       lateralmente durante o tiroteio.
+
+2.2. PROPRIEDADES DE FURTIVIDADE E VISIBILIDADE ✔
+     Apesar da potência de 50 MW, o diodo violeta opera em uma frequência de onda
+     com baixíssima assinatura visual:
+     — O feixe de laser no ar e o ponto projetado na parede são completamente
+       INVISÍVEIS para os soldados inimigos.
+     — Apenas o jogador que possui a arma equipada consegue visualizar a indicação violeta,
+       garantindo 100% de discrição tática.
+
+2.3. CUSTO E EFICÁCIA (10 Pontos)
+     Custando apenas 10 pontos, é considerado um dos acessórios com melhor custo-benefício
+     da categoria superior, sendo essencial em armas versáteis.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Precisão de Hip-fire (tiro no quadril): Neutra (sem bônus)
+— Tempo de ADS: Sem alterações
+— Recuo Vertical/Horizontal: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de assalto em builds de combate a média distância (20–40m)
+✔ Combates de "Strafe Dueling" (onde você se move para os lados sob mira para esquivar de tiros)
+✔ Builds de infiltração silenciosa que já utilizam supressores
+
+✘ Não use se o seu estilo de jogo for estático (segurando posições deitado ou apoiado)
+✘ Não recomendado se o seu foco principal for o disparo sem mirar (hip-fire)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS SUPERIORES (LAZERS)
+---------------------------------------------------------
+   Laser                         | Custo | Foco Estatístico      | Visível ao Inimigo | Feixe Projetado
+   ------------------------------|-------|-----------------------|--------------------|-----------------
+   Laser Vermelho                | 10 pt | Hip-fire (Básico)     | ✘ Não              | Inexistente (Invisível)
+   5 MW Laser Verde              | 10 pt | Hip-fire (Médio)      | ✔ Sim              | Muito Fraco
+   50 MW Laser Verde             | 20 pt | Hip-fire (Alto)       | ✔ Sim              | Moderado
+   50 MW Lazer Violeta           | 10 pt | ADS em Movimento (Méd)| ✘ Não              | Inexistente (Invisível)
+   50 MW Laser Azul              | 20 pt | ADS/Hip em Movimento  | ✔ Sim              | Moderado
+   120 MW Laser Azul             | 30 pt | ADS em Movimento (Alto)| ✔ Sim              | Muito Forte

@@ -1,0 +1,24 @@
+RPK-74M — CANO EXT. PESADO DE 590MM (5 PONTOS)
+================================================
+Pasta: Classes de Armas › ML › RPK-74M › Acessórios para  RPK-74M › Acessórios especificos da RPK-74M › Cano › Canos personalizado especificos para RPK-74M › Cano EXT.Pesado de 590mm — (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano longo e pesado que maximiza a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. VELOCIDADE DE PROJÉTIL E RECUO
+     — Velocidade do Projétil: 730 m/s → 949 m/s (+30%)
+     — Recuo Vertical: 0,65° → 0,52° (-20%)
+
+2.2. PENALIDADE DE ADS
+     — Tempo de ADS: 280 ms → 315 ms (+35 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Transforma a RPK-74M em uma arma de longo alcance devastadora.

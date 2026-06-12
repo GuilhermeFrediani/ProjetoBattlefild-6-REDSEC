@@ -1,0 +1,57 @@
+EMPUNHADURA ANGULAR COMPACTA (COMPLETO) — (25) PONTOS
+=====================================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura angular compacta completa de cano inferior. Melhora o controle do recuo
+horizontal e melhora a velocidade de entrada em mira (ADS Speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Angular Completa (Compacta) é o acessório híbrido ideal para quem busca
+agilidade e estabilização lateral em uma única peça:
+
+2.1. CONTROLE DE RECUO HORIZONTAL (Moderado) ✔
+     Sua angulação e design robusto ajudam a atenuar as forças de deriva lateral da arma:
+     — Reduz moderadamente o coice para os lados (desvio horizontal).
+     — Ajuda a manter a arma mais reta no eixo X durante sprays continuados.
+
+2.2. AUMENTO NA VELOCIDADE DE ADS (Mira Rápida) ✔
+     Diferente de outras empunhaduras de controle que costumam ser pesadas e lentas, a
+     Angular Compacta auxilia no manuseio tático:
+     — Fornece uma melhoria real na velocidade de entrada em mira (ADS Speed).
+     — Permite reatividade rápida em confrontos a média distância.
+
+2.3. EXCELENTE CUSTO-BENEFÍCIO HÍBRIDO (25 Pontos)
+     Custando 25 pontos, ela é a escolha definitiva para quem deseja corrigir o desvio
+     lateral da arma sem sofrer com a lentidão de miras lentas ou perder reatividade.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical: Sem alterações (não atua diminuindo o coice para cima)
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento Geral: Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Armas com recuo horizontal acentuado, mas que precisam manter um ADS rápido (ex: fuzis de fábrica com desvio lateral)
+✔ Engajamentos a médias distâncias (20–40m) que demandam transições rápidas e sprays alinhados
+
+✘ Não recomendado se o recuo vertical (coice para cima) for o principal fator de erro
+✘ Não use se o orçamento de pontos Pick 100 estiver extremamente apertado (use a Dobrável de 10 pts)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR (HÍBRIDOS)
+----------------------------------------------------------------
+   Empunhadura                 | Custo | Recuo Horiz. | ADS Speed | Sprint-to-Fire | Peso no Pick 100
+   ----------------------------|-------|--------------|-----------|----------------|------------------
+   Empunhadura Slim            | 15 pt | ↓ Reduz      | = Neutro  | = Neutro       | Leve
+   Empunhadura Dobrável        | 10 pt | ↓ Reduz      | ⚠️ Piora   | = Neutro       | Muito Leve
+   Empunhadura Angular Compl.  | 25 pt | ↓ Reduz      | ↑ Aumenta | = Neutro       | Moderado
+   Empunhadura Perfil Discreto | 45 pt | Neutro       | ↑↑ MÁXIMO | ↑↑ Aumenta     | Extremo

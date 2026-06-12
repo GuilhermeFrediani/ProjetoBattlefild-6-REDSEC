@@ -1,0 +1,54 @@
+MUNIÇÃO FRAGMENTÁVEL — (20) PONTOS
+===================================
+Pasta: Acessórios Gerais › Munição
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Munição padrão que atrasa a regeneração de saúde ao impactar o alvo."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Munição Fragmentável (Frangible Ammo) de 20 pontos é projetada para causar supressão tática contínua, interferindo diretamente na recuperação do adversário:
+
+2.1. ATRASO ADICIONAL DE REGENERAÇÃO DE VIDA (+3,0s) ✔
+     O principal benefício prático desta munição é o prolongamento do estado de vulnerabilidade do inimigo:
+     — O tempo de bloqueio padrão de regeneração de vida (que costuma ser de 5,0 segundos em fuzis padrão) é aumentado para 8,0 segundos.
+     — O inimigo atingido por pelo menos um projétil fica impossibilitado de iniciar a autocura ou aplicar kits médicos por quase o dobro do tempo padrão.
+     — Permite manter a pressão sobre o oponente, ideal para cenários competitivos onde a rotação de cura rápida define os combates.
+
+2.2. APLICAÇÃO DE SUPRESSÃO EM EQUIPE (Squad Play)
+     Esta munição brilha em táticas de flanqueamento. Enquanto um jogador suprime os inimigos com munição fragmentável mantendo-os incapacitados de recuperar vida, seus companheiros de esquadrão podem realizar avanços coordenados (push) para finalizar o combate.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Dano Base no Corpo: Inalterado (mantém o valor nativo da arma)
+— Multiplicador de Headshot: Inalterado (mantém o multiplicador nativo da arma)
+— Recuo Físico: Inalterado (não adiciona coice vertical ou desvio lateral)
+— Tempo de Entrada em ADS: Inalterado
+— Velocidade de Movimento: Inalterado
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Em modos de esquadrão táticos, onde manter inimigos feridos por mais tempo facilita investidas e avanços rápidos
+✔ Para combater oponentes defensivos que tentam trocar tiros rápidos de trás de coberturas ("peak and heal")
+✔ Em armas de alta cadência para garantir que qualquer raspão aplique a penalidade de cura de 8 segundos
+
+✘ Não use em combates 1v1 puros onde ambos os jogadores estão em campo aberto (o TTK direto é o que dita a sobrevivência, tornando outras munições ou acessórios de recuo mais eficazes)
+✘ Não recomendado em builds com orçamento apertado no sistema Pick 100, já que 20 pontos é um investimento considerável
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA MUNIÇÃO
+----------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto no Recuo
+   --------------------------------|-------|-----------------------------|------------------------|------------------
+   Munição FMJ Padrão              |  5 pt | Baseline Balístico / Padrão | Economia no Pick 100   | Neutro
+   Munição Núcleo de Tungstênio    |  5 pt | ↑ Penetração (Colateral x0,95)| Vara barreiras leves | +5% Recuo Vert.
+   Munição Invólucro de Polímero   | 10 pt | ↑ Velocidade de Strafe (ADS)| Mais esquiva lateral   | Neutro
+   Munição de Ponta Oca            | 20 pt | ↑ Headshot de x1,35 para x1,50| Reduz BTK com headshot | Neutro
+   Munição Fragmentável            | 20 pt | ↑ Atraso de Regen. (+3,0s)  | Pressão tática longa   | Neutro
+   Munição Ponta Sintética         | 30 pt | ↑ Headshot de x1,35 para x1,75| TTK mínimo em headshot | Neutro

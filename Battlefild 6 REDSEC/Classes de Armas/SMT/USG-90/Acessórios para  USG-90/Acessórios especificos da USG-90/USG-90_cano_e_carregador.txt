@@ -1,0 +1,64 @@
+USG-90 — CANOS PERSONALIZADOS ESPECÍFICOS
+=========================================
+
+1. CANO EXT. PESADO DE 407 MM — (5) PONTOS
+-------------------------------------------
+Descrição oficial: "Cano estendido e pesado que maximiza a velocidade do projétil e o controle de recuo vertical, ao custo de velocidade de transição de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | USG-90 Base   | + Cano EXT. Pesado     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Veloc. do Projétil   | 400 m/s       | ▲ 520 m/s (+30%)       | Projétil muito mais rápido
+     Recuo Vertical       | 0,6°          | ▼ 0,51° (-15%)         | Menor recuo vertical
+     Tempo de ADS         | 167 ms        | ⚠️ 183 ms (+16 ms)     | Entrada em mira mais lenta
+     Mobilidade           | 68            | ▼ 66 (-2)              | Pequena perda de agilidade
+
+ANÁLISE: Excelente escolha para combates a média distância. A velocidade de projétil salta para 520 m/s e o coice vertical diminui sensivelmente, tornando a arma um laser. A penalidade de ADS de +16 ms é muito suave e aceitável para o benefício balístico.
+
+
+2. CANO PESADO DE 264 MM — (10) PONTOS
+--------------------------------------
+Descrição oficial: "Cano reforçado de tamanho padrão que melhora a estabilidade de recuo lateral sem alterar a velocidade do projétil."
+
+TABELA COMPARATIVA:
+     Métrica              | USG-90 Base   | + Cano Pesado 264mm    | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Variação de Recuo    | 40,0°         | ▼ 34,0° (-15%)         | Spray horizontal mais estreito
+     Controle de Recuo    | 58            | ▲ 61 (+3)              | Melhor estabilidade geral
+     Tempo de ADS         | 167 ms        | 167 ms (igual)         | Sem alteração
+
+ANÁLISE: Um upgrade direto de precisão horizontal sem qualquer penalidade de manuseio ou velocidade. Excelente custo-benefício (10 pts) para melhorar a precisão em rajadas contínuas.
+
+
+3. CANO LEVE DE 264 MM — (20) PONTOS
+------------------------------------
+Descrição oficial: "Cano aliviado de alta tecnologia projetado para maximizar a mobilidade e velocidade de movimentação em combate próximo."
+
+TABELA COMPARATIVA:
+     Métrica              | USG-90 Base   | + Cano Leve 264mm      | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Mobilidade           | 68            | ▲ 72 (+4)              | SMT extremamente ágil
+     ADS Strafe Speed     | x0,75         | ▲ x0,83 (+10.6%)       | Esquiva muito rápida mirando
+     Tempo de ADS         | 167 ms        | ▼ 155 ms (-12 ms)      | Reatividade melhorada
+
+ANÁLISE: Perfeito para builds de velocidade pura. Aumenta a mobilidade e velocidade de strafe significativamente. É a melhor opção para estilos de jogo run-and-gun ultra agressivos.
+
+
+4. CANO CRIO — (20) PONTOS
+--------------------------
+Descrição oficial: "Cano criogênico que reduz drasticamente o calor gerado durante disparos prolongados, permitindo cadência aumentada sem overheating."
+
+TABELA COMPARATIVA:
+     Métrica              | USG-90 Base   | + Cano Crio           | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Cadência             | 900 RPM       | ▲ ~945 RPM (+5%)      | DPS sustentado aumentado
+     Superaquecimento     | Alto          | ▼ Mínimo              | Disparos prolongados sem pausa
+     Veloc. do Projétil   | 400 m/s       | 400 m/s (igual)       | Sem alteração
+     Recuo Vertical       | 0,6°          | 0,6° (igual)          | Sem alteração
+
+ANÁLISE: Cano especializado para suppressão prolongada. A USG-90 já tem cadência alta (900 RPM) e carregador de 50 projéteis. Com o Cano Crio, a cadência sobe para ~945 RPM e o superaquecimento é praticamente eliminado, tornando-a uma suppressora devastadora em CQC.
+
+
+USG-90 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+=================================================
+A USG-90 não possui carregadores específicos adicionais na categoria de acessórios dedicados. O carregador padrão horizontal de fábrica com 50 projéteis (custando 5 pontos na build padrão) já oferece capacidade máxima para a categoria, eliminando a necessidade de upgrades específicos e liberando pontos adicionais para outros slots.

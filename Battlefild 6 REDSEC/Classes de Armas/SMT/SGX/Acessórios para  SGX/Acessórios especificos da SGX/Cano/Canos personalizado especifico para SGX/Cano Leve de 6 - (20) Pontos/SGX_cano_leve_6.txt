@@ -1,0 +1,24 @@
+SGX — CANO LEVE DE 6 POLEGADAS (20 PONTOS)
+==========================================
+Pasta: Classes de Armas › SMT › SGX › Acessórios para SGX › Acessórios especificos da SGX › Cano › Canos personalizado especifico para SGX › Cano Leve de 6 - (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano com design aliviado para maior ergonomia e controle de recuo lateral."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. CONTROLE DE RECUO MELHORADO ✔
+     — Controle de Recuo: 56 → 60 (+4)
+     — Variação de Recuo Horizontal: 45,5° → 39,2° (-13,8%), spray mais linear e previsível.
+
+2.2. LEVE GANHO DE MOBILIDADE
+     — Mobilidade: 68 → 69 (+1)
+
+
+3. ANÁLISE E USO
+------------------
+✔ Excelente para jogadores que buscam precisão cirúrgica em sprays contínuos sem comprometer a mobilidade. Reduz drasticamente a instabilidade horizontal para um padrão quase vertical.

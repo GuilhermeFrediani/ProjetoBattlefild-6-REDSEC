@@ -1,0 +1,90 @@
+SGX — CANOS PERSONALIZADOS ESPECÍFICOS
+======================================
+
+1. CANO ESTENDIDO DE 8 — (5) PONTOS
+-------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | SGX Base      | + Cano Estendido 8    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 380 m/s       | ▲ 475 m/s (+25%)      | Projétil mais rápido e menor queda
+     Tempo de ADS         | 167 ms        | 167 ms (igual)        | Sem alteração
+     Recuo Vertical       | 0,65°         | 0,65° (igual)         | Sem alteração
+     Variação de Recuo    | 45,5°         | 45,5° (igual)         | Sem alteração
+
+ANÁLISE: O Cano Estendido de 8 polegadas fornece um aumento limpo de +25% na velocidade do projétil (para 475 m/s) por apenas 5 pontos. Excelente custo-benefício para melhorar o registro de tiro a médias distâncias.
+
+
+2. CANO CURTO DE 4.5 — (15) PONTOS
+-----------------------------------
+Descrição oficial: "Cano reduzido que melhora a mobilidade geral e a velocidade de corrida da arma ao custo de velocidade balística."
+
+TABELA COMPARATIVA:
+     Métrica              | SGX Base      | + Cano Curto 4.5      | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 68            | ▲ 71 (+3)             | Movimentação mais ágil
+     Veloc. do Projétil   | 380 m/s       | ▼ 323 m/s (-15%)      | Maior queda de projétil
+     Tempo de ADS         | 167 ms        | ▼ 150 ms (-17 ms)     | Entrada em mira mais veloz
+
+ANÁLISE: Perfeito para builds focadas em mobilidade ultra agressiva em ambientes fechados (CQC). O tempo de mira reduzido para 150 ms compensa a perda de velocidade de projétil, que é irrelevante em combates a curta distância.
+
+
+3. CANO LEVE DE 6 — (20) PONTOS
+--------------------------------
+Descrição oficial: "Cano com design aliviado para maior ergonomia e controle de recuo lateral."
+
+TABELA COMPARATIVA:
+     Métrica              | SGX Base      | + Cano Leve de 6      | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Controle de Recuo    | 56            | ▲ 60 (+4)             | Spray mais controlável
+     Variação de Recuo    | 45,5°         | ▼ 39,2° (-13.8%)      | Menor oscilação horizontal
+     Mobilidade           | 68            | ▲ 69 (+1)             | Leve ganho ergonômico
+
+ANÁLISE: Reduz drasticamente a instabilidade horizontal para 39,2°, tornando o spray muito mais previsível e linear. Excelente para jogadores que buscam precisão cirúrgica sem comprometer a mobilidade.
+
+
+SGX — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==============================================
+
+1. CARREGADOR PADRÃO RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+----------------------------------------------------------
+Descrição oficial: "Carregador tático com design que permite recargas muito mais rápidas sem alterar a capacidade."
+
+TABELA COMPARATIVA:
+     Métrica              | SGX Base      | + Carregador Padrão R. | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | 30 (igual)             | Mesma capacidade
+     Tempo de Recarga     | 2,300 s       | ▼ 1,980 s (-320 ms)    | Recarga 14% mais veloz
+     Sprint-to-Fire       | 100 ms        | ⚠️ 115 ms (+15 ms)     | Leve atraso ao atirar após correr
+
+ANÁLISE: Oferece uma recarga tática extremamente rápida abaixo da marca de 2 segundos, ideal para jogadores agressivos que recarregam frequentemente. A penalidade de sprint-to-fire é insignificante.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que aumenta a capacidade geral de munição às custas de manuseio e mobilidade."
+
+TABELA COMPARATIVA:
+     Métrica              | SGX Base      | + Carregador de 36     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)              | +20% de capacidade
+     Mobilidade           | 68            | ▼ 65 (-3)              | Movimentação ligeiramente mais lenta
+     Sprint-to-Fire       | 100 ms        | ⚠️ 125 ms (+25 ms)     | Atraso moderado após correr
+
+ANÁLISE: Um meio-termo ideal para engajar múltiplos alvos sem penalizar excessivamente a agilidade da SMT.
+
+
+3. CARREGADOR DE 41 PROJÉTEIS — (25) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador de alta capacidade que maximiza o volume de fogo ao custo severo de manuseio e strafe."
+
+TABELA COMPARATIVA:
+     Métrica              | SGX Base      | + Carregador de 41     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 41 (+11)             | +36% de capacidade
+     Mobilidade           | 68            | ▼ 62 (-6)              | Penalidade de peso severa
+     ADS Strafe Speed     | x0,75         | ▼ x0,65 (-13,3%)       | Movimento muito lento mirando
+     Sprint-to-Fire       | 100 ms        | ⚠️ 150 ms (+50 ms)     | Pior reatividade de corrida
+
+ANÁLISE: Aumenta a capacidade para 41 projéteis, permitindo rajadas prolongadas e suporte em tiroteios de equipe. A penalidade de sprint-to-fire (+50 ms) e o strafe reduzido a x0,65 exigem estilo de jogo focado em pré-mira.

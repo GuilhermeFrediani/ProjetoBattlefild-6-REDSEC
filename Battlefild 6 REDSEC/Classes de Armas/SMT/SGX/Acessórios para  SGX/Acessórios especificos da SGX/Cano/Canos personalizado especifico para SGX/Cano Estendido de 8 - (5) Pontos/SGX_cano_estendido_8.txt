@@ -1,0 +1,23 @@
+SGX — CANO ESTENDIDO DE 8 POLEGADAS (5 PONTOS)
+================================================
+Pasta: Classes de Armas › SMT › SGX › Acessórios para SGX › Acessórios especificos da SGX › Cano › Canos personalizado especifico para SGX › Cano Estendido de 8 - (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. VELOCIDADE DO PROJÉTIL ✔
+     — Aumenta de 380 m/s para 475 m/s (+25%), melhorando o hit registration a médias distâncias.
+
+2.2. SEM PENALIDADES DE MANUSEIO
+     — Preserva tempo de ADS (167 ms), recuo (0,65° vertical / 45,5° horizontal), e mobilidade (68).
+
+
+3. ANÁLISE E USO
+------------------
+✔ Melhor custo-benefício dos canos da SGX, apenas 10 pontos para +25% de velocidade de projétil sem quaisquer penalidades.

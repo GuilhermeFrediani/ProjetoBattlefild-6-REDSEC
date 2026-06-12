@@ -1,0 +1,83 @@
+SUPRESSOR LONGO — (25) PONTOS
+==============================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Remove o avistamento do mapa e oculta o avistamento no mundo ao disparar.
+Aumenta a velocidade do projétil. Penaliza a oscilação da arma."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Supressor Longo é o supressor especialista em LONGO ALCANCE. Sua câmara de
+supressão estendida não só faz o trabalho de ocultação como, ao direcionar
+melhor os gases, cria pressão suficiente para ACELERAR o projétil.
+Mas tem um preço claro: a arma fica mais difícil de controlar pela oscilação.
+
+2.1. REMOVE DO MINIMAPA 2D E OCULTA 3D (Mesmo mecanismo que Supressor Padrão)
+     Limiar de proximidade: ~21 metros
+     → Inimigos além de 21 m não verão seu ponto no radar. 3D spot eliminado.
+
+2.2. AUMENTA A VELOCIDADE DO PROJÉTIL ✔ GANHO EXCLUSIVO
+     Esta é a principal distinção do Supressor Longo. Ao contrário dos outros
+     supressores que REDUZEM a velocidade de projétil, o Supressor Longo a
+     AUMENTA — graças ao design extended que captura e redireciona os gases de
+     combustão adicionando pressão controlada à trajetória do projétil.
+
+     O que isso significa na prática:
+     — Projéteis chegam mais rápido ao alvo (menor tempo de voo)
+     — Lead (antecipação) em alvos em movimento é MENOR que na arma base
+     — Queda balística é menos pronunciada em distâncias longas
+     — Mais eficiente em armas de baixa velocidade de projétil base
+     → Ideal para construção de builds sniper/furtivas de longa distância
+
+2.3. PENALIZA A OSCILAÇÃO DA ARMA (Weapon Sway) ⚠️ PENALIDADE REAL
+     O peso adicional do supressor estendido na extremidade do cano cria um
+     momento de inércia maior. Durante a mira ADS (especialmente em posição
+     em pé ou agachado em movimento), a arma oscila mais — a mira "flutua"
+     mais do que o normal.
+
+     O que isso significa na prática:
+     — Em posição deitada (prone) o sway é mínimo e pode ser ignorado
+     — Em posição em pé ou agachado, a mira oscila mais durante o ADS idle
+     — Impacta negativamente tiros de precisão de longo alcance se o jogador
+       não se posicionar corretamente antes de atirar
+     — Combina mal com estilos de jogo "peek-and-shoot" rápidos
+
+     ⚠️ NOTA: Nas pesquisas da comunidade (Patch 1.3.1.5), a penalidade de sway
+     do Supressor Longo é citada como a mais severa entre os supressores, por
+     isso players de médio alcance frequentemente preferem o Supressor Leve.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Tempo de ADS (a penalidade é de OSCILAÇÃO, não de velocidade de entrada em ADS)
+— Mobilidade de movimento
+— Hipfire (sem penalidade específica de hipfire)
+— Recuo (buildup, recovery, vertical, horizontal)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Snipers ou semi-autos de longa distância onde velocidade de projétil importa
+✔ Posições fixas (prone/estático) onde o sway é minimizado pelo corpo do personagem
+✔ Mapas abertos com engajamentos além de 60 m onde furtividade + alcance
+  são mais valiosos que mobilidade
+✔ Armas com baixa velocidade de projétil base que sofrem muito drop balístico
+
+✘ NÃO use em CQB ou médio alcance (sway prejudica tiros rápidos)
+✘ NÃO use em builds que exigem mobilidade constante (peek agressivo)
+✘ NÃO use se a penalidade de sway superar o ganho de velocidade para sua arma
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA DE SUPRESSORES
+------------------------------------------------
+   Bocal                         | Custo | Minimapa | Vel. Proj. | Sway       | ADS
+   -------------------------------|-------|----------|-----------|-----------|------
+   Supressor Padrão               | 20 pt | ✔ Oculta | ↓ Reduz   | = Neutro  | =
+   Supresor Longo                 | 25 pt | ✔ Oculta | ↑ Aumenta | ↑ PIORA   | =
+   Supressor Leve                 | 30 pt | ✔ Oculta | = Neutro  | = Neutro  | ↑ Melhor
+   Supressor para Curta Distância | 30 pt | ✔ Oculta | ↓ Reduz   | = Neutro  | = / Hipfire↑

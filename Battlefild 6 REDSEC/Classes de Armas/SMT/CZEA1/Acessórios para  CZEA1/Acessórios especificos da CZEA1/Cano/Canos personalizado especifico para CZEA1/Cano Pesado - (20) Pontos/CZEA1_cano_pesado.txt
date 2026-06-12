@@ -1,0 +1,48 @@
+CZEA1 — CANO PESADO DE 7.7" ALIVIADO (20 PONTOS)
+================================================
+Pasta: Classes de Armas › SMT › CZEA1 › Acessórios para CZEA1 › Acessórios especificos da CZEA1 › Cano › Canos personalizado especifico para CZEA1 › Cano Pesado - (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Apesar do nome "Cano Pesado", é um cano curto de 7.7" aliviado que otimiza o manuseio para combates dinâmicos:
+
+2.1. CONCEITO DE "CANO ALIVIADO" (Fluted Barrel)
+     — Reduz a massa do cano frontal, diminuindo o momento de inércia da arma.
+     — Melhora a agilidade de movimento e a precisão durante o deslocamento sob mira.
+
+2.2. MOBILIDADE GERAL ✔
+     — Aumenta a Mobilidade de 68 para 72 (+4 pontos).
+     — Melhora a velocidade de corrida com a arma em punho e a agilidade de deslocamento sem mira.
+     — Preserva o ADS Strafe Speed de x0,75.
+
+2.3. PRECISÃO EM MOVIMENTO SOB ADS ✔
+     — Reduz a penalidade de dispersão (bloom) ao atirar com a mira aberta enquanto se move.
+     — Os tiros permanecem mais centralizados durante o strafe lateral, aumentando a chance de acerto em sprays contínuos.
+
+
+3. ANÁLISE DAS ESTATÍSTICAS E COMPORTAMENTO DA ARMA
+----------------------------------------------------
+3.1. ALTERAÇÃO NA BARRA DE ATRIBUTOS
+     — Mobilidade: 68 → 72 (+4)
+       • O ganho de agilidade facilita flancos rápidos e deslocamentos táticos pelo mapa.
+
+3.2. METRICAS NÃO ALTERADAS (Preservação de Balística Base)
+     — Velocidade do Projétil: Mantém 360 m/s
+     — Tempo de ADS: Mantém 167 ms
+     — Recuo: Sem alterações (0,7° vertical / 59,1° horizontal)
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds de rush extremamente agressivas (Entry Fragger / Linha de Frente), onde a agilidade de movimento é o principal fator de vitória.
+✔ Excelente para jogadores que usam muito o strafe lateral durante os duelos de CQC, beneficiando-se da precisão em movimento.
+
+✘ Custo elevado no sistema Pick 100 (20 pontos), exigindo compensação econômica em outros slots.
+✘ Não traz benefícios em combates estáticos (atirar parado/agachado), já que a precisão base permanece a mesma.

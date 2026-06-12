@@ -1,0 +1,47 @@
+M433 — CANO PADRÃO DE 14,5" CURTO (15 PONTOS)
+==============================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Cano › Canos personalizado especifico para M433 › Cano Padrão de 14,5 Curto (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano curto que melhora a precisão do disparo sem visada e permite uma transição rápida para a mira da arma, mas reduz a velocidade do projétil."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Cano Curto de 14,5" reduz as dimensões físicas da arma para otimizar o combate a curtíssima distância (CQC), sacrificando propriedades balísticas de longo alcance:
+
+2.1. O EFEITO BALÍSTICO DA REDUÇÃO DE COMPRIMENTO (Barrel Length Reduction)
+     — Um cano menor reduz o tempo de permanência do projétil sob a ação dos gases de queima do propelente da munição.
+     — A redução do volume interno resulta em menor energia cinética na boca do cano (Muzzle Velocity), diminuindo a velocidade física da bala.
+
+2.2. PRECISÃO DE DISPARO SEM VISADA (Hipfire Spread) ✔
+     — O design compacto encurta a silhueta da arma, facilitando a pontaria instintiva a partir do quadril (sem mirar).
+     — Reduz a dispersão inicial do disparo sem visada, fechando o cone de espalhamento das balas em aproximadamente 18%.
+
+2.3. MANUTENÇÃO DE TRANSIÇÃO DE ADS (250 ms)
+     — Diferente de outros jogos onde canos curtos aceleram o ADS drasticamente, no balanceamento da M433 o cano de 14,5" simplesmente preserva o teto competitivo de 250 ms da arma sem as penalidades que seriam introduzidas por modificadores pesados.
+
+
+3. ANÁLISE DAS ESTATÍSTICAS E COMPORTAMENTO DA ARMA
+----------------------------------------------------
+3.1. DADOS ALTERADOS DE FORMA DIRETA
+     — Disparo sem Visada (Hipfire): 40 → 47 (Bônus de +7)
+       • O ganho aumenta a precisão do disparo livre no quadril. Essencial para combates frenéticos em ambientes confinados onde puxar a mira consumiria tempo fatal.
+     — Velocidade do Projétil: 670 m/s → 536 m/s (Nerf de -134 m/s)
+       • Redução acentuada na velocidade física de viagem da bala. A 536 m/s, o tempo de viagem do projétil até o alvo é perceptível além de 35 metros. Exige que o jogador compense a gravidade (bullet drop) e atire à frente de inimigos correndo lateralmente (lead).
+
+3.2. DADOS NÃO ALTERADOS NA INTERFACE (O FALSO NEUTRO)
+     — A interface do jogo exibe o Alcance de Dano Máximo nominal inalterado em 54 metros e o Dano Mínimo em 16.
+     — Contudo, a diminuição severa na velocidade de projétil (536 m/s) afeta indiretamente o alcance prático de combate: embora o dano matemático de 25 seja mantido, a chance de perder tiros por causa do tempo de viagem da bala no ar a 40–50 metros aumenta drasticamente.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Indicado exclusivamente para builds de extrema agressividade a curtíssima distância (CQC / Rush / Limpeza de salas), onde a arma é disparada majoritariamente do quadril até 15 metros.
+✔ Perfeito para combates urbanos e ambientes internos de alta densidade no mapa Fort Lyndon do REDSEC.
+
+✘ Evitar em builds versáteis ou de média-longa distância. A velocidade de 536 m/s falha em confrontos abertos contra fuzis equipados com canos normais ou compridos.
+✘ Custa 15 pontos no sistema Pick 100, exigindo sacrifício de outros slots se o foco for uma build equilibrada.

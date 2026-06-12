@@ -1,0 +1,99 @@
+VSR-2 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+==============================================================
+Pasta: Classes de Armas › Fuzil de Assalto › VSR-2 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DANO BASE: 25 (Curta Distância)
+     — O valor de 25 garante que a VSR-2 precise de exatamente 4 tiros para matar (4 Bullets-to-Kill / BTK) no peito a curta distância contra inimigos com 100 de vida padrão (25 × 4 = 100).
+
+1.2. DANO DE LONGA DISTÂNCIA: 16 (Piso Mínimo)
+     — Após a queda progressiva de dano, o dano mínimo estabiliza em 16 por tiro no peito.
+     — A longa distância, são necessários 7 tiros para matar (7 BTK), já que 16 × 7 = 112 > 100 (6 tiros = 96 < 100, insuficiente).
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 25 × 1,34 = 33,5 de dano por tiro na cabeça (efetivamente 34 na prática).
+     — Atingir 1 headshot + 2 tiros no corpo não mata o inimigo (34 + 25 + 25 = 84 de dano). É necessário acertar pelo menos 3 headshots puros (34 × 3 = 102 > 100) ou 2 headshots + 1 tiro no peito com munições especiais para diminuir de 4 para 3 BTK.
+
+1.4. CADÊNCIA DE DISPARO: 900 RPM
+     — Taxa de disparos por minuto. Cadência extremamente alta, oferecendo um intervalo de apenas 66,7 milissegundos entre tiros consecutivos.
+     — TTK de 4 BTK no corpo: 3 × 66,7ms = 200ms.
+     — TTK de 3 BTK com 3 headshots puros: 2 × 66,7ms = 133ms.
+     — O carregador padrão de 30 projéteis se esvazia em aproximadamente 2,0 segundos de disparo contínuo.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Limite tridimensional de distância linear onde a VSR-2 mantém o dano máximo de 25. A partir de 54 metros, o dano cai gradualmente até o piso de 16.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Distância limite em que a física da bala viaja em trajetória previsível. Além de 150m, a dispersão aleatória (bloom) é máxima e a precisão do disparo é desconsiderada.
+
+1.7. VELOCIDADE DO PROJÉTIL: 563 m/s (Física de Bala)
+     — Velocidade de viagem do projétil no ar. A 563 m/s, o comportamento de "hitscan" (impacto imediato) é simulado até cerca de 35 metros. Além dessa distância, o atirador precisa compensar significativamente o movimento do inimigo (dar lead) e o drop vertical da bala é considerável.
+     — A velocidade mais baixa significa que projéteis demoram mais para atingir o alvo, exigindo maior antecipação do movimento inimigo a médias e longas distâncias.
+
+1.8. MULTIPLICADOR COLATERAL: x0,75
+     — Taxa de penetração de corpos. O projétil retém 75% do seu dano ao atravessar o primeiro alvo e atingir o soldado seguinte situado diretamente atrás dele (25 × 0,75 = 18,75 de dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 250 ms
+     — Tempo necessário para transicionar a VSR-2 da posição do quadril para a mira óptica focada. 250 ms é o limite máximo competitivo aceitável para fuzis de assalto.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 167 ms
+     — Atraso mecânico para quebrar a animação de corrida tática e iniciar o disparo do primeiro projétil. 167 ms garante reatividade para jogadores que rusham.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,60
+     — Penalidade de movimento lateral mirando. Caminhar para os lados enquanto mira reduz a velocidade básica de caminhada para 60%.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 30 Projéteis / 2,434 segundos
+     — Capacidade nativa de 30 projéteis.
+     — A recarga tática (realizada com pelo menos uma bala na câmara) leva 2,434 segundos. Recargas vazias (com o pente zerado) exigem a animação de ferrolho e duram mais tempo.
+     — Com cadência de 900 RPM, o carregador de 30 projéteis permite apenas 2,0 segundos de disparo contínuo antes da recarga obrigatória.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 52
+     — Média ponderada que dita a velocidade de corrida com a arma em punho e agilidade de movimentação sem mira.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 47
+     — Representa o diâmetro do cone de espalhamento inicial ao disparar do quadril. Valor 47 indica espalhamento relativamente contido para hipfire, confiável em combate de até 10 metros sem necessidade de mira óptica. O hipfire elevado permite duelos de quadril eficazes em distâncias curtas.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 18
+     — Dispersão nativa do projétil ao atirar estático sob mira. O valor 18 indica precisão inicial baixa, significando que sprays prolongados sem controle farão as balas espalharem rapidamente, exigindo disciplina de burst curto para manter a eficácia.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 45
+     — Resistência nativa da arma ao coice. Valor 45 indica controle alto, significando que a VSR-2 resiste bem ao empurrão vertical da mira durante disparos, embora a cadência extrema de 900 RPM compense isso com volume de tiros elevado.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,8° por disparo
+     — Quantidade de graus de rotação vertical aplicada à mira a cada disparo. É a força constante que empurra a boca do cano para cima. O valor de 0,8° por tiro significa que em 5 tiros consecutivos, a mira acumula 4,0° de subida vertical — ocorrendo em apenas 267ms dada a cadência de 900 RPM.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 64,9° (Padrão Extremo)
+     — Representa a instabilidade lateral. O valor angular de 64,9° indica que o recuo horizontal é extremamente amplo, com a mira oscilando violentamente para os lados durante sprays prolongados. Após os primeiros tiros, a dispersão lateral torna o spray imprevisível, exigindo bursts curtos de 4-5 tiros para manter eficácia.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Quando um oponente é atingido por um projétil da VSR-2, o relógio de início de regeneração de vida dele é travado por 5,0 segundos, impedindo-o de usar cura ativa ou passiva durante esse período de supressão.
+
+4.2. RECARGA EM MIRA ABERTA: SIM
+     — A VSR-2 permite iniciar a recarga sem sair da mira óptica (ADS), mantendo o campo de visão do jogador durante a troca de carregador. Vantagem tática em duelos sustentados.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 30 Pontos)
+--------------------------------------------------------------
+A VSR-2 vem equipada por padrão de fábrica com três acessórios obrigatórios que consomem 30 pontos do limite Pick 100:
+
+5.1. CANO DE FÁBRICA 16 CURTO — (15 Pontos)
+     — Cano curto de fábrica, mantendo o manuseio tático padrão com velocidade de ADS em 250 ms. Nota: o cano de fábrica da VSR-2 custa 15 pontos (5 a mais que os canos básicos de outros fuzis de assalto), elevando o custo base da arma.
+
+5.2. CARREGADOR DE 30 PROJÉTEIS — PADRÃO (5 Pontos)
+     — Carregador inicial sem bônus de velocidade de animação e sem penalidades extras de peso ou ADS.
+
+5.3. MIRA DE FERRO ORIGINAL BÁSICA + MUNIÇÃO FMJ PADRÃO (10 Pontos)
+     — Alça e massa de mira de metal nativas (5 pts) + Munição FMJ padrão de fábrica (5 pts). Mantém o campo de mira limpo de zoom óptico extra e a munição sem modificadores especiais.

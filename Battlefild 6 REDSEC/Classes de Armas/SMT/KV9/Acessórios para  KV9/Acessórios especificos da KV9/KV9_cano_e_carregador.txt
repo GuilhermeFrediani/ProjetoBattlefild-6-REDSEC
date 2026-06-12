@@ -1,0 +1,63 @@
+KV9 — CANOS PERSONALIZADOS ESPECÍFICOS
+======================================
+
+1. CANO ESTENDIDO (ESTENDIDO DE 6.5") — (5) PONTOS
+--------------------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | KV9 Base      | + Cano Estendido 6.5"  | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Veloc. do Projétil   | 348 m/s       | ▲ 435 m/s (+25%)       | Projétil mais rápido
+     Tempo de ADS         | 167 ms        | 167 ms (igual)         | Sem alteração
+     Recuo Vertical       | 0,5°          | 0,5° (igual)           | Sem alteração
+     Variação de Recuo    | 57,6°         | 57,6° (igual)          | Sem alteração
+
+ANÁLISE: Melhora substancialmente a velocidade do projétil de 348 m/s para 435 m/s. Excelente custo-benefício (15 pts) para mitigar a queda de projétil a médias distâncias.
+
+
+2. CANO LEVE (CANELADO DE 5.5") — (20) PONTOS
+----------------------------------------------
+Descrição oficial: "Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | KV9 Base      | + Cano Leve 5.5"       | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Mobilidade           | 68            | ▲ 72 (+4)              | Maior agilidade geral
+     Tempo de ADS         | 167 ms        | 167 ms (igual)         | Sem alteração
+     Veloc. do Projétil   | 348 m/s       | 348 m/s (igual)        | Sem alteração
+
+ANÁLISE: Oferece +4 de Mobilidade global, tornando as transições e movimentação do jogador ainda mais fluidas. Uma opção premium para builds de flanco agressivo (Run & Gun).
+
+
+KV9 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==============================================
+
+1. CARREGADOR DE 23 PROJÉTEIS — (25) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | KV9 Base      | + Carregador de 23     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 17            | ▲ 23 (+6)              | +35% de capacidade
+     Mobilidade           | 68            | ▼ 64 (-4)              | Penalidade de peso
+     ADS Strafe Speed     | x0,75         | ▼ x0,67 (-10,6%)       | Movimento mais lento mirando
+     Sprint-to-Fire       | 100 ms        | ⚠️ 133 ms (+33 ms)    | Pior tempo de reação
+
+ANÁLISE: Essencial para mitigar a fraqueza crítica de capacidade da KV9. Adiciona +6 projéteis ao pente, dando uma margem competitiva muito maior em duelos, embora custe mobilidade e tempo de sprint-to-fire.
+
+
+2. CARREGADOR DE 27 PROJÉTEIS — (45) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | KV9 Base      | + Carregador de 27     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 17            | ▲ 27 (+10)             | +58% de capacidade
+     Mobilidade           | 68            | ▼ 64 (-4)              | Penalidade de peso
+     ADS Strafe Speed     | x0,75         | ▼ x0,67 (-10,6%)       | Movimento mais lento mirando
+     Sprint-to-Fire       | 100 ms        | ⚠️ 133 ms (+33 ms)    | Pior tempo de reação
+
+ANÁLISE: Oferece a capacidade máxima da KV9 (+10 balas), com as mesmíssimas penalidades de mobilidade e velocidade sob mira do carregador de 23 projéteis. Contudo, seu custo extremamente proibitivo de 45 pontos consome quase metade do loadout no sistema Pick 100, devendo ser selecionado apenas se o jogador abrir mão de outros acessórios caros.

@@ -1,0 +1,131 @@
+DRS-AIR — CANOS PERSONALIZADOS ESPECÍFICOS
+==========================================
+
+1. CANO PESADO DE 16.5 — (10) PONTOS
+-------------------------------------
+Descrição oficial: "Cano reforçado que reduz o recuo da arma ao custo de velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Cano Pesado 16.5    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Recuo Vertical       | 0,8°          | ▼ 0,68° (-15%)        | Melhor controle vertical
+     Variação de Recuo    | 52,0°         | ▼ 46,8° (-10%)        | Menor oscilação horizontal
+     Tempo de ADS         | 280 ms        | ⚠️ 305 ms (+25 ms)     | Entrada em mira mais lenta
+
+ANÁLISE: Melhora o controle geral do recuo vertical e horizontal por um custo baixo (10 pts), ideal para estabilizar rajadas contínuas. A penalidade de ADS de +25 ms exige posicionamento defensivo.
+
+
+2. CANO EXT. PESADO DE 20 — (5) PONTOS
+---------------------------------------
+Descrição oficial: "Cano longo e robusto que maximiza a velocidade do projétil e o controle vertical, ao custo de velocidade de transição de mira e agilidade."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Cano EXT. Pesado 20 | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 680 m/s       | ▲ 884 m/s (+30%)      | Projétil muito rápido, quase sem lead
+     Recuo Vertical       | 0,8°          | ▼ 0,64° (-20%)        | Recuo vertical reduzido
+     Tempo de ADS         | 280 ms        | ⚠️ 315 ms (+35 ms)     | Mira visivelmente mais lenta
+     Mobilidade           | 50            | ▼ 47 (-3)             | Menor velocidade de movimento
+
+ANÁLISE: Transforma a DRS-AIR em uma arma de sustentação a longa distância muito poderosa. Com 884 m/s, o lead do projétil é quase nulo a 100m. Altamente recomendado para defesas de posições.
+
+
+3. CANO ESTENDIDO DE 20 — (5) PONTOS
+-------------------------------------
+Descrição oficial: "Cano estendido para maior alcance e velocidade de projétil sem penalidades pesadas de recuo."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Cano Estendido 20   | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 680 m/s       | ▲ 850 m/s (+25%)      | Projétil mais rápido
+     Alcance 3D           | 65 m          | ▲ 75 m (+15%)         | Dano máximo estendido
+     Tempo de ADS         | 280 ms        | ⚠️ 300 ms (+20 ms)     | Leve atraso na mira
+
+ANÁLISE: Excelente alternativa ao Cano EXT. Pesado, oferecendo aumento de alcance tático de 75m sem penalidades severas de mobilidade.
+
+
+4. CANO CURTO DE 14.5 — (15) PONTOS
+-----------------------------------
+Descrição oficial: "Cano curto projetado para dar agilidade à metralhadora leve às custas de velocidade balística."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Cano Curto 14.5     | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 50            | ▲ 54 (+4)             | Maior mobilidade geral
+     Tempo de ADS         | 280 ms        | ▼ 245 ms (-35 ms)     | Mira mais responsiva e reativa
+     Veloc. do Projétil   | 680 m/s       | ▼ 578 m/s (-15%)      | Perda de velocidade balística
+
+ANÁLISE: Adapta a DRS-AIR para combates mais dinâmicos e móveis, assemelhando-se mais a um fuzil de assalto leve. Ótima opção para builds de flanco rápido.
+
+
+5. CANO LEVE DE 16.5 — (20) PONTOS
+-----------------------------------
+Descrição oficial: "Cano aliviado de alta precisão que melhora o manuseio e a velocidade de strafe."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Cano Leve 16.5      | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     ADS Strafe Speed     | x0,50         | ▲ x0,58 (+16%)        | Esquiva lateral mais rápida mirando
+     Tempo de ADS         | 280 ms        | ▼ 260 ms (-20 ms)     | Mira ligeiramente mais rápida
+     Recuo Vertical       | 0,8°          | 0,8° (igual)          | Sem alteração
+
+ANÁLISE: Foca estritamente na melhoria de manuseio e strafe lateral ao mirar. Custo de 20 pontos um pouco alto, mas válido para duelos a média distância.
+
+
+DRS-AIR — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+=================================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador tático com extrator rápido que reduz drasticamente o tempo de recarga."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Carregador Rápido 30 | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Tempo de Recarga     | 2,570 s       | ▼ 2,050 s (-520 ms)    | Recarga 20% mais rápida
+     Sprint-to-Fire       | 200 ms        | ⚠️ 210 ms (+10 ms)     | Impacto insignificante
+
+ANÁLISE: Excelente custo-benefício para quem quer manter a agressividade sem ser pego recarregando. Reduz a recarga para quase 2 segundos.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido com maior capacidade de projéteis ao custo de velocidade de movimento."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Carregador de 36     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)              | +20% de capacidade
+     Mobilidade           | 50            | ▼ 48 (-2)              | Leve perda de velocidade
+
+ANÁLISE: Upgrade confortável que permite lidar com múltiplos oponentes com pouca penalidade.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS RÁPIDO — (30) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador de capacidade estendida com sistema de recarga rápida tática."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Carregador de 40 R.  | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)             | +33% de capacidade
+     Tempo de Recarga     | 2,570 s       | ▼ 2,250 s (-320 ms)    | Recarga mais veloz que a padrão
+     Mobilidade           | 50            | ▼ 46 (-4)              | Movimento visivelmente mais lento
+     Sprint-to-Fire       | 200 ms        | ⚠️ 230 ms (+30 ms)     | Transição de corrida piorada
+
+ANÁLISE: Custo elevado de 30 pontos, mas oferece a melhor combinação de volume de fogo aumentado com recarga ágil para a categoria.
+
+
+4. CARREGADOR DE 45 PROJÉTEIS — (35) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido de alta capacidade para máximo fogo de supressão."
+
+TABELA COMPARATIVA:
+     Métrica              | DRS-AIR Base  | + Carregador de 45     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 45 (+15)             | +50% de capacidade
+     Mobilidade           | 50            | ▼ 44 (-6)              | Penalidade severa de peso
+     ADS Strafe Speed     | x0,50         | ▼ x0,42 (-16%)         | Movimentação mirando muito lenta
+     Sprint-to-Fire       | 200 ms        | ⚠️ 250 ms (+50 ms)     | Pior tempo de reação
+
+ANÁLISE: Maxiniza o papel da DRS-AIR como metralhadora de suporte de supressão. Ideal para modos de jogo de segurar objetivos defensivos.

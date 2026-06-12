@@ -1,0 +1,22 @@
+GRT-BC — CARREGADOR DE 36 PROJÉTEIS (15 PONTOS)
+================================================
+Pasta: Classes de Armas › Carabinas › GRT-BC › Acessórios para  GRT-BC › Acessórios especificos da GRT-BC › Carregador › Carregador personalizado especifico para GRT-BC › Carregador de 36 Projéteis — (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador ligeiramente estendido para maior volume de fogo com penalidade moderada."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CAPACIDADE AUMENTADA
+     — Carregador: 30 → 36 (+6)
+     — Mobilidade: 60 → 58 (-2)
+     — Sprint-to-Fire: 130 ms → 150 ms (+20 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Meio-termo confortável para múltiplos alvos com penalidades suaves.

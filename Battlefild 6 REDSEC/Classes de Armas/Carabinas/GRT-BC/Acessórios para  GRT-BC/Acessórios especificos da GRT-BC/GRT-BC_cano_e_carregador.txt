@@ -1,0 +1,89 @@
+GRT-BC — CANOS PERSONALIZADOS ESPECÍFICOS
+==========================================
+
+1. CANO ESTENDIDO 14.5 ALT — (5) PONTOS
+----------------------------------------
+Descrição oficial: "Cano pesado estendido de alto rendimento balístico que melhora a velocidade do projétil ao custo de manuseio."
+
+TABELA COMPARATIVA:
+     Métrica              | GRT-BC Base   | + Cano Estendido 14.5 | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 600 m/s       | ▲ 750 m/s (+25%)      | Projétil significativamente mais rápido
+     Alcance 3D           | 60 m          | ▲ 72 m (+20%)         | Dano máximo estendido no alcance médio
+     Tempo de ADS         | 200 ms        | ⚠️ 215 ms (+15 ms)     | Entrada de mira sutilmente mais lenta
+
+ANÁLISE: Excelente custo-benefício de 15 pontos. Estende o alcance linear de 28 de dano para 72 metros e melhora a velocidade balística para 750 m/s, com penalidade insignificante de entrada de mira.
+
+
+2. CANO LEVE DE 10 — (20) PONTOS
+--------------------------------
+Descrição oficial: "Cano ultra curto aliviado de liga leve projetado para agilidade móvel no combate próximo."
+
+TABELA COMPARATIVA:
+     Métrica              | GRT-BC Base   | + Cano Leve 10        | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 60            | ▲ 64 (+4)             | Carabina extremamente móvel
+     Tempo de ADS         | 200 ms        | ▼ 175 ms (-25 ms)     | Entrada de mira reativa (nível SMT)
+     Veloc. do Projétil   | 600 m/s       | ▼ 510 m/s (-15%)      | Perda de velocidade balística
+
+ANÁLISE: Perfeito para quem quer usar a GRT-BC em rotações agressivas de curto alcance. O tempo de mira cai para ótimos 175 ms, aproximando seu manuseio ao de uma submetralhadora.
+
+
+GRT-BC — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+=================================================
+
+1. CARREGADOR DE 30 RÁPIDO — (10) PONTOS
+----------------------------------------
+Descrição oficial: "Carregador com presilhas táticas para agilizar a recarga sem comprometer a capacidade padrão."
+
+TABELA COMPARATIVA:
+     Métrica              | GRT-BC Base   | + Carregador 30 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de Recarga     | 2,400 s       | ▼ 1,980 s (-420 ms)   | Recarga rápida sub-2 segundos
+     Sprint-to-Fire       | 130 ms        | ⚠️ 140 ms (+10 ms)     | Impacto negligenciável
+
+ANÁLISE: Excelente upgrade de 10 pontos. Reduz a recarga tática para menos de 2 segundos, mantendo a capacidade padrão de 30 projéteis.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador ligeiramente estendido para maior volume de fogo com penalidade moderada."
+
+TABELA COMPARATIVA:
+     Métrica              | GRT-BC Base   | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)             | +20% de capacidade
+     Mobilidade           | 60            | ▼ 58 (-2)             | Pequena perda de agilidade
+     Sprint-to-Fire       | 130 ms        | ⚠️ 150 ms (+20 ms)     | Leve atraso ao sair da corrida
+
+ANÁLISE: Um meio-termo confortável para garantir eliminações de múltiplos alvos com penalidades muito suaves.
+
+
+3. CARREGADOR DE 45 PROJÉTEIS — (35) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido de alta capacidade projetado para combates sustentados."
+
+TABELA COMPARATIVA:
+     Métrica              | GRT-BC Base   | + Carregador de 45    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 45 (+15)            | +50% de capacidade de munição
+     Mobilidade           | 60            | ▼ 54 (-6)             | Penalidade de peso severa
+     ADS Strafe Speed     | x0,65         | ▼ x0,55 (-15,4%)      | Movimento mirando lento
+     Sprint-to-Fire       | 130 ms        | ⚠️ 180 ms (+50 ms)     | Reatividade de corrida prejudicada
+
+ANÁLISE: Custo elevado de 35 pontos de build. Indicado para táticas de supressão onde o operador pode segurar linhas de visão com mais balas, aceitando perdas perceptíveis em mobilidade.
+
+
+4. CARREGADOR DE 45 RÁPIDO — (40) PONTOS
+----------------------------------------
+Descrição oficial: "Carregador estendido tático com mag pull para recargas de alta velocidade."
+
+TABELA COMPARATIVA:
+     Métrica              | GRT-BC Base   | + Carregador 45 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 45 (+15)            | +50% de capacidade de munição
+     Tempo de Recarga     | 2,400 s       | ▼ 2,100 s (-300 ms)   | Recarga tática mais ágil
+     Mobilidade           | 60            | ▼ 53 (-7)             | Penalidade de peso acentuada
+     Sprint-to-Fire       | 130 ms        | ⚠️ 195 ms (+65 ms)     | Reatividade de corrida lenta
+
+ANÁLISE: Custo máximo de 40 pontos de build. Oferece a recarga mais rápida e a capacidade mais alta para a GRT-BC, ideal para jogadores de alta pontuação que buscam sustentação contínua.

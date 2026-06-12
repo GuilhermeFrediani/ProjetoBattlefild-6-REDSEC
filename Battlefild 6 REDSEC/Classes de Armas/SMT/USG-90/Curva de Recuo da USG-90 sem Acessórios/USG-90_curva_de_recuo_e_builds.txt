@@ -1,0 +1,39 @@
+USG-90 — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+========================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO S-CURVE SUAVE — ALTAMENTE CONTROLÁVEL
+     — O recuo horizontal de 40,0° gera um deslocamento suave em formato de "S". Os primeiros tiros sobem retos, depois inclinam levemente para a esquerda antes de estabilizar no eixo vertical.
+     — Coice vertical de 0,6° por disparo. Com 900 RPM de cadência, o recuo sobe de forma rápida mas extremamente previsível.
+     — A estabilidade inicial da arma permite reter a mira no peito do alvo com facilidade a distâncias de até 25 metros sem correções severas.
+
+1.2. CONCLUSÃO PRÁTICA
+     A USG-90 é uma das SMTs mais equilibradas do jogo. Seu grande diferencial é a capacidade de sustentar o fogo por muito tempo (50 projéteis) sem sofrer com desvios horizontais bruscos.
+
+
+2. COMPARATIVO COM OUTRAS SMTs
+-------------------------------
+     Arma    | Cadência | Recuo Vert. | Variação Horiz. | Controle
+     ---------|----------|-------------|-----------------|----------
+     CZEA1   | 981 RPM  | 0,7°        | 59,1°           | 50
+     KV9     | 1080 RPM | 0,5°        | 57,6°           | 62
+     MP5A3   | 771 RPM  | 0,6°        | 33,2°           | 53
+     SGX     | 850 RPM  | 0,65°       | 45,5°           | 56
+     USG-90  | 900 RPM  | 0,6°        | 40,0°           | 58
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "FEIXE DE LASER BALÍSTICO" (Foco em Alcance e Controle)
+     • Cano: Cano EXT. Pesado de 407 MM — 5 pts
+     • Mira: Mira holográfica básica — 10 pts
+     • Pontos restantes: Investidos em Ergonomia / Bocal (para compensar o tempo de ADS).
+     — Objetivo: Alcançar 520 m/s de velocidade de projétil e controle vertical de 0,51°, maximizando a precisão para engajamentos de média distância com o carregador gigante de 50 balas.
+
+3.2. BUILD "SKIRMISHER ULTRA ÁGIL" (Foco em Mobilidade CQC)
+     • Cano: Cano Leve de 264 MM — 20 pts
+     • Mira: Mira Aberta Padrão — 5 pts
+     — Objetivo: Aumentar a mobilidade para 72 e strafe speed para x0,83. Excelente para flancos agressivos onde a velocidade e o tempo de reação ao sair da corrida são essenciais.

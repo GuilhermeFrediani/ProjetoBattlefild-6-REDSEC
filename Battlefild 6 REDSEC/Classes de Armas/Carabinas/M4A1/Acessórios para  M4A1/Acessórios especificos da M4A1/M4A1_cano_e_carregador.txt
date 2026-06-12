@@ -1,0 +1,101 @@
+M4A1 — CANOS PERSONALIZADOS ESPECÍFICOS
+======================================
+
+1. CANO CURTO DE 409MM — (15) PONTOS
+------------------------------------
+Descrição oficial: "Cano pesado estendido que aumenta drasticamente a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Cano Curto 409mm    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 610 m/s       | ▲ 762 m/s (+25%)      | Projétil mais veloz
+     Recuo Vertical       | 0,68°         | ▼ 0,58° (-15%)        | Melhor controle vertical
+     Tempo de ADS         | 200 ms        | ⚠️ 220 ms (+20 ms)     | Entrada em mira mais lenta
+
+ANÁLISE: Apesar do nome sugerir "Curto", os 409mm (equivalentes a 16 polegadas de rifle) convertem a M4A1 para maior alcance tático e estabilidade, com velocidade de projétil subindo para 762 m/s. Excelente custo-benefício de 15 pontos.
+
+
+2. CANO LEVE 12.5 — (20) PONTOS
+-------------------------------
+Descrição oficial: "Cano ergonômico com canelamento helicoidal para redução de peso e melhoria de manuseio geral."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Cano Leve 12.5      | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 60            | ▲ 63 (+3)             | Carabina mais leve e ágil
+     Tempo de ADS         | 200 ms        | ▼ 180 ms (-20 ms)     | Entrada de mira nível SMG
+     Veloc. do Projétil   | 610 m/s       | 610 m/s (igual)       | Sem alteração
+
+ANÁLISE: Ideal para builds agressivas focadas em velocidade de reação rápida e strafe lateral sob mira.
+
+
+3. CANO CURTO 11.5 — (15) PONTOS
+--------------------------------
+Descrição oficial: "Cano super curto e compacto projetado para combate à queima-roupa e velocidade tática."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Cano Curto 11.5     | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de ADS         | 200 ms        | ▼ 185 ms (-15 ms)     | Entrada de mira muito rápida
+     Mobilidade           | 60            | ▲ 62 (+2)             | Pequena melhora na agilidade
+     Veloc. do Projétil   | 610 m/s       | ▼ 520 m/s (-15%)      | Perda de velocidade balística
+
+ANÁLISE: O cano mais curto e leve da M4A1. Sacrifica velocidade balística para maximizar a reatividade tática em ambientes fechados (CQC).
+
+
+M4A1 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==============================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador com sistema mag pull para recargas de combate rápidas sem alterar a capacidade."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Carregador R. 30    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de Recarga     | 2,350 s       | ▼ 1,900 s (-450 ms)   | Recarga rápida sub-2 segundos
+     Sprint-to-Fire       | 130 ms        | ⚠️ 140 ms (+10 ms)     | Impacto negligenciável
+
+ANÁLISE: Excelente custo-benefício de 10 pontos. Garante recargas rápidas essenciais para combates dinâmicos sem alterar o volume de fogo.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador tático ligeiramente alongado que melhora a capacidade às custas de mobilidade."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)             | +20% de capacidade
+     Mobilidade           | 60            | ▼ 58 (-2)             | Leve perda de velocidade
+
+ANÁLISE: Upgrade intermediário confortável para lidar com múltiplos inimigos com pouca penalidade.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido de alta capacidade projetado para combates sustentados."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Carregador de 40    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Mobilidade           | 60            | ▼ 55 (-5)             | Piora de agilidade perceptível
+     Tempo de Recarga     | 2,350 s       | ⚠️ 2,650 s (+300 ms)   | Recarga mais lenta
+
+ANÁLISE: Ideal para converter a M4A1 para supressão a longa distância, fornecendo 40 balas ao custo de 25 pontos de build.
+
+
+4. CARREGADOR RÁPIDO DE 40 PROJÉTEIS — (30) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador estendido de alta capacidade acoplado com puxador rápido."
+
+TABELA COMPARATIVA:
+     Métrica              | M4A1 Base     | + Carregador R. 40    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Tempo de Recarga     | 2,350 s       | ▼ 2,050 s (-300 ms)   | Recarga tática rápida
+     Mobilidade           | 60            | ▼ 54 (-6)             | Redução perceptível de agilidade
+     Sprint-to-Fire       | 130 ms        | ⚠️ 170 ms (+40 ms)     | Reatividade de corrida piorada
+
+ANÁLISE: A melhor opção para quem quer combinar volume máximo de fogo de 40 balas com recargas velozes, pagando uma penalidade moderada em mobilidade.

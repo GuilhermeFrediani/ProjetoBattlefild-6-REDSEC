@@ -1,0 +1,36 @@
+KTS-100 — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+=========================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO QUASE TOTALMENTE VERTICAL — EXTREMAMENTE ESTÁVEL
+     — A variação de recuo horizontal de 38,0° é excelente, fazendo a KTS-100 subir quase em linha reta verticalmente, com desvios laterais desprezíveis.
+     — O coice vertical de 0,7° por disparo é moderado e muito previsível.
+     — A cadência de 650 RPM ajuda a reter o controle do spray, tornando a KTS-100 a ML mais fácil de operar no tiro sustentado a longas rajadas.
+
+1.2. CONCLUSÃO PRÁTICA
+     A KTS-100 é a ML perfeita para fogo de supressão a longa distância e montagem em coberturas. A sua trajetória quase vertical permite correções simples de puxão de mira para baixo.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA ML
+------------------------------------------------
+     Arma     | Cadência | Recuo Vert. | Variação Horiz. | Controle
+     ----------|----------|-------------|-----------------|----------
+     DRS-AIR   | 700 RPM  | 0,8°        | 52,0°           | 45
+     KTS-100   | 650 RPM  | 0,7°        | 38,0°           | 60
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "SENTINELA DE LONGO ALCANCE" (Estilo Defensivo)
+     • Cano: Cano EXT. Pesado 508mm MK8 — 5 pts
+     • Carregador: Padrão 60 Projéteis — 5 pts
+     • Mira: Mira Telescópica com ampliação média — 15 pts
+     — Objetivo: Alcançar 936 m/s de velocidade de projétil e controle vertical de 0,60°. Excelente para fechar linhas de visão a distâncias extremas.
+
+3.2. BUILD "METRALHADORA DE ASSALTO RÁPIDO" (Híbrida Ofensiva)
+     • Cano: Cano Curto 330mm MK3 — 15 pts
+     • Carregador: Carregador de 45 Projéteis Rápido — 10 pts
+     — Objetivo: Reduzir tempo de recarga para 2,450s e tempo de ADS para 250ms, melhorando a mobilidade geral para 52. Permite jogar ativamente avançando com a equipe.

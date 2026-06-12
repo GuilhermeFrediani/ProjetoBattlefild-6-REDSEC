@@ -1,0 +1,50 @@
+COMPARATIVO - CANO CRIO (20 PONTOS) vs CANOS EXISTENTES - NVO-228E
+
+=== CANO CRIO (20 PONTOS) ===
+- Custo: 20 Pontos
+- Efeito Principal: Redução de calor máxima, Cadência +5%
+- Tipo: Cano Criogênico
+- Vantagem: Permite disparos prolongados sem overheating, aumenta DPS sustentado
+
+=== CANOS EXISTENTES NA NVO-228E ===
+
+1. Cano Curto 409mm (15pts)
+   - Hipfire +7, Vel -20%
+   - Foco: Combate próximo
+
+2. Cano Estendido 458mm (15pts)
+   - Vel +24% (830 m/s)
+   - Foco: Velocidade de projétil
+
+3. Cano Leve 409mm (20pts)
+   - Mobilidade +4
+   - Foco: Mobilidade
+
+=== ANÁLISE COMPARATIVA ===
+
+CUSTO-BENEFÍCIO:
+- Cano Crio (20pts) vs Cano Leve (20pts): Mesmo custo, focos diferentes
+  * Crio: DPS sustentado (cadência +5%)
+  * Leve: Mobilidade
+
+- Cano Crio (20vs) vs Canos de 15pts: Custo maior
+  * Crio: Suppressão prolongada
+  * Estendido: Velocidade de projétil
+  * Curto: Combate próximo
+
+USO IDEAL:
+- Cano Crio: Suppressão, combate prolongado, múltiplos alvos
+- Cano Estendido: Engajamentos de média-longa distância
+- Cano Curto: CQC e rush
+- Cano Leve: Mobilidade e agilidade
+
+RECOMENDAÇÃO:
+- Para builds de suppressão: Cano Crio
+- Para builds versáteis: Cano Estendido
+- Para builds de rush: Cano Curto ou Leve
+
+=== IMPACTO NO META ===
+- NVO-228E já tem cadência moderada (654 RPM)
+- Cano Crio aumenta para ~687 RPM (654 * 1.05)
+- Melhora sustain de fogo em combate prolongado
+- Sinergia com carregadores de alta capacidade

@@ -1,0 +1,21 @@
+GRT-BC — CARREGADOR DE 30 RÁPIDO (10 PONTOS)
+================================================
+Pasta: Classes de Armas › Carabinas › GRT-BC › Acessórios para  GRT-BC › Acessórios especificos da GRT-BC › Carregador › Carregador personalizado especifico para GRT-BC › Carregador de 30 Rápido — (10) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador com presilhas táticas para agilizar a recarga sem comprometer a capacidade padrão."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. RECARGA RÁPIDA
+     — Tempo de Recarga: 2,400 s → 1,980 s (-420 ms)
+     — Sprint-to-Fire: 130 ms → 140 ms (+10 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Excelente upgrade de 10 pontos para recargas rápidas sub-2 segundos.

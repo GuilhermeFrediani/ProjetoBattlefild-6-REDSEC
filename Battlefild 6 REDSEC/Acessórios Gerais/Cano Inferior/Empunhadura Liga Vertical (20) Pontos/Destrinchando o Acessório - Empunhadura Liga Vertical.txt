@@ -1,0 +1,62 @@
+EMPUNHADURA LIGA VERTICAL — (20) PONTOS
+========================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura vertical construída em liga de alumínio leve. Melhora o controle do
+recuo vertical. Penaliza levemente a precisão do disparo sem visada (hip-fire)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Liga Vertical é uma variação metálica leve projetada para melhorar a
+estabilidade vertical com uma troca balística focada no hip-fire:
+
+2.1. CONTROLE DE RECUO VERTICAL (Moderado) ✔
+     O esqueleto de metal leve oferece um ponto de empunhadura rígido que ajuda a
+     atenuar a força dos gases direcionada para cima:
+     — Reduz o coice vertical da arma ao disparar rajadas.
+     — Deixa o controle de recuo vertical mais constante e previsível.
+
+2.2. PENALIDADE LEVE NO HIP-FIRE (Tiro no Quadril) ⚠️
+     Devido ao perfil rígido de metal que altera a ergonomia de empunhadura instintiva
+     fora da mira:
+     — Aumenta ligeiramente a dispersão inicial do tiro sem mirar (hip-fire).
+     — Disparos efetuados de forma reativa a curtíssima distância sem ADS são um pouco
+       mais espalhados.
+
+2.3. CUSTO ACESSÍVEL (20 Pontos)
+     Custando 20 pontos, ela concorre diretamente com a 6H64 Vertical. A principal diferença
+     é que a Liga foca exclusivamente no vertical (sem bônus horizontal) e pune o hip-fire,
+     enquanto a 6H64 Vertical pune a precisão ADS em movimento.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Horizontal: Sem alterações
+— Tempo de Entrada em ADS: Sem alterações
+— Velocidade de Movimento: Sem alterações
+— Precisão ADS em Movimento: Neutra (não possui as penalidades da 6H64 e da Clássica)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Armas com recuo vertical moderado onde você deseja controle sem prejudicar a precisão em movimento sob ADS
+✔ Estilos de jogo baseados em combates em movimento utilizando sempre a mira óptica (ADS Strafe Dueling)
+
+✘ Não recomendado para builds focadas em corrida e tiro livre sem mirar (Hip-fire / CQB Build)
+✘ Evite se a sua arma possui recuo horizontal/lateral acentuado
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Recuo Vert. | Hip-fire   | ADS Moving Accuracy | Peso no Pick 100
+   ----------------------------|-------|-------------|------------|---------------------|------------------
+   Empunhadura Slim            | 15 pt | Neutro      | Neutro     | Neutro              | Leve
+   Empunhadura 6H64 Vertical   | 20 pt | ↓ Reduz     | Neutro     | ⚠️ Piora Leve       | Moderado
+   Empunhadura Liga Vertical   | 20 pt | ↓ Reduz     | ⚠️ Piora    | Neutro              | Moderado
+   Empunhadura Clássica Vert.  | 35 pt | ↓↓↓ MÁXIMO  | Neutro     | ⚠️ Piora Moderada   | Pesado
+   Empunhadura Perfil Discreto | 45 pt | ↓ Reduz     | Neutro     | Neutro              | Extremo

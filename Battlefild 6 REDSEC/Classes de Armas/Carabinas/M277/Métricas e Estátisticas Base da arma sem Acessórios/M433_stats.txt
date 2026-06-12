@@ -1,0 +1,87 @@
+M433 (CARABINA) — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+=====================================================================
+Pasta: Classes de Armas › Carabinas › M433 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 28 (Curta Distância)
+     — Garante letalidade em exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 18 (Piso Mínimo)
+     — O dano decai progressivamente para 18 em longas distâncias.
+     — Garante letalidade em exatamente 6 tiros no peito (6 BTK) em combates distantes sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 28 x 1,34 = 37,5 de dano por tiro na cabeça (efetivamente 38 na prática).
+
+1.4. CAD (Cadência de Disparo): 800 RPM
+     — Cadência rápida de 800 RPM. Combina manuseio leve com altíssima agressividade no combate de curta distância. Esvazia o carregador inicial de 20 balas em apenas 1,50 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 60 metros
+     — Limite de dano máximo de 28 mantido até 60 metros de distância linear.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 200 metros
+     — Limite da trajetória mecânica antes da dispersão máxima.
+
+1.7. VELOCIDADE DO PROJÉTIL: 580 m/s (Física de Bala)
+     — Velocidade balística inicial moderada devido ao cano curto de fábrica (13 polegadas).
+
+1.8. MULTIPLICADOR COLATERAL: x0,65
+     — Penetração de corpos de 65% do dano base.
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 190 ms
+     — Entrada de mira extremamente rápida (190 ms), permitindo excelente reatividade CQC.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 120 ms
+     — Transição de corrida para disparo imediato de apenas 120 ms.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,65
+     — Velocidade lateral de 65% ao caminhar mirando.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 20 Projéteis / 2,150 segundos
+     — Carregador de fábrica compacto com capacidade para 20 projéteis.
+     — Tempo de recarga tática extremamente rápido de 2,150 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 62
+     — Agilidade geral de ponta, tornando a movimentação comparável à de submetralhadoras.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 42
+     — Ótimo hipfire, altamente responsivo em combates próximos inesperados.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 30
+     — Precisão mecânica inicial sólida.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 50
+     — Controle geral moderado, exigindo atenção devido à cadência elevada de 800 RPM.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,72° por disparo
+     — Coice vertical moderado de 0,72° por tiro.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 50,0° (Padrão Diagonal com Oscilação Média)
+     — Desvio lateral diagonal que requer compensação para baixo e para a esquerda.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura por 5,0 segundos ao causar dano.
+
+4.2. RECARGA EM MIRA ABERTA: SIM
+     — Permite recarregar mantendo o foco óptico.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A M433 Carabina vem equipada de fábrica com:
+5.1. CANO DE FÁBRICA 13 — BÁSICO (10 Pontos)
+5.2. CARREGADOR DE 20 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

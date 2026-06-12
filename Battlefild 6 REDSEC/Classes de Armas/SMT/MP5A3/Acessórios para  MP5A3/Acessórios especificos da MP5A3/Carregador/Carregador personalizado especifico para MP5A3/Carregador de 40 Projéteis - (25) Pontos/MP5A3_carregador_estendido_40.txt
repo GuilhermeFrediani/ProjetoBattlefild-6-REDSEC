@@ -1,0 +1,34 @@
+MP5A3 — CARREGADOR DE 40 PROJÉTEIS (25 PONTOS)
+==============================================
+Pasta: Classes de Armas › SMT › MP5A3 › Acessórios para MP5A3 › Acessórios especificos da MP5A3 › Carregador › Carregador personalizado especifico para MP5A3 › Carregador de 40 Projéteis - (25) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Único carregador específico da MP5A3, oferecendo capacidade confortável:
+
+2.1. CAPACIDADE EXTRA ✔
+     — Aumenta de 30 para 40 projéteis (+10, +33%).
+     — Com cadência de 771 RPM, esvazia em ~3,11 segundos (contra 2,33s do padrão), ganhando 0,78s de fogo contínuo.
+
+2.2. PENALIDADES
+     — Mobilidade: 68 → 64 (-4)
+     — ADS Strafe Speed: x0,75 → x0,67 (-10,6%)
+     — Sprint-to-Fire: 100 ms → 133 ms (+33 ms)
+
+
+3. ANÁLISE DE COMPORTAMENTO
+----------------------------
+— O upgrade de capacidade é confortável, mas não crítico como na KV9 (que começa com 17 balas).
+— As penalidades são leves em comparação com outras SMTs.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds que enfrentam grupos de inimigos ou preferem menos recargas frequentes.

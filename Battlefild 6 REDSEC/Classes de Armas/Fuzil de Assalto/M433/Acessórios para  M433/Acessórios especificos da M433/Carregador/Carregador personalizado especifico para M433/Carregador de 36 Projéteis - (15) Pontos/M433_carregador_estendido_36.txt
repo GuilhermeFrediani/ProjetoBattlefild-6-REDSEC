@@ -1,0 +1,39 @@
+M433 — CARREGADOR ESTENDIDO DE 36 PROJÉTEIS (15 PONTOS)
+=========================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Carregador › Carregador personalizado especifico para M433 › Carregador de 36 Projéteis - (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Carregador Estendido de 36 Projéteis de 15 pontos atua como um intermediário balanceado para aumentar o volume de fogo sem aplicar penalidades extremas de peso:
+
+2.1. GANHO DE CAPACIDADE DE MUNIÇÃO
+     — Sobe o limite de munição no pente de 30 para 36 balas (+6 projéteis).
+     — Com 25 de dano base (4 BTK), as 6 balas adicionais conferem uma margem de erro importante no spray ou capacidade para enfrentar um segundo oponente sem a necessidade de recarga imediata.
+     — O tempo de fogo contínuo da arma (830 RPM) sobe de ~2,16s para ~2,60s.
+
+2.2. PENALIDADE DE MOVIMENTAÇÃO EM ADS (ADS Strafe Speed) ✘
+     — O acréscimo de peso de 6 cartuchos adicionais e a extensão física do corpo do carregador reduzem a velocidade de caminhada lateral ao atirar sob mira.
+     — A velocidade em ADS (ADS Strafe Speed) é reduzida levemente de x0,60 para x0,55.
+     — O tempo de entrada em mira (ADS Speed) sofre um atraso mínimo, subindo de 250 ms para 267 ms (+17 ms).
+
+
+3. ANÁLISE DE COMPORTAMENTO BALÍSTICO
+-------------------------------------
+— Tempo de Recarga: Permanece estável em 2,384 segundos. Por ser um carregador estendido simples (não do tipo tambor pesado), a recarga tática mantém o tempo nativo de fábrica.
+— Relação de Letalidade: O bônus de 6 balas é suficiente para garantir a eliminação de alvos blindados no Battle Royale (inimigos com placas de armadura e até 180 de vida total), compensando a perda de agilidade de mira.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Excelente escolha para o modo de jogo principal (Battle Royale / Gauntlet no Fort Lyndon), onde os inimigos utilizam armaduras e exigem mais balas para matar.
+✔ Indicado para jogadores que buscam mais sustentabilidade em trocas de tiro a média distância (20–40 metros), onde a perda de 17 ms de ADS é pouco relevante em comparação com a segurança de um pente maior.
+
+✘ Não recomendado para builds focadas em mobilidade extrema de curto alcance (CQB), onde o strafe lateral rápido e o ADS imediato (250 ms) são vitais.
+✘ Se a build tiver orçamento apertado de pontos Pick 100, os 15 pontos podem ser redirecionados para bocais compensadores se o controle de recuo horizontal for a prioridade.

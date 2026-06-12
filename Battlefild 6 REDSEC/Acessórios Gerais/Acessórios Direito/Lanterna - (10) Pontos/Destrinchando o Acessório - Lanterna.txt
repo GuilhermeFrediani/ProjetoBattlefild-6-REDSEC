@@ -1,0 +1,67 @@
+LANTERNA — (10) PONTOS
+=========================
+Pasta: Acessórios Gerais › Acessórios Direito
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um feixe de luz contínuo para iluminar áreas escuras e cegar inimigos
+próximos. Melhora a recuperação de tiro no quadril (hip-fire recovery)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Lanterna padrão de 10 pontos é um utilitário híbrido que oferece vantagens
+táticas visuais e balísticas no combate de curto alcance:
+
+2.1. FEIXE DE LUZ CONTÍNUO E OFUSCAMENTO (Dazzling Effect)
+     A lanterna projeta um feixe cônico de luz branca intensa de alta potência.
+     Quando apontada diretamente na direção de um inimigo dentro de um alcance
+     de até ~15 metros:
+     — Cria um efeito de brilho e reflexo (glare) na tela do oponente.
+     — Dificulta a visualização do seu modelo de personagem, tornando o
+       alinhamento do headshot inimigo muito mais impreciso.
+     — É altamente eficaz para anular e neutralizar miras térmicas (Thermal Optics),
+       causando superexposição do sensor térmico.
+
+2.2. REDUÇÃO DE RECUPERAÇÃO DE TIRO NO QUADRIL (Hip-Fire Recovery)
+     Mecanicamente, disparar seguidamente sem mirar (hip-fire) faz com que a
+     retícula de dispersão (bloom) aumente progressivamente até um limite máximo.
+     A Lanterna melhora a taxa de recuperação dessa dispersão:
+     — A retícula de dispersão começa a encolher e voltar ao estado de precisão
+       mínima mais rapidamente após você pausar ou cessar os disparos.
+     — Aumenta a consistência de tiros em rajadas rápidas "da cintura" (tap e burst).
+
+2.3. Risco Crítico: Posição Revelada ⚠️
+     A lanterna emite luz de forma constante. Inimigos podem ver o feixe e a fonte
+     de luz mesmo através de fumaça ou frestas, denunciando sua posição e ângulo de
+     aproximação instantaneamente. Recomenda-se desativá-la manualmente (tecla "T")
+     quando estiver flanqueando ou em rota furtiva.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Velocidade de Mira (ADS Speed): Sem penalidade
+— Recuo Vertical ou Horizontal bruto: Sem alterações
+— Velocidade de Movimento: Sem alterações
+— Velocidade do Projétil: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Combate em ambientes fechados (CQB/indoor) com baixa iluminação
+✔ Enfrentando oponentes que utilizam miras térmicas frequentemente
+✔ Builds focadas em disparo rápido sem visada com pausas táticas (tap-fire)
+
+✘ Não use se o seu estilo de jogo for focado em flanqueamento silencioso/furtivo
+✘ Não use em confrontos de longa distância (o feixe denuncia sua posição sem alcance para cegar)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DIREITOS
+----------------------------------------------
+   Acessório                             | Custo | Efeito Visual        | Benefício Balístico    | Visibilidade Inimiga
+   --------------------------------------|-------|----------------------|------------------------|----------------------
+   Luz Tática Mirada                     |  5 pt | Ofuscamento em ADS   | Redução de Tremor ADS  | Alta (apenas ao mirar)
+   Lanterna                              | 10 pt | Ofuscamento Contínuo | Recuperação de Hip-Fire | Altíssima (Contínua)
+   Luz Tática Disparo sem Visada         | 15 pt | Ofuscamento no Hip   | Precisão de Hip-Fire   | Média-Alta (em disparo)

@@ -1,0 +1,88 @@
+SUPRESSOR PARA CURTA DISTÂNCIA — (30) PONTOS
+============================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Remove o avistamento do mapa e oculta o avistamento no mundo ao disparar.
+Reduz a velocidade do projétil. Melhora a dispersão do hipfire."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Supressor para Curta Distância (CQB Suppressor) é o supressor especialista
+em COMBATE DE CURTO ALCANCE FURTIVO. Ele sacrifica velocidade de projétil para
+oferecer o único supressor que MELHORA o desempenho do hipfire — tornando-o
+o bocal definitivo para builds stealth de SMG e ARs agressivas.
+
+2.1. REMOVE DO MINIMAPA 2D E OCULTA 3D
+     Limiar de proximidade: ~21 metros (mesmo de todos os supressores)
+     → Furtividade completa além de 21 m em qualquer combate.
+
+2.2. REDUZ A VELOCIDADE DO PROJÉTIL ⚠️ PENALIDADE
+     Similar ao Supressor Padrão, a estrutura compacta do bocal não tem câmara
+     suficiente para manter a pressão dos gases, resultando em projéteis mais
+     lentos. Isso é um problema maior em longa distância mas menos perceptível
+     no CQB (curta distância), onde o time-to-kill é mais rápido de qualquer forma.
+
+     → Na faixa 0–25 metros onde este supressor brilha, a redução de velocidade
+       de projétil tem impacto mínimo — o alvo está tão perto que o tempo de voo
+       extra é negligenciável.
+
+2.3. MELHORA A DISPERSÃO DO HIPFIRE ✔ GANHO EXCLUSIVO DESTA VARIANTE
+     Esta é a característica que define este supressor. Hipfire é atirar sem
+     entrar em modo de mira (ADS) — da cintura. O design interno deste bocal
+     direciona os gases de forma que o projétil mantém trajetória mais central
+     mesmo sem a estabilidade do ADS.
+
+     O que isso significa na prática:
+     — O cone de fogo do hipfire fica MENOR — tiros espalhados em menos
+     — Em CQB extremo (0–10 m) onde não há tempo para abrir a mira, você acerta
+       mais tiros por rafada disparados da cintura
+     — SMGs de alta cadência se tornam "laser" no hipfire em curta distância
+     — Combinado com um laser de hip (como o laser vermelho ou violeta), o
+       hipfire fica ainda mais preciso — builds letais de corredor e indoor
+
+     ⚠️ ATENÇÃO: Este é o ÚNICO supressor que melhora hipfire. Todos os
+     outros são neutros neste parâmetro (exceto o Freio de Boca Único, que
+     piora). Para qualquer build SMG com foco em rush indoor, este bocal é
+     a escolha mais inteligente.
+
+2.4. POR QUE CUSTA 30 PONTOS?
+     O custo alto reflete a especialização: furtividade completa + hipfire melhorado.
+     Para builds de CQB furtivo (SMG indoor, flanqueamento de corredor), este
+     bocal entrega uma vantagem competitiva que outros supressores não oferecem.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Tempo de ADS (neutro)
+— Mobilidade de movimento
+— Recuo (buildup, recovery, vertical, horizontal)
+— Oscilação da arma (neutro)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ SMGs de alta cadência em mapas fechados / indoor (corredores, construções)
+✔ Builds rush + flanqueamento onde disparos no hipfire em CQC são frequentes
+✔ Quando furtividade NO RADAR é prioridade E o combate é de curta distância
+✔ Complemento perfeito com lasers de hipfire (laser vermelho/violeta):
+  hipfire fica extremamente concentrado para eliminar na cintura
+
+✘ NÃO use em armas que precisam de velocidade de projétil (sniper, DMR)
+✘ NÃO use em mapas abertos / longa distância (redução de velocidade é penosa)
+✘ O custo de 30 pts é alto — avalie se a melhora de hipfire justifica
+  versus usar o Supressor Padrão de 20 pts e economizar 10 pontos
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA DE SUPRESSORES
+------------------------------------------------
+   Bocal                         | Custo | Minimapa | Vel. Proj. | Hipfire   | ADS
+   -------------------------------|-------|----------|-----------|----------|------
+   Supressor Padrão               | 20 pt | ✔ Oculta | ↓ Reduz   | = Neutro | =
+   Supresor Longo                 | 25 pt | ✔ Oculta | ↑ Aumenta | = Neutro | = / Sway↑
+   Supressor Leve                 | 30 pt | ✔ Oculta | = Neutro  | = Neutro | ↑ Melhora
+   Supressor para Curta Distância | 30 pt | ✔ Oculta | ↓ Reduz   | ↑ MELHORA| =

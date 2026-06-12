@@ -1,0 +1,87 @@
+KTS-100 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+=============================================================
+Pasta: Classes de Armas › ML › KTS-100 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 30 (Curta Distância)
+     — Exige exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 20 (Piso Mínimo)
+     — O dano decai progressivamente para 20 em longas distâncias.
+     — Garante letalidade em exatamente 5 tiros no peito (5 BTK) em combates distantes sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 30 x 1,34 = 40,2 de dano por tiro na cabeça (efetivamente 40 na prática).
+
+1.4. CAD (Cadência de Disparo): 650 RPM
+     — Cadência moderadamente lenta de 650 RPM. Permite excelente precisão e facilidade de compensação de recuo vertical. Esvazia o carregador padrão de 60 balas em aproximadamente 5,54 segundos de fogo contínuo.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 65 metros
+     — Retém o dano máximo de 30 até 65 metros de distância linear, fornecendo superioridade em alcances médios.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 250 metros
+     — Limite da trajetória física da bala antes da dispersão aleatória máxima.
+
+1.7. VELOCIDADE DO PROJÉTIL: 720 m/s (Física de Bala)
+     — Velocidade balística inicial alta para a categoria, exigindo pouquíssima compensação de movimento inimigo.
+
+1.8. MULTIPLICADOR COLATERAL: x0,85
+     — Excelente poder de penetração de corpos (retém 85% do dano ao atravessar o primeiro alvo).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 280 ms
+     — Entrada de mira pesada e deliberada de 280 ms, projetada para engajamentos posicionais.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 200 ms
+     — Atraso mecânico de 200 ms para transitar da corrida para o disparo.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,50
+     — Velocidade lateral restrita a 50% ao caminhar mirando.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 60 Projéteis / 3,450 segundos
+     — Carregador de tambor padrão com capacidade para 60 projéteis.
+     — O tempo de recarga tática é longo (3,450 segundos) devido ao tamanho do tambor.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 48
+     — Mobilidade inferior típica de metralhadoras leves de suporte de grande capacidade.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 30
+     — Dispersão de quadril muito ampla e ineficaz para confrontos dinâmicos.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 48
+     — Excelente precisão mecânica inicial de dispersão ao disparar sob mira.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 60
+     — Ótima estabilidade base, uma das metralhadoras mais estáveis de sua categoria.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,7° por disparo
+     — Coice vertical moderado de 0,7° por tiro, facilmente compensável.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 38,0° (Padrão Quase Totalmente Vertical)
+     — Padrão horizontal excelente e extremamente contido (38,0°), facilitando muito a retenção de mira em disparos contínuos.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de regeneração do oponente por 5,0 segundos ao atingir o alvo.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — Exige sair do modo ADS para recarregar a arma.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A KTS-100 vem equipada de fábrica com:
+5.1. CANO DE FÁBRICA 457MM MK9 — BÁSICO (10 Pontos)
+5.2. CARREGADOR PADRÃO DE 60 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

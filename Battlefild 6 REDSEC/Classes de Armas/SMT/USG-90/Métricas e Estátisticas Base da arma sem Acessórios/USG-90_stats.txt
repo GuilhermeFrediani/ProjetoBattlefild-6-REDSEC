@@ -1,0 +1,87 @@
+USG-90 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+============================================================
+Pasta: Classes de Armas › SMT › USG-90 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 25 (Curta Distância)
+     — Garante letalidade com exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 12 (Piso Mínimo)
+     — O dano decai progressivamente para 12 em longas distâncias.
+     — Aumenta o TTK para 9 tiros para matar (9 BTK) sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 25 x 1,34 = 33,5 de dano por tiro na cabeça (efetivamente 34 na prática).
+
+1.4. CAD (Cadência de Disparo): 900 RPM
+     — Cadência de disparo rápida (15 disparos por segundo). Combina alta letalidade no CQC com sustentação de fogo excepcional devido ao grande reservatório de munição. Esvazia o carregador de 50 balas em aproximadamente 3,33 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Limite tridimensional de distância linear onde a arma mantém o dano máximo de 25. A partir de 54 metros, o dano decai progressivamente.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Limite da trajetória física da bala antes do espalhamento máximo por bloom.
+
+1.7. VELOCIDADE DO PROJÉTIL: 400 m/s (Física de Bala)
+     — Velocidade balística respeitável para SMT de fábrica, proporcionando ótima consistência a médias distâncias.
+
+1.8. MULTIPLICADOR COLATERAL: x0,57
+     — Capacidade de penetração de corpos de 57% do dano base.
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 167 ms
+     — Entrada de mira ágil e reativa, padrão excelente da categoria.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 100 ms
+     — Transição rápida de corrida para disparo em apenas 100 ms.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,75
+     — Velocidade de movimentação lateral de 75% ao mirar.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 50 Projéteis / 2,650 segundos
+     — Carregador de altíssima capacidade inicial (50 projéteis), eliminando a necessidade urgente de upgrades de capacidade.
+     — O tempo de recarga tática é ligeiramente mais lento (2,650 segundos) devido ao mecanismo horizontal do carregador.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 68
+     — Agilidade padrão de topo de linha para a classe de submetralhadoras.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 47
+     — Dispersão tática de quadril muito contida, permitindo tiro instintivo preciso.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 30
+     — Ótimo agrupamento de tiros iniciais.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 58
+     — Estabilidade geral equilibrada e padrão fácil de gerenciar.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,6° por disparo
+     — Coice vertical contido, facilitando rajadas contínuas.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 40,0° (Padrão S-Curve Suave)
+     — Desvio horizontal reduzido e previsível, oscilando levemente antes de estabilizar verticalmente.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura por 5,0 segundos ao atingir o oponente.
+
+4.2. RECARGA EM MIRA ABERTA: SIM
+     — Permite recarregar mantendo o foco óptico.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A USG-90 vem equipada de fábrica com:
+5.1. CANO DE FÁBRICA 264 MM — BÁSICO (10 Pontos)
+5.2. CARREGADOR DE 50 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;700&family=Space+Mono:wght@400;700&family=Geist:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css" />
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+<nav id="mainNav">
+    <button class="tab-btn active" data-tab="analise-build">Análise de Build</button>
+    <button class="tab-btn" data-tab="arsenal-tatico">Arsenal Tático</button>
+    <button class="tab-btn" data-tab="comparativos">Comparativos</button>
+    <button class="tab-btn" data-tab="ttk-analysis">TTK Analysis</button>
+</nav>
+
+<main>
+    <section id="analise-build" class="tab-content active">
+        <div class="chat-wrapper">
+            <!-- Breadcrumbs -->
+            <div class="chat-breadcrumbs">
+                <span class="breadcrumb-cyan">REDSEC TACTICAL</span>
+                <span class="breadcrumb-sep">/</span>
+                <span class="breadcrumb-gray">BUILD ANALYSIS</span>
+            </div>
+
+            <h2 class="title" id="chatTitle">RED-9 TACTICAL AI</h2>
+
+            <!-- Chat Messages -->
+            <div id="chatMessages" class="chat-messages">
+                <div class="chat-msg ai-msg">
+                    <div class="chat-avatar ai-avatar">
+                        <span class="material-symbols-outlined">memory</span>
+                    </div>
+                    <div class="chat-bubble ai-bubble">
+                        <div class="chat-msg-header">
+                            <span class="chat-sender">RED-9</span>
+                            <span class="chat-time">SYSTEM ONLINE</span>
+                        </div>
+                        <div class="chat-text">Online. Dados do BF6 REDSEC carregados. Pergunte sobre builds, armas ou acessórios.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat Controls -->
+            <div class="chat-controls">
+                <div class="chat-api-row">
+                    <input id="apiKey" type="password" placeholder="API KEY GEMINI" class="chat-api-input">
+                    <select id="classSelect" class="chat-class-select">
+                        <option value="">CLASSE</option>
+                        <option value="Todas">TODAS</option>
+                        <option value="Fuzil de Assalto">FUZIL ASSALTO</option>
+                        <option value="Carabinas">CARABINAS</option>
+                        <option value="SMT">SMT</option>
+                        <option value="DMR">DMR</option>
+                        <option value="ML">ML</option>
+                        <option value="Fuzil de Precisão">FUZIL PRECISÃO</option>
+                    </select>
+                </div>
+                <div class="chat-input-row">
+                    <input id="questionInput" type="text" placeholder="EX: Melhor build para VSR-2" class="chat-input" autocomplete="off">
+                    <button id="askButton" class="chat-send-btn">
+                        <span class="material-symbols-outlined">send</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="arsenal-tatico" class="tab-content">
+        <div>
+            <h2 class="title">Arsenal Tático REDSEC</h2>
+            <p>Explore as armas do Battlefield 6 com métricas e acessórios.</p>
+
+            <div class="arsenal-filter">
+                <button class="filter-btn active" data-filter="Todas">TODAS</button>
+                <button class="filter-btn" data-filter="Fuzil de Assalto">Fuzil de Assalto</button>
+                <button class="filter-btn" data-filter="Carabinas">Carabinas</button>
+                <button class="filter-btn" data-filter="SMT">SMT</button>
+                <button class="filter-btn" data-filter="DMR">DMR</button>
+                <button class="filter-btn" data-filter="ML">ML</button>
+                <button class="filter-btn" data-filter="Fuzil de Precisão">Fuzil de Precisão</button>
+            </div>
+
+            <div id="arsenalGrid"></div>
+        </div>
+    </section>
+
+    <section id="comparativos" class="tab-content">
+        <div>
+            <!-- Breadcrumbs -->
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                <span style="font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; color: #00dbe9;">ARMORY INTERFACE</span>
+                <span style="color: #3b494b;">/</span>
+                <span style="font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; color: #849495;">TACTICAL COMPARISON</span>
+            </div>
+
+            <h2 class="title" id="comparisonTitle">Comparativos REDSEC</h2>
+            <p>Selecione duas armas para comparar lado a lado.</p>
+
+            <!-- Selectors -->
+            <div style="display: flex; gap: 16px; margin-bottom: 24px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 280px;">
+                    <label for="leftWeapon" style="font-family: 'Space Mono', monospace; font-size: 10px; color: #849495; display: block; margin-bottom: 8px;">ARMA 1</label>
+                    <select id="leftWeapon" style="width: 100%; padding: 10px 14px; background: #1c1b1c; border: 1px solid #3b494b; color: #e5e2e3; font-family: 'Space Mono', monospace; font-size: 14px;">
+                        <option value="">Selecione uma arma</option>
+                    </select>
+                </div>
+                <div style="flex: 1; min-width: 280px;">
+                    <label for="rightWeapon" style="font-family: 'Space Mono', monospace; font-size: 10px; color: #849495; display: block; margin-bottom: 8px;">ARMA 2</label>
+                    <select id="rightWeapon" style="width: 100%; padding: 10px 14px; background: #1c1b1c; border: 1px solid #3b494b; color: #e5e2e3; font-family: 'Space Mono', monospace; font-size: 14px;">
+                        <option value="">Selecione uma arma</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Weapon Cards -->
+            <div class="comparison-container">
+                <div class="comparison-side" id="comparisonLeft">
+                    <div id="leftWeaponCard" class="comparison-card"></div>
+                </div>
+
+                <div class="comparison-vs">
+                    <span class="vs-text">VS</span>
+                </div>
+
+                <div class="comparison-side" id="comparisonRight">
+                    <div id="rightWeaponCard" class="comparison-card"></div>
+                </div>
+            </div>
+
+            <!-- Performance Metrics -->
+            <div id="comparisonStats" class="comparison-stats"></div>
+
+            <!-- Tactical Edge & Specs -->
+            <div id="comparisonDetails" class="comparison-details" style="display: none;">
+                <div class="comparison-details-grid">
+                    <div class="comparison-edges">
+                        <div id="leftEdge" class="comparison-edge"></div>
+                        <div id="rightEdge" class="comparison-edge"></div>
+                    </div>
+                    <div class="comparison-specs">
+                        <div style="background: #353436; padding: 12px 16px; font-family: 'Archivo Narrow', sans-serif; font-size: 20px; font-weight: 700; text-transform: uppercase;">ESPECIFICAÇÕES TÉCNICAS</div>
+                        <table id="comparisonSpecsTable" class="comparison-specs-table"></table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="comparison-actions">
+                <button class="comparison-btn comparison-btn-outline" onclick="discardComparison()">DESCARTAR</button>
+                <button class="comparison-btn comparison-btn-primary" onclick="confirmLoadout()">CONFIRMAR LOADOUT</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="ttk-analysis" class="tab-content">
+        <div class="ttk-wrapper">
+            <!-- Header -->
+            <div class="ttk-header">
+                <div>
+                    <div class="ttk-breadcrumbs">
+                        <span class="breadcrumb-cyan">REDSEC TACTICAL</span>
+                        <span class="breadcrumb-sep">/</span>
+                        <span class="breadcrumb-gray">WEAPON TTK ANALYSIS</span>
+                    </div>
+                    <h2 class="title" id="ttkTitle">WEAPON TTK ANALYSIS</h2>
+                </div>
+                <div class="ttk-badges">
+                    <span class="ttk-badge ttk-badge-cyan">BATTLEFIELD 6</span>
+                    <span class="ttk-badge ttk-badge-green">SEASON 3</span>
+                </div>
+            </div>
+
+            <!-- Sheet Selector -->
+            <div class="ttk-sheet-selector">
+                <button class="ttk-sheet-btn active" data-sheet="TTK class">TTK CLASS</button>
+                <button class="ttk-sheet-btn" data-sheet="TTK class graph">TTK GRAPH</button>
+                <button class="ttk-sheet-btn" data-sheet="TTK all">TTK ALL</button>
+                <button class="ttk-sheet-btn" data-sheet="TTK all + ADS">TTK + ADS</button>
+                <button class="ttk-sheet-btn" data-sheet="Stats RedSec armor">STATS ARMOR</button>
+                <button class="ttk-sheet-btn" data-sheet="TTK all RedSec 140">TTK 140HP</button>
+                <button class="ttk-sheet-btn" data-sheet="TTK all Redsec 180">TTK 180HP</button>
+                <button class="ttk-sheet-btn" data-sheet="Headshot TTK">HEADSHOT TTK</button>
+                <button class="ttk-sheet-btn" data-sheet="Headshot Stats 1.5">HS STATS 1.5</button>
+                <button class="ttk-sheet-btn" data-sheet="Headshot TTK 1.5">HS TTK 1.5</button>
+                <button class="ttk-sheet-btn" data-sheet="Headshot Stats 1.7">HS STATS 1.75</button>
+                <button class="ttk-sheet-btn" data-sheet="Headshot TTK 1.7">HS TTK 1.75</button>
+            </div>
+
+            <!-- Excel Upload -->
+            <div class="ttk-upload" id="ttkUpload">
+                <span class="material-symbols-outlined">upload_file</span>
+                <span>Carregue o arquivo BATTLEFIELD 6.xlsx</span>
+                <input type="file" id="ttkFileInput" accept=".xlsx,.xls" class="ttk-file-input">
+            </div>
+
+            <!-- Color Legend -->
+            <div class="ttk-color-legend" id="ttkColorLegend" style="display:none;">
+                <span class="ttk-legend-title">LEGENDA TTK</span>
+                <div class="ttk-legend-items">
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-best"></span> BEST</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-50"></span> +50ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-100"></span> +100ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-150"></span> +150ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-200"></span> +200ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-250"></span> +250ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-300"></span> +300ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-350"></span> +350ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-400"></span> +400ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-450"></span> +450ms</span>
+                    <span class="ttk-legend-item"><span class="ttk-legend-swatch ttk-bucket-overflow"></span> 500+</span>
+                </div>
+            </div>
+
+            <!-- TTK Graph Chart -->
+            <div class="ttk-graph-class-selector" id="ttkGraphClassSelector" style="display:none;">
+                <span class="ttk-legend-title">CLASSE:</span>
+                <button class="ttk-graph-class-btn active" data-class="all">TODAS</button>
+                <button class="ttk-graph-class-btn" data-class="Fuzil de Assalto">ASSAULT</button>
+                <button class="ttk-graph-class-btn" data-class="Carabinas">CARBINES</button>
+                <button class="ttk-graph-class-btn" data-class="SMT">SMG</button>
+                <button class="ttk-graph-class-btn" data-class="DMR">DMR</button>
+                <button class="ttk-graph-class-btn" data-class="ML">LMG</button>
+                <button class="ttk-graph-class-btn" data-class="Fuzil de Precisão">SNIPER</button>
+            </div>
+            <div class="ttk-chart-container" id="ttkChartContainer" style="display:none;">
+                <div id="ttkGraphError" style="display:none;padding:1rem;color:#ff1744;text-align:center;"></div>
+                <canvas id="ttkChart"></canvas>
+            </div>
+
+            <!-- Data Table -->
+            <div class="ttk-table-container" id="ttkTableContainer" style="display:none;">
+                <div class="ttk-table-header">
+                    <span class="ttk-table-label">INTEL_DATA: <span id="ttkSheetLabel">TTK CLASS</span></span>
+                    <span class="ttk-table-unit">UNITS: MS (MILLISECONDS)</span>
+                </div>
+                <div class="ttk-table-scroll">
+                    <table class="ttk-table" id="ttkTable">
+                        <thead id="ttkThead"></thead>
+                        <tbody id="ttkTbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- RedSec Tactical Terminal - Weapon Detail -->
+<div id="weaponDetail" class="weapon-detail hidden">
+    <button id="backToGrid" class="back-btn">&larr; Voltar ao Arsenal</button>
+    <div id="detailContent"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/showdown@2.1.0/dist/showdown.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+EMPUNHADURA ANGULAR AJUSTÁVEL — (15) PONTOS
+=============================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura angular ajustável ergonômica. Melhora moderadamente a velocidade de
+entrada em mira (ADS Speed) e o tempo de transição após corrida."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Angular Ajustável de 15 pontos é focada na reatividade do operador ao
+iniciar o combate:
+
+2.1. MELHORIA NO TEMPO DE ADS (Mira Rápida) ✔
+     O design angular ergonômico facilita a empunhadura instintiva e o levantamento rápido
+     do cano até a linha de visão do olho:
+     — Melhora o tempo de entrada em mira (ADS Speed).
+     — Excelente para situações de reação rápida, permitindo enquadrar a retícula no alvo
+       fração de segundo mais rápido.
+
+2.2. MELHORIA NA TRANSIÇÃO PÓS-CORRIDA (Sprint-to-Fire Speed) ✔
+     Reduz o tempo necessário para a arma sair do estado de corrida para o início do disparo:
+     — Permite que você atire mais rápido se for surpreendido por um inimigo enquanto corre.
+     — Aumenta a agressividade de movimentação e reatividade.
+
+2.3. CUSTO ACESSÍVEL (15 Pontos)
+     É uma alternativa barata à Empunhadura Perfil Discreto (45 pts). Embora não ofereça
+     o bônus de recuo vertical que a Perfil Discreto entrega, a Ajustável fornece a agilidade
+     de ADS necessária por uma fração do custo Pick 100.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical/Horizontal: Sem alterações (sem bônus de estabilização)
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento Geral: Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds focadas em alta mobilidade e combate dinâmico (Run & Gun)
+✔ Para mitigar a lentidão de miras pesadas ou canos longos estendidos
+✔ Quando restam poucos pontos (15 pts) e a prioridade é a agilidade tática
+
+✘ Não use se o principal problema da sua arma for o controle do coice (recuo)
+✘ Evite em armas de precisão estática (snipers de longo alcance)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR (AGILIDADE)
+-----------------------------------------------------------------
+   Empunhadura                 | Custo | ADS Speed  | Sprint-to-Fire | Recuo Vert. | Recuo Horiz.
+   ----------------------------|-------|------------|----------------|-------------|--------------
+   Empunhadura Slim            | 15 pt | Neutro     | Neutro         | Neutro      | ↓ Reduz
+   Empunhadura Angular Ajust.  | 15 pt | ↑ Aumenta  | ↑ Aumenta      | Neutro      | Neutro
+   Empunhadura Angular Fino    | 25 pt | ↑↑ Aumenta | ↑ Aumenta      | Neutro      | Neutro
+   Empunhadura Perfil Discreto | 45 pt | ↑↑↑ MÁXIMO | ↑↑ Aumenta     | ↓ Reduz     | Neutro

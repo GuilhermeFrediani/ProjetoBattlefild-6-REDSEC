@@ -1,0 +1,63 @@
+EMPUNHADURA PERFIL DISCRETO — (45) PONTOS
+=============================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura ultraleve LWG de perfil discreto. Melhora o controle do recuo vertical
+da arma e melhora significativamente a velocidade de entrada em mira (ADS Speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura de Perfil Discreto (também identificada na comunidade técnica internacional
+como LWG Grip) é o acessório mais premium e caro do trilho inferior, focada em maximizar
+a velocidade de reação sem perder a estabilização vertical:
+
+2.1. GANHO EXTREMO NA VELOCIDADE DE ADS (Tempo de Mira) ✔
+     Sua construção compacta e minimalista reduz drasticamente a inércia da frente do cano,
+     permitindo o encastelamento da mira óptica em tempo recorde:
+     — Reduz o tempo de entrada em mira (ADS) em milissegundos críticos para a vitória em CQC.
+     — A escolha de elite para jogadores que preferem combates de alta reatividade ("Snap Aim").
+
+2.2. CONTROLE DE RECUO VERTICAL (Moderado) ✔
+     Embora seja compacta, a angulação interna do perfil discreto permite o controle
+     estabilizado do vetor vertical:
+     — Reduz o coice vertical da arma ao disparar rajadas continuadas.
+     — Diferente da vertical clássica, não introduz penalidade na dispersão ADS (bloom)
+       ao se movimentar.
+
+2.3. CUSTO PREMIUM EXTREMO (45 Pontos) ⚠️
+     O maior obstáculo deste acessório é o seu custo massivo no sistema Pick 100. Consumir
+     45 pontos em um único slot de cano inferior restringe drasticamente as opções para
+     bocal, cano longo ou carregadores estendidos. Exige uma build altamente especializada.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Horizontal: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento Geral: Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds competitivas de alta performance onde a velocidade de reação e ADS são prioridade
+✔ Armas pesadas com mira naturalmente lenta que precisam de aceleração de ADS
+✔ Combates dinâmicos a curta e média distância que exigem mira rápida ("run-and-aim")
+
+✘ Não recomendado se você já esgotou seus pontos Pick 100 em outros slots premium
+✘ Evite se a sua arma exige controle misto vertical e horizontal (use a 6H64 Vertical)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Recuo Vert. | Recuo Horiz. | ADS Speed | Peso no Pick 100
+   ----------------------------|-------|-------------|--------------|-----------|------------------
+   Empunhadura Slim            | 15 pt | Neutro      | ↓ Reduz      | = Neutro  | Muito Leve
+   Empunhadura 6H64 Vertical   | 20 pt | ↓ Reduz     | ↓ Reduz      | = Neutro  | Moderado
+   Empunhadura Angular Fino    | 25 pt | Neutro      | Neutro       | ↑ Aumenta | Moderado
+   Empunhadura Clássica Vert.  | 35 pt | ↓↓ Reduz    | Neutro       | = Neutro  | Pesado
+   Empunhadura Perfil Discreto | 45 pt | ↓ Reduz     | Neutro       | ↑↑ MÁXIMO | Extremo

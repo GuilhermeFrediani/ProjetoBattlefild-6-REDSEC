@@ -1,0 +1,61 @@
+5 MW LASER VERDE — (10) PONTOS
+===============================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um ponto laser verde visível. Melhora moderadamente a precisão do disparo
+sem visada (hip-fire)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O 5 MW Laser Verde é um acessório focado em precisão para combate de proximidade,
+trazendo uma melhoria superior ao laser vermelho de mesmo custo, porém com o risco
+de visibilidade:
+
+2.1. MELHORA MODERADA NO HIP-FIRE (Tiro no Quadril)
+     O laser de 5 MW projeta um feixe de diodo verde que melhora consideravelmente
+     a dispersão de tiro livre comparado ao modelo vermelho básico.
+     — A retícula de dispersão em hip-fire fica menor, aumentando o acerto de tiros
+       em rajadas curtas de 0 a 15m.
+     — Excelente para transição rápida de corrida para tiro em alvos surpresa.
+
+2.2. VISIBILIDADE DO LASER PARA INIMIGOS ⚠️ RISCO TÁTICO
+     Por ser um laser verde de potência intermediária, o ponto projetado e o início do
+     feixe são visíveis aos inimigos na linha de visão.
+     — Pode denunciar se você está aguardando em uma porta ou mirando uma quina específica.
+     — Como a potência é de 5 MW (baixa), o feixe no ar em si é quase imperceptível,
+       mas o ponto de impacto na parede/chão é claro e identificável.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Precisão de Mira (ADS): Sem alterações
+— Tempo de ADS: Sem alterações
+— Recuo Vertical/Horizontal: Sem alterações
+— Velocidade de Movimento: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds de SMG ou Fuzil com foco em combate urbano ágil a curta distância
+✔ Jogadores agressivos que não param quietos (onde a revelação do laser na parede importa menos)
+✔ Uma alternativa mais precisa que o Laser Vermelho se você souber esconder o ponto na quina
+
+✘ Não use se o objetivo principal for 100% de furtividade
+✘ Evite em armas puramente de longo alcance (DMR/Sniper)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS SUPERIORES (LAZERS)
+---------------------------------------------------------
+   Laser                         | Custo | Foco Estatístico      | Visível ao Inimigo | Feixe Projetado
+   ------------------------------|-------|-----------------------|--------------------|-----------------
+   Laser Vermelho                | 10 pt | Hip-fire (Básico)     | ✘ Não              | Inexistente (Invisível)
+   5 MW Laser Verde              | 10 pt | Hip-fire (Médio)      | ✔ Sim              | Muito Fraco
+   50 MW Laser Verde             | 20 pt | Hip-fire (Alto)       | ✔ Sim              | Moderado
+   50 MW Lazer Violeta           | 10 pt | ADS em Movimento (Méd)| ✘ Não              | Inexistente (Invisível)
+   50 MW Laser Azul              | 20 pt | ADS/Hip em Movimento  | ✔ Sim              | Moderado
+   120 MW Laser Azul             | 30 pt | ADS em Movimento (Alto)| ✔ Sim              | Muito Forte

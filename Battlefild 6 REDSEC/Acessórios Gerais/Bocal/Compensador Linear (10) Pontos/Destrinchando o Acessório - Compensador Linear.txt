@@ -1,0 +1,72 @@
+COMPENSADOR LINEAR — (10) PONTOS
+=================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Reduz o recuo horizontal da arma."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Compensador Linear é o bocal especialista em recuo horizontal — o "deriva
+lateral" da arma durante rajadas sustentadas.
+
+2.1. O QUE É RECUO HORIZONTAL?
+     Durante o disparo automático, a maioria das armas não só sobe (recuo vertical)
+     mas também deriva para a esquerda ou direita em padrões irregulares. Essa
+     "dança lateral" é o recuo horizontal. Ele é a principal causa de tiros perdidos
+     durante spray longo, pois a mira escapa para o lado da silhueta do inimigo
+     mesmo com a compensação vertical correta do jogador.
+
+2.2. COMO O COMPENSADOR LINEAR FUNCIONA?
+     O design linear do bocal direciona os gases de propulsão para FORA em linha
+     reta (linearmente), criando uma força de contra-reação simétrica que equilibra
+     a lateral. O resultado é um padrão de spray mais "limpo" — a bala tende a
+     subir em linha vertical mais direta em vez de fazer um "S" ou zigzague.
+
+     → Ganho prático: O spray da arma fica mais fácil de controlar com mouse.
+       Em vez de compensar tanto lateralmente, o jogador foca mais no eixo vertical.
+
+2.3. TRADE-OFFS — O QUE PIORA?
+     ⚠️ Detecção no minimapa e 3D mantidas: Dispara sem nenhuma ocultação.
+     ⚠️ NÃO afeta recuo vertical, buildup nem recovery.
+     ⚠️ Custo de pontos (10 pts) competindo com o Esconde-Flash também de 10 pts.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Velocidade do Projétil
+— Tempo de ADS
+— Mobilidade
+— Hipfire
+— Alcance de Disparo no Minimapa (permanece detectável)
+— Alcance de Disparo 3D (permanece visível)
+— Acúmulo de Recuo (buildup)
+— Recuperação de Recuo (recovery)
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Armas com recuo horizontal ALTO por natureza (ex.: SMGs de alta cadência)
+✔ Jogadores que já sabem compensar o vertical mas perdem tiros laterais
+✔ Builds sem prioridade em furtividade onde outros bocais não são necessários
+✔ Complemento ideal com uma empunhadura vertical (ex.: 6H64 Grip) — juntos
+  os dois eliminam quase todo o recuo: o linear cuida do eixo X, a empunhadura
+  cuida do eixo Y, criando um spray tipo "laser beam"
+
+✘ Não use se recuo vertical for o principal problema
+✘ Não use em armas de recuo lateral naturalmente baixo (slot desperdiçado)
+✘ Não use se furtividade for prioridade
+
+
+5. COMPARATIVO RÁPIDO — BOCAIS DE CONTROLE SEM OCULTAÇÃO
+----------------------------------------------------------
+   Bocal                     | Custo | Recuo Vert. | Recuo Horiz. | Buildup | Recovery
+   --------------------------|-------|-------------|--------------|---------|--------
+   Freio de Boca Único       |  5 pt | ↓ Básico    | Neutro       | —       | —
+   Compensador Linear        | 10 pt | Neutro      | ↓ Médio      | —       | —
+   Freio de Bocal Duplo      | 10 pt | ↓ Médio     | Neutro       | —       | —
+   Freio Compensado          | 20 pt | ↓ Médio     | Neutro       | ↓ Alto  | ↑ Sim

@@ -1,0 +1,25 @@
+DRS-AIR — CANO EXT. PESADO DE 20 POLEGADAS (5 PONTOS)
+=======================================================
+Pasta: Classes de Armas › ML › DRS-AIR › Acessórios para  DRS-AIR › Acessórios especificos da DRS-AIR › Cano › Canos personalizado especificos para DRS-AIR › Cano EXT.Pesado de 20 — (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano longo e robusto que maximiza a velocidade do projétil e o controle vertical, ao custo de velocidade de transição de mira e agilidade."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. VELOCIDADE DE PROJÉTIL E RECUO MELHORADOS
+     — Velocidade do Projétil: 680 m/s → 884 m/s (+30%), quase sem lead a 100m
+     — Recuo Vertical: 0,8° → 0,64° (-20%)
+
+2.2. PENALIDADES DE MANUSEIO
+     — Tempo de ADS: 280 ms → 315 ms (+35 ms)
+     — Mobilidade: 50 → 47 (-3)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Transforma a DRS-AIR em uma arma de sustentação a longa distância muito poderosa. Altamente recomendado para defesas de posições.

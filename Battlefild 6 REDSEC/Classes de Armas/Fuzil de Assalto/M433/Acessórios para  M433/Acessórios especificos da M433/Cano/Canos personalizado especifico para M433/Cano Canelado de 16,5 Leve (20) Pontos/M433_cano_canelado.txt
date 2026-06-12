@@ -1,0 +1,48 @@
+M433 — CANO CANELADO DE 16,5" LEVE (20 PONTOS)
+==============================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Cano › Canos personalizado especifico para M433 › Cano Canelado de 16,5 Leve (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Cano Canelado de 16,5" é um acessório de cano personalizado de alta tecnologia que otimiza o peso frontal da arma para combates dinâmicos sob mira:
+
+2.1. CONCEITO DE "CANO ALIVIADO" (Fluted Barrel)
+     — Ranhuras longitudinais usinadas na superfície externa do aço reduzem a massa física total do cano.
+     — A redução do peso na extremidade dianteira diminui o momento de inércia da M433, melhorando a velocidade de transição e o deslocamento físico.
+
+2.2. PRECISÃO EM MOVIMENTO SOB ADS (Moving ADS Spread) ✔
+     — O jogo aplica nativamente uma penalidade de dispersão das balas (bloom) quando o jogador se movimenta atirando com a mira aberta.
+     — O Cano Canelado reduz o coeficiente dessa penalidade por um multiplicador de ~0,85x. 
+     — Na prática, isso faz com que os tiros fiquem muito mais fechados e centralizados durante o deslocamento lateral, aumentando a chance de acerto em rajadas contínuas (sprays).
+
+2.3. TRANSIÇÃO RÁPIDA DE ADS (250 ms)
+     — Preserva o tempo nativo de entrada em mira (ADS Speed) em estáveis 250 ms de fábrica, sem aplicar as penalidades de lentidão típicas de canos pesados.
+
+
+3. ANÁLISE DAS ESTATÍSTICAS E COMPORTAMENTO DA ARMA
+----------------------------------------------------
+3.1. ALTERAÇÃO NA BARRA DE ATRIBUTOS
+     — Mobilidade: 52 → 56 (Bônus de +4)
+       • O ganho de 4 pontos se traduz no aumento da velocidade de caminhada lateral mirando (ADS Strafe Speed) de x0,60 para x0,64.
+       • Melhora a esquiva do jogador no competitivo do REDSEC, dificultando o rastreamento do inimigo durante o duelo de strafe.
+
+3.2. METRICAS NÃO ALTERADAS (Preservação de Balística Base)
+     — Velocidade do Projétil: Mantém os 670 m/s padrão.
+     — Alcance de Dano Máximo (3D): Mantém 54 metros antes da queda de dano para 16.
+     — Recuo Vertical/Horizontal: Sem alterações mecânicas na força do coice.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds de combate agressivo a distâncias médias e curtas (15–35 metros), onde a movimentação lateral contínua (strafe) é usada para vencer duelos.
+✔ Excelente para jogadores que sentem dificuldade em acertar alvos móveis enquanto andam devido ao bloom do spray.
+
+✘ Não traz benefícios se o seu estilo de jogo for estático (atirar parado, agachado ou montado), já que a precisão com a arma parada permanece inalterada (Spread base 20).
+✘ Custo elevado no sistema Pick 100 (20 pontos), exigindo compensação econômica em outros slots de modificadores.

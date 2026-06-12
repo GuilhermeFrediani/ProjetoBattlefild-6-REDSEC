@@ -1,0 +1,101 @@
+RPK-74M — CANOS PERSONALIZADOS ESPECÍFICOS
+===========================================
+
+1. CANO PESADO DE 521MM — (10) PONTOS
+-------------------------------------
+Descrição oficial: "Cano reforçado que reduz o recuo da arma ao custo de velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Cano Pesado 521mm   | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Recuo Vertical       | 0,65°         | ▼ 0,55° (-15%)        | Controle vertical melhorado
+     Variação de Recuo    | 35,0°         | ▼ 31,5° (-10%)        | Menor oscilação horizontal
+     Tempo de ADS         | 280 ms        | ⚠️ 305 ms (+25 ms)     | Entrada em mira mais lenta
+
+ANÁLISE: Ideal para maximizar a estabilidade de tiro a médias e longas distâncias com recuo baixíssimo. Excelente custo-benefício de 10 pontos.
+
+
+2. CANO EXT. PESADO DE 590MM — (5) PONTOS
+-------------------------------------------
+Descrição oficial: "Cano longo e pesado que maximiza a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Cano EXT. 590mm     | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 730 m/s       | ▲ 949 m/s (+30%)      | Projétil extremamente veloz
+     Recuo Vertical       | 0,65°         | ▼ 0,52° (-20%)        | Controle vertical excelente
+     Tempo de ADS         | 280 ms        | ⚠️ 315 ms (+35 ms)     | Entrada em mira lenta
+
+ANÁLISE: Transforma a RPK-74M em uma arma de longo alcance devastadora. A velocidade de projétil atinge excelentes 949 m/s e o coice vertical cai em 20%.
+
+
+3. CANO CURTO 419MM — (15) PONTOS
+---------------------------------
+Descrição oficial: "Cano curto projetado para dar agilidade à metralhadora leve às custas de velocidade balística."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Cano Curto 419mm    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 52            | ▲ 56 (+4)             | SMT-like agilidade na plataforma RPK
+     Tempo de ADS         | 280 ms        | ▼ 245 ms (-35 ms)     | Mira significativamente mais rápida
+     Veloc. do Projétil   | 730 m/s       | ▼ 620 m/s (-15%)      | Perda de velocidade balística
+
+ANÁLISE: A melhor escolha para converter a RPK-74M em um rifle tático de assalto agressivo, com manuseio rápido e maior mobilidade.
+
+
+RPK-74M — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==================================================
+
+1. CARREGADOR DE 36 PROJÉTEIS — (5) PONTOS
+------------------------------------------
+Descrição oficial: "Carregador tático compacto de menor capacidade para maior agilidade geral da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 45            | ▼ 36 (-9)             | Redução no volume de fogo
+     Mobilidade           | 52            | ▲ 55 (+3)             | Ganho de agilidade geral
+     Tempo de Recarga     | 2,850 s       | ▼ 2,450 s (-400 ms)   | Recarga tática mais ágil
+
+ANÁLISE: Excelente para quem quer um rifle híbrido de assalto muito móvel, com recargas abaixo de 2,5 segundos.
+
+
+2. CARREGADOR DE 45 PROJÉTEIS RÁPIDO — (10) PONTOS
+---------------------------------------------------
+Descrição oficial: "Carregador de capacidade padrão equipado com sistema de recarga rápida."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Carregador 45 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 45            | 45 (igual)            | Mesma capacidade
+     Tempo de Recarga     | 2,850 s       | ▼ 2,350 s (-500 ms)   | Recarga 17.5% mais rápida
+     Sprint-to-Fire       | 200 ms        | ⚠️ 210 ms (+10 ms)     | Impacto negligenciável
+
+ANÁLISE: Mantém os 45 projéteis táticos padrão, mas permite recargas rápidas, excelente custo-benefício de 10 pontos.
+
+
+3. CARREGADOR DE 50 PROJÉTEIS — (10) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido alongado que aumenta a capacidade às custas de peso."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Carregador de 50    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 45            | ▲ 50 (+5)             | Leve aumento na capacidade
+     Mobilidade           | 52            | ▼ 50 (-2)             | Leve redução na velocidade
+
+ANÁLISE: Apenas +5 projéteis, com penalidades baixas. Pouco recomendado frente ao carregador de 60 projéteis.
+
+
+4. CARREGADOR DE 60 PROJÉTEIS — (20) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador de tambor de alta capacidade para fogo sustentado prolongado."
+
+TABELA COMPARATIVA:
+     Métrica              | RPK-74M Base  | + Carregador de 60    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 45            | ▲ 60 (+15)            | +33% de volume de fogo
+     Mobilidade           | 52            | ▼ 47 (-5)             | Piora perceptível de agilidade
+     Tempo de Recarga     | 2,850 s       | ⚠️ 3,350 s (+500 ms)   | Recarga 17.5% mais lenta
+
+ANÁLISE: Ideal para converter a RPK-74M em suporte puro de supressão, com tambor de 60 projéteis ao custo de 20 pontos de build.

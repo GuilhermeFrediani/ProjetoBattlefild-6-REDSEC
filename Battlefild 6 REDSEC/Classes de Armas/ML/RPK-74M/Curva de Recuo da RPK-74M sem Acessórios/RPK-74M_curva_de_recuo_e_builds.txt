@@ -1,0 +1,38 @@
+RPK-74M — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+=========================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO QUASE TOTALMENTE VERTICAL — EXTREMAMENTE SUAVE
+     — Com coice vertical baixo de 0,65° por disparo e variação horizontal contida de 35,0° (a menor da categoria), a RPK-74M se comporta como um fuzil de assalto pesado extremamente estável.
+     — A cadência moderada de 600 RPM torna a subida da mira extremamente lenta e controlável.
+     — O spray sobe em linha reta, com desvios laterais quase imperceptíveis, permitindo segurar gatilho a médias e longas distâncias sem perder o agrupamento.
+
+1.2. CONCLUSÃO PRÁTICA
+     A RPK-74M é ideal para jogadores iniciantes e experientes que buscam máxima precisão no controle de spray. É a ML mais estável do jogo.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA ML
+------------------------------------------------
+     Arma     | Cadência | Recuo Vert. | Variação Horiz. | Controle
+     ----------|----------|-------------|-----------------|----------
+     DRS-AIR   | 700 RPM  | 0,8°        | 52,0°           | 45
+     KTS-100   | 650 RPM  | 0,7°        | 38,0°           | 60
+     M250      | 800 RPM  | 0,85°       | 56,5°           | 50
+     RPK-74M   | 600 RPM  | 0,65°       | 35,0°           | 62
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "FUZIL DE ASSALTO PESADO" (Híbrido de Assalto)
+     • Cano: Cano Curto 419mm — 15 pts
+     • Carregador: Carregador de 36 Projéteis — 5 pts
+     • Mira: Holográfica Básica — 10 pts
+     — Objetivo: Reduzir tempo de ADS para 245 ms e tempo de recarga para 2,450s, com mobilidade de 55. Funciona como um excelente fuzil de assalto de longo alcance.
+
+3.2. BUILD "LASER DE MÉDIA DISTÂNCIA" (Fogo de Supressão Estável)
+     • Cano: Cano EXT. Pesado de 590mm — 5 pts
+     • Carregador: Carregador de 45 Projéteis Rápido — 10 pts
+     — Objetivo: Obter velocidade balística de 949 m/s e coice vertical de 0,52° com recarga de 2,350s. Ideal para controle absoluto em combates sustentados de média/longa distância.

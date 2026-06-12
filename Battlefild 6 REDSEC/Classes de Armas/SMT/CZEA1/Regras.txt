@@ -1,0 +1,11 @@
+A SMT CZEA1 possui regras para uso de acessórios gerais, ela não pode usar os seguintes Cano Inferior: 
+
+- Empunhadura Angular Ajustável (15) Pontos
+
+- Empunhadura Angular Comppleto (25) Pontos
+
+- Empunhadura Angular Fino (25) Pontos
+
+- Empunhadura Silm (15) Pontos
+
+Ela ainda possui regras de acessórios que ela pode usar, em acessórios gerais, em Munições: Ela não pode usar  a Munição Ponta Sintética - (20) Pontos, e também a Munição Leve.

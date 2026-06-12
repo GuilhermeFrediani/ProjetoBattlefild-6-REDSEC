@@ -1,0 +1,58 @@
+{
+  "objective": "Battlefield 6 REDSEC esports web app - Arsenal Tático interactive loadout builder",
+  "constraints": [],
+  "decisions": [],
+  "files_changed": [
+    "1. script.js: Fixed SHEET_MAP (1.7→1.75), added PP-19 to catalogoArmas/metricasBase/imagensArmas/specsArmas, used SHEET_MAP in renderTTKSheet, updated heat coloring to 5 levels\n2. Style.css: Updated heat colors to 5-level scheme (light green, dark green, yellow, orange, red)  \n3. index.html: Updated button labels from HS STATS 1.7 → HS STATS 1.75 and HS TTK 1.7 → HS TTK 1.75",
+    "script.js: Rewrote accessoryDB with real image paths from filesystem. Fixed costs: cano_curto=10, rapido_30=5, mira_padrao=5, fmj_padrao=5 (total default=25/100). cano_estendido=5 for all. Added 6 lasers (Acessórios Superiores), 10 bocais, 6 munições, 17 miras, 5 ergonomias, 3 acessórios Direito, 14 canos inferiores. Removed bocal from DEFAULT_ATTACHMENTS."
+  ],
+  "next_steps": [
+    "Test overlay rendering with new accessory data. Verify images load correctly from real paths. Check that point calculation starts at 75 remaining (100-25)."
+  ],
+  "open_questions": [],
+  "risks": [],
+  "last_error": null,
+  "checkpoints": [
+    {
+      "label": "ttk-colors-and-graph",
+      "timestamp": "2026-06-10T20:11:13.625Z",
+      "snapshot": {
+        "objective": "",
+        "constraints": [],
+        "decisions": [],
+        "files_changed": [
+          "1. script.js: Fixed SHEET_MAP (1.7→1.75), added PP-19 to catalogoArmas/metricasBase/imagensArmas/specsArmas, used SHEET_MAP in renderTTKSheet, updated heat coloring to 5 levels\n2. Style.css: Updated heat colors to 5-level scheme (light green, dark green, yellow, orange, red)  \n3. index.html: Updated button labels from HS STATS 1.7 → HS STATS 1.75 and HS TTK 1.7 → HS TTK 1.75"
+        ],
+        "next_steps": [],
+        "open_questions": [],
+        "risks": [],
+        "last_error": null,
+        "compaction_history": [],
+        "updated_at": "2026-06-10T20:11:13.625Z"
+      }
+    },
+    {
+      "label": "arsenal-tatico-v2",
+      "timestamp": "2026-06-11T02:54:43.576Z",
+      "snapshot": {
+        "objective": "Battlefield 6 REDSEC esports web app - Arsenal Tático interactive loadout builder",
+        "constraints": [],
+        "decisions": [],
+        "files_changed": [
+          "1. script.js: Fixed SHEET_MAP (1.7→1.75), added PP-19 to catalogoArmas/metricasBase/imagensArmas/specsArmas, used SHEET_MAP in renderTTKSheet, updated heat coloring to 5 levels\n2. Style.css: Updated heat colors to 5-level scheme (light green, dark green, yellow, orange, red)  \n3. index.html: Updated button labels from HS STATS 1.7 → HS STATS 1.75 and HS TTK 1.7 → HS TTK 1.75",
+          "script.js: Rewrote accessoryDB with real image paths from filesystem. Fixed costs: cano_curto=10, rapido_30=5, mira_padrao=5, fmj_padrao=5 (total default=25/100). cano_estendido=5 for all. Added 6 lasers (Acessórios Superiores), 10 bocais, 6 munições, 17 miras, 5 ergonomias, 3 acessórios Direito, 14 canos inferiores. Removed bocal from DEFAULT_ATTACHMENTS."
+        ],
+        "next_steps": [
+          "Test overlay rendering with new accessory data. Verify images load correctly from real paths. Check that point calculation starts at 75 remaining (100-25)."
+        ],
+        "open_questions": [],
+        "risks": [],
+        "last_error": null,
+        "compaction_history": [],
+        "updated_at": "2026-06-11T02:54:43.576Z"
+      }
+    }
+  ],
+  "compaction_history": [],
+  "updated_at": "2026-06-11T02:54:43.577Z"
+}

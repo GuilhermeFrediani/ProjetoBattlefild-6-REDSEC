@@ -1,0 +1,58 @@
+MUNIÇÃO NÚCLEO DE TUNGSTÊNIO — (5) PONTOS
+===========================================
+Pasta: Acessórios Gerais › Munição
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Munição que troca recuo por penetração melhorada, resultando em maior dano a soldados atrás do alvo inicial."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Munição de Núcleo de Tungstênio de 5 pontos é um acessório de alta penetração balística com custo de recuo mínimo:
+
+2.1. AUMENTO EXPONENCIAL DE PENETRAÇÃO COLATERAL (x0,95) ✔
+     O material denso e pesado do tungstênio permite que os projéteis atravessem barreiras e corpos com pouca perda de energia:
+     — O multiplicador de dano colateral aumenta de x0,75 para x0,95. Um inimigo atingido atrás de outro quase recebe o dano total da bala.
+     — Aumenta drasticamente a eficácia da arma ao atirar através de coberturas leves (como portas de madeira, cercas, drywall e chapas de metal finas).
+
+2.2. PENALIDADE DE RECUO VERTICAL (+5%) ✘
+     O projétil mais pesado gera maior força de reação contrária no cano:
+     — Aumenta o recuo vertical em +5% (ex: se o recuo base for 0,8°, passa a ser 0,84° por disparo como exemplo).
+     — Exige maior compensação física por parte do jogador ao realizar sprays contínuos.
+
+2.3. CUSTO SUPER ACESSÍVEL (5 Pontos)
+     Custa apenas 5 pontos, sendo uma excelente opção ofensiva para varar paredes em mapas urbanos de alta densidade sem comprometer o orçamento do Pick 100.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Dano Base no Primeiro Alvo: Inalterado (mantém o dano base nativo da arma)
+— Multiplicador de Headshot: Inalterado (mantém o multiplicador nativo da arma)
+— Tempo de Entrada em ADS: Inalterado
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade do Projétil: Inalterado
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Em combates dentro de edifícios e áreas internas onde os inimigos costumam se agrupar ou se esconder atrás de coberturas finas
+✔ Excelente para armas de suporte (LMGs) ou fuzis em posições defensivas de controle de corredores (chokepoints)
+✔ Muito útil quando você já domina o controle de recuo da arma e quer adicionar capacidade de varamento por um custo muito baixo
+
+✘ Não use se você tem dificuldade em controlar o recuo vertical da sua arma
+✘ Evite em combates de longas distâncias em campo aberto, onde a penetração de paredes é irrelevante e a precisão do recuo é crucial
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA MUNIÇÃO
+----------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto no Recuo
+   --------------------------------|-------|-----------------------------|------------------------|------------------
+   Munição FMJ Padrão              |  5 pt | Baseline Balístico / Padrão | Economia no Pick 100   | Neutro
+   Munição Núcleo de Tungstênio    |  5 pt | ↑ Penetração (Colateral x0,95)| Vara barreiras leves | +5% Recuo Vert.
+   Munição Invólucro de Polímero   | 10 pt | ↑ Velocidade de Strafe (ADS)| Mais esquiva lateral   | Neutro
+   Munição de Ponta Oca            | 20 pt | ↑ Headshot de x1,35 para x1,50| Reduz BTK com headshot | Neutro
+   Munição Fragmentável            | 20 pt | ↑ Atraso de Regen. (+3,0s)  | Pressão tática longa   | Neutro
+   Munição Ponta Sintética         | 30 pt | ↑ Headshot de x1,35 para x1,75| TTK mínimo em headshot | Neutro

@@ -1,0 +1,55 @@
+MUNIÇÃO PONTA SINTÉTICA — (30) PONTOS
+======================================
+Pasta: Acessórios Gerais › Munição
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Munição de penetração padrão com dano muito melhorado para tiros na cabeça."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Munição Ponta Sintética (Synthetic Tip) de 30 pontos é o acessório definitivo de letalidade por precisão, concedendo o maior multiplicador de dano crítico do jogo:
+
+2.1. MULTIPLICADOR DE HEADSHOT MÁXIMO (x1,75) ✔
+     Esta munição maximiza a recompensa por precisão extrema:
+     — Aumenta o multiplicador de dano na cabeça (Headshot Multiplier) de x1,35 para x1,75.
+     — Em fuzis com dano base de 25 (como exemplo), o dano por tiro na cabeça salta de 33,75 (34 na prática) para 43,75 (44 na prática).
+     — Permite matar um inimigo com apenas 3 tiros (3 BTK) se dois deles ou até um deles (dependendo da combinação com tiros no corpo) atingirem a cabeça, reduzindo drasticamente o Time-to-Kill (TTK) teórico para marcas de elite.
+
+2.2. CUSTO PREVENTIVO ELEVADO (30 Pontos) ✘
+     Por ser extremamente forte nas mãos de jogadores profissionais, ela carrega o maior custo de alocação da classe (30 pontos no sistema Pick 100). Isso impede o uso de outros acessórios secundários importantes ou força o jogador a usar miras de ferro básicas e carregadores menores para balancear a pontuação da build.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Dano Base no Corpo: Inalterado (mantém o dano base nativo da arma)
+— Recuo Físico: Inalterado
+— Tempo de Entrada em ADS: Inalterado
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade do Projétil: Inalterado
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Para jogadores profissionais e atiradores competitivos de elite que possuem taxa de acerto de headshots extremamente alta (Headshot Accuracy > 40%)
+✔ Em armas de recuo altamente controlável onde é fácil fixar a mira na altura do pescoço e cabeça do inimigo
+✔ Duelos de curta a média distância onde a redução do TTK mecânico garante vitória garantida na troca de tiros
+
+✘ Não use se o seu estilo de jogo foca em sprays no corpo ou tiro livre do quadril (hipfire)
+✘ Evite em armas com recuo vertical ou desvio horizontal imprevisível, onde manter a mira na cabeça do oponente é inviável
+✘ Não recomendado em builds que exigem personalização complexa em outras partes da arma (bocais, miras ópticas caras, etc.) devido ao custo de 30 pontos
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA MUNIÇÃO
+----------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto no Recuo
+   --------------------------------|-------|-----------------------------|------------------------|------------------
+   Munição FMJ Padrão              |  5 pt | Baseline Balístico / Padrão | Economia no Pick 100   | Neutro
+   Munição Núcleo de Tungstênio    |  5 pt | ↑ Penetração (Colateral x0,95)| Vara barreiras leves | +5% Recuo Vert.
+   Munição Invólucro de Polímero   | 10 pt | ↑ Velocidade de Strafe (ADS)| Mais esquiva lateral   | Neutro
+   Munição de Ponta Oca            | 20 pt | ↑ Headshot de x1,35 para x1,50| Reduz BTK com headshot | Neutro
+   Munição Fragmentável            | 20 pt | ↑ Atraso de Regen. (+3,0s)  | Pressão tática longa   | Neutro
+   Munição Ponta Sintética         | 30 pt | ↑ Headshot de x1,35 para x1,75| TTK mínimo em headshot | Neutro

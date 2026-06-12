@@ -1,0 +1,34 @@
+COMPARATIVO - CANO CRIO (20 PONTOS) vs CANOS EXISTENTES - QBZ-192
+
+=== CANO CRIO (20 PONTOS) ===
+- Custo: 20 Pontos
+- Efeito Principal: Redução de calor máxima, Cadência +5%
+- Tipo: Cano Criogênico
+- Vantagem: Permite disparos prolongados sem overheating, aumenta DPS sustentado
+
+=== CANOS EXISTENTES NA QBZ-192 ===
+
+1. Cano 14.5 Comum Estendido (15pts)
+   - Vel +25% (805 m/s)
+   - Foco: Velocidade de projétil
+
+=== ANÁLISE COMPARATIVA ===
+
+CUSTO-BENEFÍCIO:
+- Cano Crio (20pts) vs Cano Estendido (15pts): Custo maior
+  * Crio: DPS sustentado (cadência +5%)
+  * Estendido: Velocidade de projétil
+
+USO IDEAL:
+- Cano Crio: Suppressão, combate prolongado
+- Cano Estendido: Engajamentos de média-longa distância
+
+RECOMENDAÇÃO:
+- Para builds de suppressão: Cano Crio
+- Para builds versáteis: Cano Estendido
+
+=== IMPACTO NO META ===
+- QBZ-192 já tem cadência moderada (771 RPM)
+- Cano Crio aumenta para ~810 RPM (771 * 1.05)
+- Melhora sustain de fogo
+- Sinergia com bocais de controle e empunhaduras

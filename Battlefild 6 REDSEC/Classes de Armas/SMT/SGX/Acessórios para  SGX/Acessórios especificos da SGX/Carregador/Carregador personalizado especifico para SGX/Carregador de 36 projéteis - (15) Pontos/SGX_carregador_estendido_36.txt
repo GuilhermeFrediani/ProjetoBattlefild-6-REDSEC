@@ -1,0 +1,24 @@
+SGX — CARREGADOR DE 36 PROJÉTEIS (15 PONTOS)
+============================================
+Pasta: Classes de Armas › SMT › SGX › Acessórios para SGX › Acessórios especificos da SGX › Carregador › Carregador personalizado especifico para SGX › Carregador de 36 projéteis - (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido que aumenta a capacidade geral de munição às custas de manuseio e mobilidade."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. CAPACIDADE EXTRA ✔
+     — Carregador: 30 → 36 (+6, +20%)
+
+2.2. LEVES PENALIDADES
+     — Mobilidade: 68 → 65 (-3)
+     — Sprint-to-Fire: 100 ms → 125 ms (+25 ms)
+
+
+3. ANÁLISE E USO
+------------------
+✔ Meio-termo ideal para engajar múltiplos alvos sem penalizar excessivamente a agilidade da SGX.

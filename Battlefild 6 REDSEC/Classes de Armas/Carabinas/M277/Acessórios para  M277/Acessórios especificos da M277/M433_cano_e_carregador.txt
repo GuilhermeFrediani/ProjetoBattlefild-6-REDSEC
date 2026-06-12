@@ -1,0 +1,118 @@
+M433 (CARABINA) — CANOS PERSONALIZADOS ESPECÍFICOS
+===================================================
+
+1. CANO FUZIL DE 16 ESTENDIDO — (15) PONTOS
+-------------------------------------------
+Descrição oficial: "Cano de tamanho completo de fuzil de assalto que aumenta a velocidade do projétil e o alcance de dano."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano Fuzil 16       | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 580 m/s       | ▲ 725 m/s (+25%)      | Projétil consideravelmente mais rápido
+     Alcance 3D           | 60 m          | ▲ 72 m (+20%)         | Dano máximo estendido
+     Tempo de ADS         | 190 ms        | ⚠️ 205 ms (+15 ms)     | Leve perda de reatividade de mira
+
+ANÁLISE: Converte a Carabina M433 em uma configuração balística idêntica à do fuzil de assalto padrão. Excelente custo-benefício de 15 pontos para estender a letalidade.
+
+
+2. CANO PERSONALIZADO DE 16 EXT. PESADO — (10) PONTOS
+-----------------------------------------------------
+Descrição oficial: "Cano longo e robusto que maximiza a velocidade do projétil e estabiliza o recuo vertical."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano 16 Ext. Pesado | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 580 m/s       | ▲ 754 m/s (+30%)      | Velocidade balística alta
+     Recuo Vertical       | 0,72°         | ▼ 0,61° (-15%)        | Melhoria no controle vertical
+     Tempo de ADS         | 190 ms        | ⚠️ 215 ms (+25 ms)     | Entrada de mira mais lenta
+
+ANÁLISE: Perfeito para jogadores que preferem estabilidade absoluta a médias distâncias por um custo econômico de 10 pontos.
+
+
+3. CANO PROTOTÍPO DE 13 PESADO — (10) PONTOS
+--------------------------------------------
+Descrição oficial: "Cano curto reforçado que foca exclusivamente no controle do coice vertical sem alterar o tamanho da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano 13 Pesado      | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Recuo Vertical       | 0,72°         | ▼ 0,63° (-12.5%)      | Controle vertical melhorado
+     Veloc. do Projétil   | 580 m/s       | 580 m/s (igual)       | Sem alteração
+     Tempo de ADS         | 190 ms        | ⚠️ 195 ms (+5 ms)      | Impacto negligenciável na mira
+
+ANÁLISE: Excelente escolha para reter a agilidade nativa de 190 ms de ADS da carabina e melhorar o controle vertical em rajadas contínuas.
+
+
+4. CANO CANELADO DE 13 LEVE — (20) PONTOS
+-----------------------------------------
+Descrição oficial: "Cano curto com ranhuras longitudinais para redução de peso, maximizando a agilidade e o strafe speed."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano 13 Leve        | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 62            | ▲ 65 (+3)             | Carabina ultra ágil e veloz
+     ADS Strafe Speed     | x0,65         | ▲ x0,72 (+10.7%)      | Esquiva lateral mais rápida mirando
+     Tempo de ADS         | 190 ms        | ▼ 175 ms (-15 ms)     | Entrada de mira nível SMG
+
+ANÁLISE: Melhora drasticamente a ergonomia e o manuseio. Perfeito para combates urbanos dinâmicos baseados em movimentação rápida.
+
+
+5. CANO CRIO — (20) PONTOS
+--------------------------
+Descrição oficial: "Cano criogênico que reduz drasticamente o calor gerado durante disparos prolongados, permitindo cadência aumentada sem overheating."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Cano Crio           | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Cadência             | 830 RPM       | ▲ ~871 RPM (+5%)      | DPS sustentado aumentado
+     Superaquecimento     | Alto          | ▼ Mínimo              | Disparos prolongados sem pausa
+     Veloc. do Projétil   | 580 m/s       | 580 m/s (igual)       | Sem alteração
+     Recuo Vertical       | 0,72°         | 0,72° (igual)         | Sem alteração
+
+ANÁLISE: Cano especializado para suppressão prolongada. Aumenta a cadência em 5% e elimina praticamente o superaquecimento, permitindo fogo contínuo sem interrupções. Ideal para combate contra múltiplos alvos ou defesa de objetivos. Não melhora velocidade de projétil ou alcance.
+
+
+M433 (CARABINA) — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+=========================================================
+
+1. CARREGADOR DE 25 PROJÉTEIS — (20) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido intermediário que aumenta a capacidade às custas de manuseio."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador de 25    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 20            | ▲ 25 (+5)             | +25% de capacidade
+     Mobilidade           | 62            | ▼ 60 (-2)             | Pequena redução de agilidade
+     Tempo de Recarga     | 2,150 s       | ⚠️ 2,300 s (+150 ms)   | Recarga levemente mais lenta
+
+ANÁLISE: Fornece 5 balas extras, melhorando a margem de erro da carabina de cadência rápida.
+
+
+2. CARREGADOR RÁPIDO DE 25 PROJÉTEIS — (25) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador de capacidade estendida equipado com puxador rápido tático."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador R. 25    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 20            | ▲ 25 (+5)             | +25% de capacidade
+     Tempo de Recarga     | 2,150 s       | ▼ 1,880 s (-270 ms)   | Recarga rápida sub-2 segundos
+     Mobilidade           | 62            | ▼ 59 (-3)             | Menor velocidade de movimento
+
+ANÁLISE: Excelente combinação de capacidade aumentada com recarga tática extremamente veloz (1,880s) para manter a agressividade contínua.
+
+
+3. CARREGADOR DE 30 PROJÉTEIS — (40) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido padrão de fuzil que maximiza a capacidade ao custo de peso acentuado."
+
+TABELA COMPARATIVA:
+     Métrica              | M433 Base     | + Carregador de 30    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 20            | ▲ 30 (+10)            | +50% de capacidade
+     Mobilidade           | 62            | ▼ 56 (-6)             | Perda de mobilidade acentuada
+     Tempo de Recarga     | 2,150 s       | ⚠️ 2,450 s (+300 ms)   | Recarga mais lenta
+     Sprint-to-Fire       | 120 ms        | ⚠️ 145 ms (+25 ms)     | Pior reatividade de corrida
+
+ANÁLISE: Custo muito elevado de 40 pontos de build. Garante os 30 projéteis padrão de fuzil para combates prolongados, mas penaliza severamente o manuseio leve da carabina.

@@ -1,0 +1,87 @@
+SGX — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+==========================================================
+Pasta: Classes de Armas › SMT › SGX › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 25 (Curta Distância)
+     — Garante letalidade em exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra inimigos com 100 de vida padrão.
+
+1.2. DANO DE LONGA DISTÂNCIA: 12 (Piso Mínimo)
+     — O dano decai progressivamente para 12 em longas distâncias.
+     — Aumenta o TTK para 9 tiros para matar (9 BTK) sem o auxílio de multiplicadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 25 x 1,34 = 33,5 de dano por tiro na cabeça (efetivamente 34 na prática).
+
+1.4. CAD (Cadência de Disparo): 850 RPM
+     — Taxa de disparos por minuto equilibrada, oferecendo um TTK rápido e agressivo para combate de curta e média distância. Esvazia o carregador padrão de 30 balas em aproximadamente 2,11 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Distância linear máxima onde a arma mantém o dano máximo de 25. A partir de 54 metros, o dano cai gradualmente.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Limite da trajetória física do projétil antes que a dispersão atinja o ápice.
+
+1.7. VELOCIDADE DO PROJÉTIL: 380 m/s (Física de Bala)
+     — Velocidade balística intermediária para a categoria, exigindo leve compensação em alvos em movimento a médias distâncias.
+
+1.8. MULTIPLICADOR COLATERAL: x0,57
+     — Capacidade de penetração padrão de corpos baixa (retém 57% do dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 167 ms
+     — Entrada de mira muito rápida, ideal para confrontos inesperados no CQC.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 100 ms
+     — Atraso mecânico mínimo de 100 ms ao transitar da corrida para o disparo.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,75
+     — Permite excelente movimentação lateral de 75% da velocidade padrão ao caminhar mirando.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 30 Projéteis / 2,300 segundos
+     — Carregador de fábrica com 30 projéteis.
+     — Recarga tática em 2,300 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 68
+     — Excelente agilidade de movimento geral típica da classe de submetralhadoras.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 47
+     — Dispersão tática de quadril estreita, altamente letal à queima-roupa.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 28
+     — Dispersão inicial intermediária, equilibrando precisão no primeiro disparo e rajadas curtas.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 56
+     — Estabilidade geral equilibrada, permitindo controle confortável do padrão de dispersão.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,65° por disparo
+     — Coice vertical moderado de 0,65° por tiro, facilmente controlável.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 45,5° (Padrão Diagonal Oscilante)
+     — Instabilidade lateral equilibrada, com tendência diagonal para a direita após os primeiros tiros.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueia a cura tática do oponente por 5,0 segundos ao causar dano.
+
+4.2. RECARGA EM MIRA ABERTA: SIM
+     — Permite recarregar sem sair da mira óptica (ADS).
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A SGX vem de fábrica equipada com:
+5.1. CANO PADRÃO DE 6 — BÁSICO (10 Pontos)
+5.2. CARREGADOR PADRÃO DE 30 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

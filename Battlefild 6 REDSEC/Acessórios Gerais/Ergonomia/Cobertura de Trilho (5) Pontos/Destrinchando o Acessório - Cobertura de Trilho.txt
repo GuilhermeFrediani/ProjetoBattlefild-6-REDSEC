@@ -1,0 +1,55 @@
+COBERTURA DE TRILHO — (5) PONTOS
+==================================
+Pasta: Acessórios Gerais › Ergonomia
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Coberturas de polímero tático para os trilhos laterais vazios. Melhora a estabilidade
+do manuseio e reduz levemente a oscilação ociosa (idle sway)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Cobertura de Trilho (Rail Cover) de 5 pontos é um acessório focado na estabilização
+da empunhadura física da arma no trilho frontal:
+
+2.1. ESTABILIZAÇÃO DO MANUSEIO & REDUÇÃO DE IDLE SWAY ✔
+     Ao cobrir os trilhos Picatinny ásperos com painéis de polímero ergonômico, a pegada da
+     mão de suporte fica mais firme e uniforme:
+     — Reduz levemente a oscilação ociosa (idle sway) ao mirar parado ou segurando ângulos.
+     — A retícula da mira óptica flutua menos, facilitando o enquadramento de precisão no primeiro tiro.
+
+2.2. ECONOMIA EXTREMA (5 Pontos)
+     É um acessório utilitário passivo ideal para consumir pontos sobressalentes no final
+     do seu orçamento Pick 100, agregando estabilidade visual de mira sem afetar a mobilidade.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical/Horizontal: Sem alterações
+— Tempo de Entrada em ADS: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de assalto e DMRs em configurações voltadas para combates a média e longa distância
+✔ Para complementar a estabilização de miras de alta magnificação (como ópticas 3x ou 4x)
+✔ Quando restam apenas 5 pontos Pick 100 livres e você deseja estabilidade de mira estática
+
+✘ Não recomendado se você joga de forma ultra-agressiva e atira apenas correndo no hip-fire
+✘ Não substitui empunhaduras de controle físico de recuo vertical/horizontal
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE ERGONOMA
+------------------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto ADS/Hip
+   --------------------------------|-------|-----------------------------|------------------------|----------------
+   Amortecedor de Reposição        |  5 pt | ↓ Recuo Visual (Weapon Shake)| Melhor rastreamento    | Neutro
+   Cobertura de Trilho             |  5 pt | ↑ Estabilidade do Manuseio  | Estabilização geral    | Neutro
+   Captura de Carregador Melhorado |  5 pt | ↑ Velocidade de Saída       | Transição pós-recarga  | Neutro
+   Sinalizador do Carregador       | 10 pt | ↑ Velocidade de Recarga     | Menor tempo de recarga | Neutro
+   Gatilho de Competição           | 15 pt | ↓ Atraso do Gatilho (Delay) | Disparo inicial rápido | Neutro

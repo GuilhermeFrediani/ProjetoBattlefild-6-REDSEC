@@ -1,0 +1,94 @@
+M433 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+============================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 25 (Curta Distância)
+     — O valor de 25 garante que o fuzil precise de exatamente 4 tiros para matar (4 Bullets-to-Kill / BTK) no peito a curta distância contra inimigos com 100 de vida padrão.
+     
+1.2. DANO DE LONGA DISTÂNCIA: 16 (Piso Mínimo)
+     — Após a queda progressiva de dano, o dano mínimo estabiliza em 16 por tiro no peito.
+     — Aumenta o TTK para 7 tiros para matar (7 BTK) em combates distantes sem o auxílio de modificadores de cano.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,35
+     — Aplica 25 x 1,35 = 33,75 de dano por tiro na cabeça (efetivamente 34 na prática).
+     — Atingir 1 tiro na cabeça + 2 tiros no peito não mata o inimigo (34 + 25 + 25 = 84 de dano). É necessário acertar pelo menos 2 headshots + 1 peito (34 + 34 + 25 = 93... na verdade 34 x 3 = 102 de dano, exigindo 3 headshots puros ou 2 headshots + 1 tiro no peito com munições especiais para diminuir de 4 para 3 BTK).
+
+1.4. CAD (Cadência de Disparo): 830 RPM
+     — Taxa de disparos por minuto. Cadência alta para a classe de fuzis de assalto, oferecendo um TTK extremamente competitivo no curto alcance, mas esvaziando o pente padrão de 30 balas em aproximadamente 2,16 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Limite tridimensional de distância linear onde a arma mantém o dano máximo de 25. A partir de 54 metros, o dano cai gradualmente até o piso de 16.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Distância limite em que a física da bala viaja em trajetória previsível. Além de 150m, a dispersão aleatória (bloom) é máxima e a precisão do disparo é desconsiderada.
+
+1.7. VELOCIDADE DO PROJÉTIL: 670 m/s (Física de Bala)
+     — Velocidade de viagem do projétil no ar. A 670 m/s, o comportamento de "hitscan" (impacto imediato) é simulado até cerca de 50 metros. Além dessa distância, o atirador precisa compensar ligeiramente o movimento do inimigo (dar lead).
+
+1.8. MULTIPLICADOR COLATERAL: x0,75
+     — Taxa de penetração de corpos. O projétil retém 75% do seu dano ao atravessar o primeiro alvo e atingir o soldado seguinte situado diretamente atrás dele (25 x 0,75 = 18,75 de dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 250 ms
+     — Tempo necessário para transicionar o fuzil da posição do quadril para a mira óptica focada. 250 ms é o limite máximo competitivo aceitável para fuzis de assalto.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 167 ms
+     — Atraso mecânico para quebrar a animação de corrida tática e iniciar o disparo do primeiro projétil. 167 ms garante excelente reatividade para jogadores que rusham.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,60
+     — Penalidade de movimento lateral mirando. Caminhar para os lados enquanto mira reduz a velocidade básica de caminhada para 60%.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 30 Projéteis / 2,384 segundos
+     — Capacidade nativa de 30 projéteis.
+     — A recarga tática (realizada com pelo menos uma bala na câmara) leva 2,384 segundos. Recargas vazias (com o pente zerado) exigem a animação de ferrolho e duram mais tempo.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 52
+     — Média ponderada que dita a velocidade de corrida com a arma em punho e agilidade de movimentação sem mira.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 40
+     — Representa o diâmetro do cone de espalhamento inicial ao disparar do quadril. Valor 40 indica espalhamento moderadamente largo, confiável apenas para alcances de emergência até 5 metros.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 20
+     — Dispersão nativa do projétil ao atirar estático sob mira. O valor 20 demonstra precisão inicial intermediária, indicando que sprays prolongados sem controle farão as balas espalharem rapidamente em alvos além de 30 metros.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 43
+     — Resistência nativa da arma ao coice. Valor 43 indica que, mesmo com cadência elevada (830 RPM), a arma é controlável para jogadores experientes, mas requer acessórios de compensação.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,8° por disparo
+     — Quantidade de graus de rotação vertical aplicada à mira a cada disparo. É a força constante que empurra a boca do cano para cima.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 50,9° (Padrão Diagonal)
+     — Representa a instabilidade lateral. O valor angular de 50,9° indica que o recuo não é perfeitamente vertical, mas sim diagonal/oscilante para os lados, exigindo que o atirador puxe o controle de mira em direções opostas ao spray.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Quando um oponente é atingido por um projétil da M433, o relógio de início de regeneração de vida dele é travado por 5,0 segundos, impedindo-o de usar cura ativa ou passiva durante esse período de supressão.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — Iniciar a recarga força a arma a sair da mira óptica (ADS), reduzindo o campo de visão do jogador durante a troca de carregador.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A M433 vem equipada por padrão de fábrica com três acessórios obrigatórios que consomem 25 pontos do limite Pick 100:
+
+5.1. CANO DE FUZIL DE 16,5" — BÁSICO (10 Pontos)
+     — Cano básico otimizado para o manuseio tático padrão, mantendo a velocidade de ADS travada nos 250 ms.
+
+5.2. CARREGADOR DE 30 PROJÉTEIS — PADRÃO (5 Pontos)
+     — Carregador inicial sem bônus de velocidade de animação e sem penalidades extras de peso ou ADS.
+
+5.3. MIRA DE FERRO ORIGINAL BÁSICA + LASER BÁSICO/VAZIO (10 Pontos)
+     — Alça e massa de mira de metal nativas (5 pts) + Slot de laser inicial vazio (5 pts). Mantém o campo de mira limpo de zoom óptico extra e não impõe lentidão ao ADS.

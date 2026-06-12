@@ -1,0 +1,94 @@
+SG 553R — MÉTRICAS E ESTATÍSTICAS BASE
+======================================
+Dano: 33 | Cadência: 720 | Carregador: 30
+Disparo sem Visada: 047 | Precisão: 023 | Controle: 039 | Mobilidade: 060
+Modos de Disparo: AUTO / RAJADA / ÚNICO
+Tempo de Recarga: 2,500s | Veloc. do Projétil: 519 m/s | Tempo de ADS: 200 ms
+Multip. Cabeça: x1,34 | Dano Longa Distância: 14 | Alcance 3D: 54 m
+Alcance Preciso 2D: 150 m | Atraso Regen Vida: 5,0 s | Multip. Colateral: x0,75
+Recarga Mira Aberta: NÃO | Multip. Velocidade Mira Aberta: x0,67
+Recuperação de Corrida: 133 ms | Quantidade de Recuo: 0,8° | Variação de Recuo: 43,3°
+
+
+SG 553R — CANOS PERSONALIZADOS ESPECÍFICOS
+==========================================
+
+1. CANO CANELADO DE 240 MM LEVE — (20) PONTOS
+----------------------------------------------
+Descrição oficial: "Canô aliviado que melhora a precisão da mira da arma enquanto se move e permite uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | SG 553R Base  | + Cano Canelado 240mm | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 60            | ▲ 64 (+4)             | Carabina mais ágil em rotações
+     Veloc. do Projétil   | 519 m/s       | 519 m/s (igual)       | Sem alteração balística
+
+ANÁLISE: Custo de 20 pontos para ganho puro de +4 em mobilidade. Ideal para quem joga a SG 553R de forma agressiva, aproximando o manuseio ao de uma SMT. Não afeta a balística.
+
+
+2. CANO LONGO DE 303 MM ESTENDIDO — (15) PONTOS
+-------------------------------------------------
+Descrição oficial: "Canô comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | SG 553R Base  | + Cano Longo 303mm    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 519 m/s       | ▲ 648 m/s (+25%)      | Projétil significativamente mais rápido
+
+ANÁLISE: Excelente custo-benefício de 15 pontos. Aumenta a velocidade balística de 519 para 648 m/s sem penalidades, melhorando o tempo de impacto em médias e longas distâncias.
+
+
+SG 553R — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==================================================
+
+1. CARREGADOR RÁPIDO DE 30 PROJÉTEIS — (10) PONTOS
+---------------------------------------------------
+Descrição oficial: "Carregador padrão mag pull para recargas mais rápidas."
+
+TABELA COMPARATIVA:
+     Métrica              | SG 553R Base  | + Carregador 30 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Tempo de Recarga     | 2,500 s       | ▼ ~2,050 s (-450 ms)  | Recarga rápida sub-2,1 segundos
+     Carregador           | 30            | 30 (igual)            | Capacidade padrão mantida
+
+ANÁLISE: Excelente upgrade de 10 pontos. Reduz drasticamente a recarga tática, mantendo a capacidade padrão de 30 projéteis. Essencial para rotações agressivas.
+
+
+2. CARREGADOR DE 36 PROJÉTEIS — (15) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | SG 553R Base  | + Carregador de 36    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 36 (+6)             | +20% de capacidade
+     Mobilidade           | 60            | ▼ ~58 (-2)            | Pequena perda de agilidade
+
+ANÁLISE: Um meio-termo confortável para garantir eliminações de múltiplos alvos com penalidades muito suaves em mobilidade.
+
+
+3. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+--------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | SG 553R Base  | + Carregador de 40    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Mobilidade           | 60            | ▼ ~54 (-6)            | Penalidade de peso perceptível
+
+ANÁLISE: Custo elevado de 25 pontos. Indicada para táticas de supressão onde o operador segura linhas de visão com mais balas, aceitando perdas em mobilidade.
+
+
+4. CARREGADOR RÁPIDO DE 40 PROJÉTEIS — (30) PONTOS
+---------------------------------------------------
+Descrição oficial: "Carregador estendido com mag pull para recargas mais rápidas. Aumenta a capacidade à custa de velocidade de saque da arma e velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | SG 553R Base  | + Carregador 40 Rápido| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)            | +33% de capacidade
+     Tempo de Recarga     | 2,500 s       | ▼ ~2,200 s (-300 ms)  | Recarga mais ágil mesmo com peso extra
+     Mobilidade           | 60            | ▼ ~53 (-7)            | Penalidade de peso acentuada
+
+ANÁLISE: Custo máximo de 30 pontos de build. Oferece a recarga mais rápida combinada com a maior capacidade para a SG 553R, ideal para jogadores de alta pontuação que buscam sustentação contínua.

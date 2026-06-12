@@ -1,0 +1,53 @@
+MUNIÇÃO INVÓLUCRO DE POLÍMERO — (10) PONTOS
+=============================================
+Pasta: Acessórios Gerais › Munição
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Munição leve com penetração padrão e que melhora a velocidade de movimento ao usar a mira da arma."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Munição de Invólucro de Polímero de 10 pontos melhora significativamente a mobilidade tática durante as trocas de tiro miradas:
+
+2.1. AUMENTO NA VELOCIDADE DE MOVIMENTO EM MIRA (ADS Strafe Speed) ✔
+     O principal benefício prático deste acessório é a redução do peso total da munição, o que se traduz em maior agilidade física do operador ao fazer mira:
+     — Aumenta a velocidade de caminhada lateral mirando (ADS Strafe Speed) de x0,60 para x0,70.
+     — Aumenta a agilidade de esquiva em 10%, tornando o jogador um alvo muito mais difícil de ser atingido durante confrontos diretos cara a cara.
+
+2.2. ESTILO DE JOGO AGRESSIVO (Run & Gun)
+     Este acessório permite que fuzis de assalto pesados tenham uma mobilidade em mira que se assemelha à de submetralhadoras (SMGs). Isso é muito útil para limpar salas e realizar strafes rápidos em esquinas.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Dano Base e Multiplicadores: Inalterado (mantém os valores nativos da arma)
+— Recuo Físico: Inalterado
+— Tempo de Entrada em ADS: Inalterado (apenas a velocidade de movimento com a mira aberta é alterada)
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade do Projétil: Inalterado
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Em builds de combate de curto a médio alcance onde o movimento lateral constante (ADS strafing) é usado para desviar de disparos inimigos
+✔ Ideal para jogadores agressivos que preferem duelos de movimentação fluida a posições estáticas
+✔ Excelente custo-benefício (10 pontos) para adicionar mobilidade sem sofrer penalidades de controle
+
+✘ Não use se você costuma atirar de posições fixas, deitado ou utilizando o sistema de montagem de armas (onde o movimento lateral é nulo ou irrelevante)
+✘ Em snipers ou armas focadas em longas distâncias, onde a velocidade de strafe tem pouco impacto defensivo
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA MUNIÇÃO
+----------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto no Recuo
+   --------------------------------|-------|-----------------------------|------------------------|------------------
+   Munição FMJ Padrão              |  5 pt | Baseline Balístico / Padrão | Economia no Pick 100   | Neutro
+   Munição Núcleo de Tungstênio    |  5 pt | ↑ Penetração (Colateral x0,95)| Vara barreiras leves | +5% Recuo Vert.
+   Munição Invólucro de Polímero   | 10 pt | ↑ Velocidade de Strafe (ADS)| Mais esquiva lateral   | Neutro
+   Munição de Ponta Oca            | 20 pt | ↑ Headshot de x1,35 para x1,50| Reduz BTK com headshot | Neutro
+   Munição Fragmentável            | 20 pt | ↑ Atraso de Regen. (+3,0s)  | Pressão tática longa   | Neutro
+   Munição Ponta Sintética         | 30 pt | ↑ Headshot de x1,35 para x1,75| TTK mínimo em headshot | Neutro

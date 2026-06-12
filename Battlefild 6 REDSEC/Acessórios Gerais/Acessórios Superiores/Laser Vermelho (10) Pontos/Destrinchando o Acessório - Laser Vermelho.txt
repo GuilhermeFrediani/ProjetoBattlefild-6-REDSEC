@@ -1,0 +1,64 @@
+LASER VERMELHO — (10) PONTOS
+==============================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um ponto laser vermelho invisível para os inimigos. Melhora ligeiramente
+a precisão do disparo sem visada (hip-fire)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Laser Vermelho é a opção furtiva padrão para trilhos táticos no jogo. Seu
+propósito é fornecer um bônus prático sem o risco de entregar sua posição:
+
+2.1. MELHORA A PRECISÃO DO HIP-FIRE (Básica)
+     Ao equipar o Laser Vermelho, a retícula padrão do disparo sem mirar (hip-fire)
+     recebe uma redução em seu diâmetro (bloom inicial).
+     — Os primeiros tiros disparados da cintura são mais concentrados.
+     — Útil para encontros imediatos de reação imediata em distâncias de 0 a 10m.
+
+2.2. TOTALMENTE INVISÍVEL PARA OS INIMIGOS ✔ GANHO EXCLUSIVO
+     Esta é a vantagem definidora do Laser Vermelho. Ao contrário dos lasers verde,
+     azul e violeta, os oponentes NÃO conseguem ver o feixe vermelho ou o ponto
+     projetado na parede:
+     — Você pode manter o laser ativo constantemente sem o risco de denunciar de onde
+       está espiando (peeking) ou qual canto está segurando.
+
+2.3. CUSTO ACESSÍVEL (10 Pontos)
+     Custando apenas 10 pontos, ele se encaixa com facilidade em praticamente
+     qualquer orçamento Pick 100 de fuzis ou pistolas.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Precisão ao Mirar (ADS): Sem alterações
+— Tempo de Entrada em ADS: Sem alterações
+— Recuo Vertical/Horizontal: Sem alterações
+— Velocidade do Projétil: Sem alterações
+— Velocidade de Movimento: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds furtivas (stealth) que usam supressores e querem manter 100% de discrição
+✔ Jogadores defensivos que gostam de segurar ângulos em cantos escuros
+✔ Para complementar o hip-fire de SMGs sem os riscos visuais das cores mais chamativas
+
+✘ Não use se você deseja o máximo de bônus em hip-fire (o laser verde é mais forte)
+✘ Não use se você precisa de melhorias na precisão em movimento sob ADS (use o laser azul)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS SUPERIORES (LAZERS)
+---------------------------------------------------------
+   Laser                         | Custo | Foco Estatístico      | Visível ao Inimigo | Feixe Projetado
+   ------------------------------|-------|-----------------------|--------------------|-----------------
+   Laser Vermelho                | 10 pt | Hip-fire (Básico)     | ✘ Não              | Inexistente (Invisível)
+   5 MW Laser Verde              | 10 pt | Hip-fire (Médio)      | ✔ Sim              | Muito Fraco
+   50 MW Laser Verde             | 20 pt | Hip-fire (Alto)       | ✔ Sim              | Moderado
+   50 MW Lazer Violeta           | 10 pt | ADS em Movimento (Méd)| ✘ Não              | Inexistente (Invisível)
+   50 MW Laser Azul              | 20 pt | ADS/Hip em Movimento  | ✔ Sim              | Moderado
+   120 MW Laser Azul             | 30 pt | ADS em Movimento (Alto)| ✔ Sim              | Muito Forte

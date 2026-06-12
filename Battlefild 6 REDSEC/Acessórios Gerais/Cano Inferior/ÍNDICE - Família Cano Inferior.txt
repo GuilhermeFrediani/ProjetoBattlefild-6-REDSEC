@@ -1,0 +1,62 @@
+ÍNDICE GERAL — FAMÍLIA: CANO INFERIOR (EMPUNHADURAS)
+=====================================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+Total de empunhaduras documentadas: 14
+Sistema de custo: Pick 100 (pontos por acessório equipado)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TABELA COMPARATIVA DE CANO INFERIOR (TRILHO INFERIOR)
+══════════════════════════════════════════════════════════════════════════════════════════════════
+ #  | Empunhadura                   | Pts | Recuo Vert. | Recuo Horiz. | Hip-fire   | ADS Speed  | Outros Bônus / Penalidades
+----|-------------------------------|-----|-------------|--------------|------------|------------|---------------------------------------
+ 1  | Empunhadura Dobrável          | 10  | = Neutro    | ↓ Moderado   | = Neutro   | ⚠️ Piora    | Econômica
+ 2  | Empunhadura Slim              | 15  | = Neutro    | ↓ Moderado   | = Neutro   | = Neutro   | ↑ ADS Strafe Speed (Movimentação)
+ 3  | Empunhadura Angular Ajustável | 15  | = Neutro    | = Neutro     | = Neutro   | ↑ Rápido   | ↑ Sprint-to-Fire (Corrida para tiro)
+ 4  | Empunhadura Liga Vertical     | 20  | ↓ Moderado  | = Neutro     | ⚠️ Piora    | = Neutro   | Estabilidade pura em metal leve
+ 5  | Empunhadura 6H64 Vertical     | 20  | ↓ Moderado  | ↓ Moderado   | = Neutro   | = Neutro   | ⚠️ Piora leve precisão ADS em mov.
+ 6  | Empunhadura Pequena Dobrável  | 20  | = Neutro    | ↓ Moderado   | ↓ Melhora  | = Neutro   | Híbrida leve
+ 7  | Empunhadura Com Nervura       | 20  | = Neutro    | = Neutro     | ↓ Melhora  | = Neutro   | 100% furtiva (sem laser)
+ 8  | Empunhadura Angular Completa  | 25  | = Neutro    | ↓ Moderado   | = Neutro   | ↑ Rápido   | Combinação estável de agilidade
+ 9  | Empunhadura Angular Fino      | 25  | = Neutro    | = Neutro     | = Neutro   | ↑↑ Muito R. | ↑ Sprint-to-Fire (Ótimo Custo/ADS)
+ 10 | Empunhadura Estriada Curta    | 30  | = Neutro    | = Neutro     | ↓ Melhora  | ↑ Rápido   | Transição rápida em curto alcance
+ 11 | Empunhadura Inclinada Curta   | 30  | = Neutro    | = Neutro     | ↓ Melhora  | = Neutro   | ↑ ADS Strafe Speed + Hip-fire
+ 12 | Empunhadura Clássica Vertical | 35  | ↓↓↓ FORTE   | = Neutro     | = Neutro   | = Neutro   | ⚠️ Piora moderada precisão ADS em mov.
+ 13 | Empunhadura Texturizada Curta | 35  | = Neutro    | = Neutro     | ↓↓ MÁXIMO  | ⚠️ Piora    | Máxima dispersão de hip-fire reduzida
+ 14 | Empunhadura Perfil Discreto   | 45  | ↓ Moderado  | = Neutro     | ↑↑↑ MÁXIMO | ↑↑ Muito R. | Agilidade máxima com controle (Caríssimo)
+══════════════════════════════════════════════════════════════════════════════════════════════════
+
+Legenda:
+  ↑ / ↓ Melhora = Impacto positivo no atributo (Ex: ADS Speed ↑ = Mira abre mais rápido).
+  ↓ Reduz / ⚠️ Piora = Impacto negativo no atributo (Ex: Recuo Vert. ↓ = Coice para cima é reduzido/amortecido).
+  = Neutro = Sem alterações estatísticas.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GUIA DE ESCOLHA RÁPIDA — QUAL EMPUNHADURA USAR?
+════════════════════════════════════════════════
+
+► QUERO TRAVAR O RECUO VERTICAL (Coice para cima):
+    → Prioridade Máxima (35 pts): Use Empunhadura Clássica Vertical
+    → Equilíbrio & Custo-benefício (20 pts): Use Empunhadura 6H64 Vertical (Reduz também o horizontal)
+    → Controle em Movimento (20 pts): Use Empunhadura Liga Vertical (Não pune a precisão do ADS em movimento)
+
+► QUERO DIMINUIR O RECUO HORIZONTAL (Deriva lateral):
+    → Custo-benefício de agilidade (15 pts): Use Empunhadura Slim
+    → Equilíbrio com ADS Rápido (25 pts): Use Empunhadura Angular Completa
+    → Budget limitadíssimo (10 pts): Use Empunhadura Dobrável
+
+► QUERO ATIRAR RÁPIDO AO REFLEXO (Velocidade de ADS):
+    → Agilidade Máxima Híbrida (45 pts): Use Empunhadura Perfil Discreto (ADS máximo + Controle vertical)
+    → Melhor custo-benefício de velocidade (25 pts): Use Empunhadura Angular Fino
+    → Orçamento básico de rush (15 pts): Use Empunhadura Angular Ajustável
+
+► QUERO EXTREMA PRECISÃO NO HIP-FIRE (Sem mirar):
+    → Precisão Máxima do quadril (35 pts): Use Empunhadura Texturizada Curta
+    → Híbrida ágil (30 pts): Use Empunhadura Estriada Curta (Hip-fire + ADS Speed)
+    → Furtividade pura (20 pts): Use Empunhadura Com Nervura (Sem lasers que brilham nas paredes)
+
+Fonte: Patch Notes 1.3.1.5 (22/05/2026) + Comunidade Steam + Reddit r/Battlefield6

@@ -1,0 +1,36 @@
+M4A1 — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+======================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO DIAGONAL SUAVE COM TENDÊNCIA VERTICAL
+     — Apresenta recuo vertical de 0,68° por disparo, subindo de forma constante e regular.
+     — A variação horizontal de 45,0° gera um desvio diagonal suave para a direita após os primeiros 5 tiros.
+     — Devido à cadência moderada de 780 RPM, a dispersão acumula de forma previsível, permitindo compensações antecipadas da mira para baixo e levemente para a esquerda.
+
+1.2. CONCLUSÃO PRÁTICA
+     A M4A1 é a carabina mais equilibrada da classe. Seu padrão de recuo é altamente consistente e fácil de aprender, tornando-a eficaz tanto para iniciantes quanto para veteranos. Excelente para combates de curta à média distância.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA CARABINAS
+------------------------------------------------------
+     Arma    | Cadência | Recuo Vert. | Variação Horiz. | ADS     | Carregador
+     ---------|----------|-------------|-----------------|---------|------------
+     GRT-BC  | 750 RPM  | 0,7°        | 48,0°           | 200 ms  | 30
+     M433    | 800 RPM  | 0,72°       | 50,0°           | 190 ms  | 20
+     M4A1    | 780 RPM  | 0,68°       | 45,0°           | 200 ms  | 30
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "CARABINA LASER" (Foco em Alcance e Estabilidade)
+     • Cano: Cano Curto de 409mm — 15 pts
+     • Carregador: Carregador Rápido de 30 Projéteis — 10 pts
+     — Objetivo: Alcançar velocidade de projétil de 762 m/s e controle vertical de 0,58°, com recarga rápida de 1,900s. Excelente para combates de média distância.
+
+3.2. BUILD "ASSAULT HYBRID" (Foco em Volume de Fogo e Velocidade)
+     • Cano: Cano Leve 12.5 — 20 pts
+     • Carregador: Carregador Rápido de 40 Projéteis — 30 pts
+     — Objetivo: Reduzir tempo de ADS para 180 ms e manter 40 balas com recarga rápida de 2,050s. Converte a M4A1 em uma carabina de alta sustentação com manuseio ágil.

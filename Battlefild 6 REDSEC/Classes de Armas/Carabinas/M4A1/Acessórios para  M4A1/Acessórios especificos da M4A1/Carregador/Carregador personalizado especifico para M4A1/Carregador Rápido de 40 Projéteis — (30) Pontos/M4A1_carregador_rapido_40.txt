@@ -1,0 +1,23 @@
+M4A1 — CARREGADOR RÁPIDO DE 40 PROJÉTEIS (30 PONTOS)
+================================================
+Pasta: Classes de Armas › Carabinas › M4A1 › Acessórios para  M4A1 › Acessórios especificos da M4A1 › Carregador › Carregador personalizado especifico para M4A1 › Carregador Rápido de 40 Projéteis — (30) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido de alta capacidade acoplado com puxador rápido."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CAPACIDADE E RECARGA
+     — Carregador: 30 → 40 (+10)
+     — Tempo de Recarga: 2,350 s → 2,050 s (-300 ms)
+     — Mobilidade: 60 → 54 (-6)
+     — Sprint-to-Fire: 130 ms → 170 ms (+40 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ A melhor opção para combinar volume máximo de fogo com recargas velozes.

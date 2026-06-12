@@ -1,0 +1,46 @@
+KV9 — CANO ESTENDIDO DE 6.5" (5 PONTOS)
+=========================================
+Pasta: Classes de Armas › SMT › KV9 › Acessórios para KV9 › Acessórios especificos da KV9 › Cano › Canos personalizado especifico para KV9 › Cano Estendido - (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Cano estendido compacto que melhora a balística sem penalizar a agilidade:
+
+2.1. CONCEITO DE "CANO COMPRIDO COMPACTO"
+     — Aumenta o comprimento do cano em relação ao padrão de fábrica, permitindo que a gás da pólvora empurre a bala por mais tempo, elevando a velocidade inicial.
+     — Preserva o tempo de entrada em mira (ADS) em vez de penalizar.
+
+2.2. VELOCIDADE DO PROJÉTIL ✔
+     — Aumenta de 348 m/s para 435 m/s (+25%).
+     — Reduz a necessidade de lead (compensar o movimento do inimigo) a médias distâncias (20–30m), melhorando o hit registration.
+     — Prolonga o alcance efetivo da KV9 além do CQC estrito.
+
+2.3. TRANSIÇÃO RÁPIDA DE ADS (167 ms)
+     — Mantém o tempo de entrada em mira em 167 ms ágeis, sem penalidades.
+
+
+3. ANÁLISE DAS ESTATÍSTICAS E COMPORTAMENTO DA ARMA
+----------------------------------------------------
+3.1. ALTERAÇÃO NA BALÍSTICA
+     — Velocidade do Projétil: 348 → 435 m/s (+25%)
+
+3.2. METRICAS NÃO ALTERADAS
+     — Tempo de ADS: 167 ms
+     — Recuo: 0,5° vertical / 57,6° horizontal
+     — Mobilidade: 68
+     — Cadência: 1080 RPM
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds que expandem o alcance da KV9 para combates de média distância.
+✔ Excelente custo-benefício de 15 pontos para mitigar a queda de projétil a distâncias moderadas.
+
+✘ Não traz benefícios em CQC extremo (menos de 10m), onde a velocidade do projétil já é suficiente para hits imediatos.

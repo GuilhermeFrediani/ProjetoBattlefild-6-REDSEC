@@ -1,0 +1,59 @@
+AMORTECEDOR DE REPOSIÇÃO — (5) PONTOS
+======================================
+Pasta: Acessórios Gerais › Ergonomia
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Amortecedor de recuo interno aprimorado. Reduz significativamente o recuo
+visual (weapon shake/visual kick) ao disparar."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Amortecedor de Reposição (Aftermarket Buffer) de 5 pontos é um modificador de
+estabilidade interna introduzido para melhorar a clareza visual durante o combate:
+
+2.1. REDUÇÃO DE RECUO VISUAL (Visual Recoil Reduction) ✔
+     Ao disparar armas de cadência rápida (como fuzis de 830 RPM), a tela e a própria
+     arma chacoalham violentamente (recuo visual/camera shake), mesmo que o recuo mecânico real
+     (trajetória das balas) esteja sob controle. Esse tremor dificulta o acompanhamento
+     de alvos em movimento:
+     — O Amortecedor de Reposição suaviza drasticamente o tremor visual da arma e a vibração
+       da lente da mira óptica ao disparar.
+     — A retícula de mira (red dot/cruz) permanece muito mais estável e legível no centro da tela.
+     — Facilita a manutenção do rastreamento visual (tracking) do inimigo durante o spray.
+
+2.2. CUSTO ACESSÍVEL (5 Pontos)
+     Por custar apenas 5 pontos, ele é um acessório de utilidade excelente para preencher slots
+     restantes no sistema Pick 100, entregando uma grande melhora de conforto visual sem peso financeiro.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Físico/Mecânico: Sem alterações (a dispersão física e o coice real permanecem os mesmos)
+— Tempo de Entrada em ADS: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de assalto e metralhadoras com cadência elevada que chacoalham demais a tela
+✔ Ao utilizar miras com magnificação intermediária (1.5x a 3x), onde o tremor visual é amplificado
+✔ Para jogadores que têm dificuldade em rastrear alvos devido ao chacoalho visual da mira
+
+✘ Não use se a sua arma já possui disparo visualmente limpo e estável
+✘ Não substitui empunhaduras de controle físico vertical ou horizontal
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE ERGONOMA
+------------------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto ADS/Hip
+   --------------------------------|-------|-----------------------------|------------------------|----------------
+   Amortecedor de Reposição        |  5 pt | ↓ Recuo Visual (Weapon Shake)| Melhor rastreamento    | Neutro
+   Cobertura de Trilho             |  5 pt | ↑ Estabilidade do Manuseio  | Estabilização geral    | Neutro
+   Captura de Carregador Melhorado |  5 pt | ↑ Velocidade de Saída       | Transição pós-recarga  | Neutro
+   Sinalizador do Carregador       | 10 pt | ↑ Velocidade de Recarga     | Menor tempo de recarga | Neutro
+   Gatilho de Competição           | 15 pt | ↓ Atraso do Gatilho (Delay) | Disparo inicial rápido | Neutro

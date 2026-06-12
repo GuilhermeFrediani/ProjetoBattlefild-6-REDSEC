@@ -1,0 +1,24 @@
+M250 — CANO EXT. PESADO DE 556MM (5 PONTOS)
+============================================
+Pasta: Classes de Armas › ML › M250 › Acessórios para  M250 › Acessórios especificos da M250 › Cano › Canos personalizado especificos para M250 › Cano EXT.Pesado de 556mm — (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano longo e pesado que maximiza a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. VELOCIDADE DE PROJÉTIL E RECUO
+     — Velocidade do Projétil: 700 m/s → 910 m/s (+30%)
+     — Recuo Vertical: 0,85° → 0,72° (-15%)
+
+2.2. PENALIDADE DE ADS
+     — Tempo de ADS: 280 ms → 305 ms (+25 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Altamente recomendado. Por apenas 10 pontos, melhora significativamente a precisão a distâncias extremas.

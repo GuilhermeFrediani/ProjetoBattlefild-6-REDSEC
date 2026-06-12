@@ -1,0 +1,22 @@
+M4A1 — CANO LEVE 12.5" (20 PONTOS)
+================================================
+Pasta: Classes de Armas › Carabinas › M4A1 › Acessórios para  M4A1 › Acessórios especificos da M4A1 › Cano › Canos personalizado especificos para M4A1 › Cano Leve 12.5 — (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano ergonômico com canelamento helicoidal para redução de peso e melhoria de manuseio geral."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. AGILIDADE MELHORADA
+     — Mobilidade: 60 → 63 (+3)
+     — Tempo de ADS: 200 ms → 180 ms (-20 ms)
+     — Veloc. do Projétil: 610 m/s → 610 m/s (igual)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Ideal para builds agressivas focadas em velocidade de reação rápida.

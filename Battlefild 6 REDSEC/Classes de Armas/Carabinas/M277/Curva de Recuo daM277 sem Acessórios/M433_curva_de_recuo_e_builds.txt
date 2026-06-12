@@ -1,0 +1,33 @@
+M433 (CARABINA) — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+===================================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO DIAGONAL COM OSCILAÇÃO MÉDIA
+     — Apresenta recuo vertical de 0,72° por disparo, subindo de forma rápida e constante.
+     — A variação horizontal de 50,0° gera um desvio diagonal para a direita que é bastante acentuado sob fogo contínuo devido à alta cadência de 800 RPM.
+     — O esvaziamento veloz do carregador de 20 balas (1,5 segundos) significa que o spray termina antes que a dispersão lateral atinja níveis incontroláveis.
+
+1.2. CONCLUSÃO PRÁTICA
+     A M433 Carabina é ideal para combates rápidos de curta distância em rajadas rápidas. O controle manual exige puxar a mira para baixo e ligeiramente para a esquerda.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA CARABINAS
+------------------------------------------------------
+A M433 (Carabina) destaca-se pela cadência de 800 RPM e entrada de mira ágil de 190 ms, sendo superior no CQC em comparação com a GRT-BC (750 RPM).
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "SMG HYBRID" (Ofensivo Dinâmico / CQC)
+     • Cano: Cano Canelado de 13 Leve — 20 pts
+     • Carregador: Carregador Rápido de 25 Projéteis — 25 pts
+     • Mira: Mira holográfica básica — 10 pts
+     — Objetivo: Reduzir tempo de ADS para 175 ms e obter recarga de 1,880s com 25 balas. Oferece manuseio extremamente agressivo para combates urbanos.
+
+3.2. BUILD "RIFLE CONVERSION" (Alcance e Controle / Média Distância)
+     • Cano: Cano Fuzil de 16 Estendido — 15 pts
+     • Carregador: Carregador de 30 Projéteis — 40 pts
+     — Objetivo: Elevar velocidade de projétil para 725 m/s e obter 30 balas no carregador. Transforma a Carabina M433 em um fuzil de assalto completo.

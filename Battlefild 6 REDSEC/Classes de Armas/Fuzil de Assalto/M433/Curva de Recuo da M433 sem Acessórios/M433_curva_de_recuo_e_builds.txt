@@ -1,0 +1,57 @@
+M433 — DIAGNÓSTICO DE RECUO E DIRECIONAMENTO DE COMBINAÇÕES
+===========================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Curva de Recuo da M433 sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DIAGNÓSTICO DO SPRAY SEM ACESSÓRIOS (O "COICE" DA ARMA)
+----------------------------------------------------------
+A partir da análise visual dos testes práticos de disparos em parede (conforme registrado nos prints de trajetória 1, 2, 3 e 4), o padrão de dispersão da M433 de fábrica se comporta em três fases distintas:
+
+1.1. FASE DE ASCENSÃO VERTICAL (Tiros 1 ao 6)
+     — A subida inicial é acentuada, porém reta e previsível. Os impactos de bala sobem verticalmente de forma constante com pouquíssimo desvio lateral.
+     — Como o dano base é 25, esses primeiros 6 projéteis são cruciais e suficientes para eliminar um inimigo com 100 de vida (4 BTK).
+
+1.2. FASE DE TRANSIÇÃO DIAGONAL (Tiros 7 ao 12)
+     — Entre o 7º e o 12º disparo, o comportamento da arma sofre uma deflexão lateral brusca.
+     — A trajetória pende fortemente em sentido diagonal para a DIREITA (ângulo de aproximadamente 45°).
+     — É a fase mais perigosa do spray, pois puxar a mira apenas para baixo fará com que os tiros passem à direita do alvo.
+
+1.3. FASE DE AGRUPAMENTO SUPERIOR E BLOOM (Tiro 13 em diante)
+     — Os disparos finais estabilizam em uma nuvem de impactos concentrada na extremidade superior direita da mira original.
+     — Há grande espalhamento e oscilação horizontal (bloom), fazendo com que sprays contínuos de mais de 12 tiros sofram com desvios imprevisíveis para os lados em distâncias médias e longas.
+
+
+2. COMPENSAÇÃO FÍSICA MANUAL DE MIRA
+-------------------------------------
+Para controle de retículo manual com a arma em estado original de fábrica:
+— Do 1º ao 6º tiro: Puxe a retícula diretamente para baixo de forma constante.
+— Do 7º tiro em diante: Puxe a retícula para baixo e progressivamente para a ESQUERDA (diagonal contrária à inclinação do coice).
+
+
+3. LOGICA DE PRIORIZAÇÃO E COMBINAÇÃO DE ATRIBUTOS
+--------------------------------------------------
+Para otimizar o desempenho do fuzil de assalto, o jogador deve priorizar combinações inteligentes de atributos nos acessórios, dependendo do cenário de combate:
+
+3.1. DIRECIONAMENTO PARA COMBATE DE CURTO ALCANCE (CQC / RUSH)
+     — Diagnóstico Balístico: Em distâncias de até 20 metros, o desvio horizontal tardio (pós-7º tiro) tem pouca influência prática devido ao tamanho visual do alvo na tela. A prioridade é a velocidade de reação e o controle do primeiro impacto.
+     — Lógica de Combinação:
+       • Priorize acessórios que reduzam o tempo de ADS (entrada de mira) e acelere o Sprint-to-Fire (recuperação de corrida).
+       • Dê preferência a melhorias de disparo sem visada (hip-fire) no trilho superior para garantir letalidade instantânea no quadril.
+       • O recuo horizontal pode ser ignorado nesta build. Caso utilize empunhaduras, escolha aquelas focadas em velocidade de manuseio ou que mitiguem puramente o recuo vertical dos primeiros disparos.
+
+3.2. DIRECIONAMENTO PARA MÉDIO ALCANCE (Controle e Estabilização de Spray)
+     — Diagnóstico Balístico: Esta é a faixa em que a M433 atua em seu limite máximo de dano (até 54 metros). A transição diagonal (Fase 2) e o ziguezague lateral (Fase 3) são os principais responsáveis por tiros perdidos.
+     — Lógica de Combinação:
+       • Priorize a neutralização do recuo horizontal. O objetivo principal é conter a deriva lateral da arma.
+       • Combine empunhaduras de cano inferior focadas em estabilização horizontal com bocais compensadores que também reduzam a instabilidade lateral.
+       • Caso a combinação dessas peças de controle resulte em penalidades no tempo de ADS ou de manuseio, compense o atraso utilizando acessórios de ergonomia leves ou lasers de precisão em movimento no trilho superior.
+       • Utilize munições que ofereçam maior velocidade de deslocamento lateral ao mirar (strafe), facilitando a esquiva sem prejudicar o alinhamento do spray.
+
+3.3. DIRECIONAMENTO PARA LONGO ALCANCE (Precisão e Micro-Rajadas)
+     — Diagnóstico Balístico: Além dos 54 metros, o dano cai para 16 e o spray contínuo torna-se inviável devido à dispersão acumulada. A eliminação exige rajadas curtas (Tap Fire) de 3 a 5 tiros, com reset rápido de retícula.
+     — Lógica de Combinação:
+       • Priorize o aumento da velocidade do projétil e a extensão do alcance máximo de dano através do cano da arma.
+       • Combine acessórios que ofereçam redução do tremor visual de mira (visual shake/recoil) para manter a leitura da retícula nítida em miras de maior magnificação (ópticas de zoom).
+       • Utilize empunhaduras ou ergonomias que aumentem a velocidade de recuperação de recuo e a precisão da primeira bala disparada.
+       • Evite investir pontos em melhorias de hip-fire ou em controle de recuo horizontal contínuo de spray (já que não serão efetuados sprays longos).

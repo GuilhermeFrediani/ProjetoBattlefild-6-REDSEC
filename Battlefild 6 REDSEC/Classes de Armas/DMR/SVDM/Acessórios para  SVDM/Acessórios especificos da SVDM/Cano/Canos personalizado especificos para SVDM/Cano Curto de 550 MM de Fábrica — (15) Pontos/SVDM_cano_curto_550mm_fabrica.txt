@@ -1,0 +1,22 @@
+SVDM — CANO CURTO DE 550 MM DE FÁBRICA (15 PONTOS)
+================================================
+Pasta: Classes de Armas › DMR › SVDM › Acessórios para  SVDM › Acessórios especificos da SVDM › Cano › Canos personalizado especificos para SVDM › Cano Curto de 550 MM de Fábrica — (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano encurtado robusto que melhora o controle de recuo vertical."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CONTROLE DE RECUO
+     — Recuo Vertical: 1,2° → 1,02° (-15%)
+     — Veloc. do Projétil: 800 m/s → 760 m/s (-5%)
+     — Tempo de ADS: 230 ms → 230 ms (igual)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Excelente custo-benefício para jogadores que sentem dificuldades com a subida vertical da arma.

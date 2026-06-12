@@ -1,0 +1,24 @@
+KTS-100 — CANO EXT. PESADO 508MM MK8 (5 PONTOS)
+===================================================
+Pasta: Classes de Armas › ML › KTS-100 › Acessórios para  KTS-100 › Acessórios especificos da KTS-100 › Cano › Canos personalizado especificos para KTS-100 › Cano EXT.Pesado 508mm MK8 — (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano pesado estendido que melhora a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. VELOCIDADE DE PROJÉTIL E RECUO
+     — Velocidade do Projétil: 720 m/s → 936 m/s (+30%)
+     — Recuo Vertical: 0,7° → 0,60° (-14,3%)
+
+2.2. PENALIDADE DE ADS
+     — Tempo de ADS: 280 ms → 305 ms (+25 ms)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Excelente custo-benefício de 10 pontos para transformar a KTS-100 em um laser balístico a longas distâncias com velocidade de projétil > 900 m/s.

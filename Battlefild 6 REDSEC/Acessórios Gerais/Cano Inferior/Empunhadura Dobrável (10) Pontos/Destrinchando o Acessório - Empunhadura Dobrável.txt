@@ -1,0 +1,61 @@
+EMPUNHADURA DOBRÁVEL — (10) PONTOS
+==================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura articulada de cano inferior. Melhora moderadamente o controle do
+recuo horizontal. Penaliza levemente a velocidade de entrada em mira (ADS Speed)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Dobrável é o acessório básico e econômico de cano inferior para combater
+o desvio lateral das armas:
+
+2.1. CONTROLE DE RECUO HORIZONTAL (Moderado) ✔
+     O posicionamento articulado da empunhadura permite que o jogador distribua a força
+     tátil lateralmente, auxiliando na redução de coice e deriva no eixo X:
+     — Reduz a deriva para a esquerda e para a direita durante disparos prolongados.
+     — Torna o padrão do spray vertical mais retilíneo.
+
+2.2. PENALIDADE NA VELOCIDADE DE ADS ⚠️
+     O mecanismo dobrável adiciona juntas mecânicas e peso móvel ao trilho inferior,
+     o que torna a transição de corrida para mira (ADS Speed) ligeiramente mais lenta:
+     — Leva alguns milissegundos a mais para alinhar a mira óptica ao olho do operador.
+     — Não recomendado para combate reativo de curtíssima distância onde cada fração
+       de segundo faz a diferença.
+
+2.3. CUSTO ACESSÍVEL (10 Pontos)
+     Custando apenas 10 pontos, ela é a opção de empunhadura horizontal mais barata
+     do jogo, perfeita para builds econômicas com foco em médio alcance estável.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Vertical: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento Geral: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Armas com padrão de recuo lateral imprevisível que estouraram o orçamento Pick 100
+✔ Combates a média e longa distância onde a velocidade de ADS reativa é secundária
+  em relação à estabilização horizontal
+
+✘ Não use em SMGs de curtíssima distância (onde a perda de velocidade de ADS é fatal)
+✘ Evite se o recuo vertical for o principal problema da sua arma
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Recuo Vert. | Recuo Horiz. | ADS Speed    | Peso no Pick 100
+   ----------------------------|-------|-------------|--------------|--------------|------------------
+   Empunhadura Slim            | 15 pt | Neutro      | ↓ Reduz      | = Neutro     | Leve
+   Empunhadura Dobrável        | 10 pt | Neutro      | ↓ Reduz      | ⚠️ Piora Leve | Muito Leve
+   Empunhadura 6H64 Vertical   | 20 pt | ↓ Reduz     | ↓ Reduz      | = Neutro     | Moderado
+   Empunhadura Clássica Vert.  | 35 pt | ↓↓↓ MÁXIMO  | Neutro       | = Neutro     | Pesado
+   Empunhadura Perfil Discreto | 45 pt | ↓ Reduz     | Neutro       | ↑ Aumenta    | Extremo

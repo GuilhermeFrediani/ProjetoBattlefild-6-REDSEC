@@ -1,0 +1,80 @@
+FREIO DE BOCA ÚNICO — (5) PONTOS
+==================================
+Pasta: Acessórios Gerais › Bocal
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Melhora o recuo vertical da arma, porém penaliza a dispersão do hipfire."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O Freio de Boca Único é o bocal mais simples e barato da categoria. Com apenas
+uma câmara de deflexão de gases, ele entrega uma melhoria básica de estabilidade
+com uma penalidade real e tangível no hipfire.
+
+2.1. MELHORA O RECUO VERTICAL (Básico)
+     O único orifício lateral no bocal expulsa gases para cima/frente durante o
+     disparo, criando uma força de contra-reação que amortece parte do coice
+     vertical. A redução não é tão expressiva quanto o Freio de Bocal Duplo ou
+     o Freio Compensado, mas já muda o comportamento da arma de forma perceptível
+     em armas de recuo muito alto.
+
+     → Ganho prático: A mira sobe mais devagar por tiro. Bom para armas pesadas
+       onde qualquer redução de recuo já ajuda na manutenção do alvo.
+
+2.2. PIORA A DISPERSÃO DO HIPFIRE ⚠️
+     Esta é a penalidade mais importante do acessório. O Hipfire (disparar sem
+     entrar em modo de mira ADS) já possui dispersão natural alta. O Freio de
+     Boca Único agrava essa dispersão — o cone de fogo sem mira fica maior.
+
+     → O que isso significa na prática: Em combate de curta distância onde você
+       precisa atirar "da cintura" (sem apertar mira), os tiros vão mais espalhados.
+       Confrontos de CQB sem tempo para ADS ficam menos confiáveis.
+
+     → Por que isso acontece? O desvio direcional dos gases pelo bocal de orifício
+       único interfere na trajetória dos projéteis quando o cano não está estabilizado
+       pelo apoio do ombro (ADS). Sem o alinhamento preciso da mira, o efeito do
+       bocal vira ruído balistico.
+
+2.3. POR QUE CUSTA APENAS 5 PONTOS?
+     É o bocal de menor custo do jogo por ser o de menor impacto. Ele existe para
+     jogadores que querem qualquer redução de recuo vertical sem gastar pontos
+     preciosos do sistema Pick 100 — priorizando outras categorias como cano,
+     empunhadura ou carregador.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE BOCAL
+-----------------------------------------
+— Velocidade do Projétil
+— Tempo de ADS
+— Mobilidade
+— Detecção no Minimapa (mantida — totalmente visível ao disparar)
+— Detecção 3D (mantida)
+— Acúmulo de Recuo (buildup) — sem melhora
+— Recuperação de Recuo (recovery) — sem melhora
+— Recuo Horizontal
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds apertadas no Pick 100 onde sobram apenas 5 pontos
+✔ Armas de recuo vertical muito alto onde qualquer melhora ajuda
+✔ Jogadores que raramente usam hipfire (jogam sempre em ADS)
+✔ Como ponto de partida para testar a diferença de controle antes de investir
+  em bocais mais caros
+
+✘ NÃO use em builds de CQB / curta distância (penalidade de hipfire é fatal)
+✘ NÃO use em armas que dependem de hipfire para sobreviver em CQC
+✘ NÃO é a melhor escolha se você tem 10+ pontos sobrando (Freio Duplo é melhor)
+
+
+5. COMPARATIVO RÁPIDO — BOCAIS DE RECUO VERTICAL SEM OCULTAÇÃO
+---------------------------------------------------------------
+   Bocal                | Custo | Recuo Vert. | Penalidade Hipfire | Buildup | Recovery
+   ---------------------|-------|-------------|-------------------|---------|--------
+   Freio de Boca Único  |  5 pt | ↓ Básico    | ↑ Piora (SIM)     | —       | —
+   Freio de Bocal Duplo | 10 pt | ↓ Médio     | Neutro            | —       | —
+   Freio Compensado     | 20 pt | ↓ Médio     | Neutro            | ↓ Alto  | ↑ Sim

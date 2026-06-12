@@ -1,0 +1,43 @@
+M433 — CARREGADOR RÁPIDO DE 30 PROJÉTEIS (10 PONTOS)
+===================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Carregador › Carregador personalizado especifico para M433 › Carregador Rápido de 30 Projéteis - (10) Po
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador padrão mag pull para recargas mais rápidas."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Carregador Rápido de 30 Projéteis de 10 pontos foca em otimizar o tempo de recarga sem prejudicar o manuseio ou peso da arma:
+
+2.1. CONCEITO DE "MAG PULL"
+     — Consiste no uso de alças flexíveis acopladas à base do carregador (estilo Magpul), permitindo que o operador puxe o pente vazio do receptáculo de forma instantânea.
+     — Acelera a inserção do carregador cheio, minimizando os movimentos da animação.
+
+2.2. VELOCIDADE DE RECARGA TÁTICA ✔
+     — Reduz o tempo de recarga de 2,384 segundos para 1,907 segundos (Bônus de -0,477s).
+     — No competitivo do REDSEC, recarregar em menos de 2 segundos permite retomar a prontidão de fogo antes que o inimigo consiga avançar (flanqueamento) após ouvir o clique de munição esgotada.
+
+2.3. PRESERVAÇÃO DE MANUSEIO E AGILIDADE ✔
+     — Por reter a capacidade básica de 30 balas, não adiciona peso físico à arma.
+     — Mantém a velocidade de entrada em mira (ADS Speed) nos rápidos 250 ms padrão.
+     — Preserva a mobilidade de fábrica (52) e a velocidade de caminhada lateral mirando (ADS Strafe Speed de x0,60).
+
+
+3. ANÁLISE DE COMPORTAMENTO BALÍSTICO
+-------------------------------------
+— Capacidade de Projéteis: Mantém 30 balas. Com cadência de 830 RPM, o carregador esvazia em 2,16 segundos de fogo contínuo.
+— Relação de TTK: A ausência de balas extras exige precisão apurada. A build foca na reatividade de mira (ADS de 250 ms) para abrir fogo primeiro.
+— Estilo de Jogo: Atire rápido, utilize coberturas curtas de menos de 2 segundos para recarregar com segurança, e retorne imediatamente ao combate.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para builds de combate de curto alcance extremamente agressivas (Entry Fragger / Linha de Frente), onde a agilidade de mira (250 ms) é o principal fator de vitória no 1v1.
+✔ Excelente para jogadores de alta precisão que conseguem abater alvos com o limite de 30 balas e valorizam recargas rápidas entre confrontos.
+
+✘ Não recomendado para combates contra esquadrões inteiros agrupados (1v3 ou 1v4) em campo aberto, onde a falta de balas extras forçará recargas consecutivas desvantajosas.
+✘ Se a build for voltada para tiros de longa distância com mira pesada, os 10 pontos podem ser melhor aproveitados em estabilidade vertical ou controle visual.

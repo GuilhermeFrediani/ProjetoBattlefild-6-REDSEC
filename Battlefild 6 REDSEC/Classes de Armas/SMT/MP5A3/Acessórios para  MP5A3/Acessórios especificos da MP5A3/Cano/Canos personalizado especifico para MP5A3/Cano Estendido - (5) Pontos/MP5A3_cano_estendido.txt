@@ -1,0 +1,38 @@
+MP5A3 — CANO ESTENDIDO DE 245 MM (5 PONTOS)
+============================================
+Pasta: Classes de Armas › SMT › MP5A3 › Acessórios para MP5A3 › Acessórios especificos da MP5A3 › Cano › Canos personalizado especifico para MP5A3 › Cano Estendido - (5) PONTOS
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+Melhor custo-benefício da MP5A3: velocidade de projétil máxima sem penalidades:
+
+2.1. VELOCIDADE DO PROJÉTIL EXTREMA ✔
+     — Aumenta de 432 m/s para 540 m/s (+25%), a maior velocidade dentre as SMTs documentadas.
+     — Atingir um alvo a 20m leva apenas ~37 ms, virtualmente hitscan no CQC estendido.
+     — Reduz a necessidade de lead (compensar movimento inimigo) a médias distâncias.
+
+2.2. SEM PENALIDADES DE MANUSEIO
+     — Preserva tempo de ADS em 167 ms.
+     — Preserva Mobilidade em 68.
+     — Preserva recuo em 0,6° vertical / 33,2° horizontal.
+
+
+3. ANÁLISE DAS ESTATÍSTICAS
+----------------------------
+3.1. ALTERAÇÃO BALÍSTICA
+     — Velocidade do Projétil: 432 → 540 m/s (+25%)
+
+3.2. MÉTRICAS INTACTAS
+     — Todas as outras estatísticas permanecem iguais.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado para QUALQUER build de MP5A3 — melhor custo-benefício de todos os acessórios específicos da arma, com +25% de velocidade de projétil e zero penalidades por apenas 15 pontos.

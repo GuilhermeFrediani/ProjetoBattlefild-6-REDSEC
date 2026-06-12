@@ -1,0 +1,57 @@
+MUNIÇÃO FMJ PADRÃO — (5) PONTOS
+===================================
+Pasta: Acessórios Gerais › Munição
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Munição de penetração padrão."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Munição FMJ (Full Metal Jacket) Padrão de 5 pontos é a linha de base balística de fábrica do jogo:
+
+2.1. DESEMPENHO DE REFERÊNCIA (Baseline Balístico) ✔
+     Como o próprio nome indica, este acessório serve como o padrão de comparação para todas as outras munições:
+     — Mantém o multiplicador padrão de tiros na cabeça (ex: x1,35 como base).
+     — Mantém a velocidade de projétil nativa da arma (ex: 670 m/s como base).
+     — Não impõe nenhuma penalidade de recuo, velocidade de mira ou mobilidade geral.
+
+2.2. MÁXIMA ECONOMIA NO PICK 100
+     Ao custar apenas 5 pontos (o mínimo absoluto), permite realocar até 25 pontos adicionais no loadout para acessórios de grande impacto prático, como bocais (Supressores/Compensadores) e empunhaduras de controle.
+
+2.3. PENETRAÇÃO COLATERAL PADRÃO
+     Mantém o multiplicador colateral padrão de x0,75 ao atravessar o corpo de um inimigo e atingir outro logo atrás, sem sofrer com reduções e sem usufruir de bônus específicos de varamento.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Dano Base no Corpo: Inalterado (mantém o valor nativo da arma)
+— Recuo Físico: Inalterado
+— Tempo de Entrada em ADS: Inalterado
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade de Movimento / Strafe: Inalterado
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds econômicas que precisam economizar pontos para equipar acessórios caros de cano ou mira
+✔ Para jogadores que buscam um comportamento de recuo e balística extremamente previsível e sem surpresas
+✔ Em qualquer arma em que a melhora do multiplicador de headshot de outras munições não altere o TTK prático
+
+✘ Não use se seu objetivo for varar coberturas pesadas com frequência (use Núcleo de Tungstênio)
+✘ Não use se você tem mira altamente precisa e quer reduzir o TTK no headshot (use Ponta Oca ou Sintética)
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA MUNIÇÃO
+----------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto no Recuo
+   --------------------------------|-------|-----------------------------|------------------------|------------------
+   Munição FMJ Padrão              |  5 pt | Baseline Balístico / Padrão | Economia no Pick 100   | Neutro
+   Munição Núcleo de Tungstênio    |  5 pt | ↑ Penetração (Colateral x0,95)| Vara barreiras leves | +5% Recuo Vert.
+   Munição Invólucro de Polímero   | 10 pt | ↑ Velocidade de Strafe (ADS)| Mais esquiva lateral   | Neutro
+   Munição de Ponta Oca            | 20 pt | ↑ Headshot de x1,35 para x1,50| Reduz BTK com headshot | Neutro
+   Munição Fragmentável            | 20 pt | ↑ Atraso de Regen. (+3,0s)  | Pressão tática longa   | Neutro
+   Munição Ponta Sintética         | 30 pt | ↑ Headshot de x1,35 para x1,75| TTK mínimo em headshot | Neutro

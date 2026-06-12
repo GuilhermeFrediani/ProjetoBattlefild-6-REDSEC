@@ -1,0 +1,55 @@
+MP5A3 — CANOS E CARREGADORES PERSONALIZADOS ESPECÍFICOS
+========================================================
+Última revisão: Patch 1.3.1.5 — 12/06/2026
+
+
+CANO
+====
+
+1. CANO ESTENDIDO (PERSONALIZADO DE 245 MM) — (5) PONTOS
+----------------------------------------------------------
+Descrição oficial: "Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | MP5A3 Base    | + Cano Estendido 245mm | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Veloc. do Projétil   | 432 m/s       | ▲ 540 m/s (+25%)       | Projétil significativamente mais veloz
+     Tempo de ADS         | 167 ms        | 167 ms (igual)         | Sem alteração
+     Recuo Vertical       | 0,6°          | 0,6° (igual)           | Sem alteração
+     Variação de Recuo    | 33,2°         | 33,2° (igual)          | Sem alteração
+
+ANÁLISE: Com 540 m/s, a MP5A3 passa a ter a maior velocidade de projétil dentre as SMTs documentadas. A 540 m/s, atingir um alvo a 20m leva apenas 37 ms — virtualmente hitscan no CQC estendido.
+Custo de 15 pontos com zero penalidade de manuseio torna este o melhor custo-benefício dos acessórios da MP5A3.
+
+
+2. CANO CRIO — (20) PONTOS
+--------------------------
+Descrição oficial: "Cano criogênico que reduz drasticamente o calor gerado durante disparos prolongados, permitindo cadência aumentada sem overheating."
+
+TABELA COMPARATIVA:
+     Métrica              | MP5A3 Base    | + Cano Crio           | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Cadência             | 771 RPM       | ▲ ~810 RPM (+5%)      | DPS sustentado aumentado
+     Superaquecimento     | Alto          | ▼ Mínimo              | Disparos prolongados sem pausa
+     Veloc. do Projétil   | 432 m/s       | 432 m/s (igual)       | Sem alteração
+     Recuo Vertical       | 0,6°          | 0,6° (igual)          | Sem alteração
+
+ANÁLISE: Cano especializado para suppressão prolongada em CQC. Aumenta a cadência em 5% e elimina praticamente o superaquecimento. Ideal para combate contra múltiplos alvos em espaços confinados. Sinergiza com carregador de 40 projéteis para sustain máximo.
+
+
+CARREGADOR
+===========
+
+1. CARREGADOR DE 40 PROJÉTEIS — (25) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador estendido que melhora a capacidade, mas que reduz a velocidade de movimento ao usar a mira da arma."
+
+TABELA COMPARATIVA:
+     Métrica              | MP5A3 Base    | + Carregador de 40     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▲ 40 (+10)             | +33% de capacidade
+     Mobilidade           | 68            | ▼ 64 (-4)              | Menor agilidade geral
+     ADS Strafe Speed     | x0,75         | ▼ x0,67 (-10,6%)       | Esquiva lateral reduzida
+     Sprint-to-Fire       | 100 ms        | ⚠️ 133 ms (+33 ms)    | Ligeiramente mais lento
+
+ANÁLISE: O único carregador específico disponível para a MP5A3. Com 30 projéteis na base (diferentemente da KV9 com 17), o upgrade de +10 balas não é crítico mas sim confortável. A penalidade de mobilidade de -4 (68→64) é a mais leve das SMTs documentadas em termos percentuais. A queda do ADS Strafe de 0,75 para 0,67 exige ajuste nos duelos laterais.

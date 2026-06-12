@@ -1,0 +1,47 @@
+M433 — CANO PROTÓTIPO DE 18,9" ESTENDIDO (15 PONTOS)
+===================================================
+Pasta: Classes de Armas › Fuzil de Assalto › M433 › Acessórios para M433 › Acessórios especificos da M433 › Cano › Canos personalizado especifico para M433 › Cano Prototípo de 18,9 Estendido (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano comprido que aumenta a velocidade do projétil e possibilita uma transição rápida para a mira da arma."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+O Cano Protótipo de 18,9" estende as capacidades físicas de alcance e balística da M433, otimizando o fuzil para combates a distâncias intermediárias e longas:
+
+2.1. O EFEITO BALÍSTICO DO CANO COMPRIDO (Barrel Length Extension)
+     — O cano estendido de 18,9" aprisiona os gases em expansão da queima de pólvora por mais tempo atrás do projétil.
+     — Isso maximiza a aceleração da bala antes de abandonar a boca do cano, gerando energia cinética superior.
+
+2.2. AUMENTO NA VELOCIDADE DE VIAGEM DA BALA (Muzzle Velocity) ✔
+     — Eleva a velocidade do projétil a patamares de alta velocidade, reduzindo drasticamente o tempo necessário para o projétil atingir o inimigo.
+     — A física do projétil aproxima-se do comportamento de "hitscan" (impacto instantâneo) em praticamente todo o alcance útil do fuzil de assalto.
+
+2.3. PRESERVAÇÃO INTEGRAL DE AGILIDADE (250 ms ADS) ✔
+     — Este é o grande diferencial deste acessório no balanceamento da M433: canos longos e pesados em fuzis de assalto costumam aumentar o tempo de entrada em mira (ADS Speed).
+     — No entanto, o Cano Protótipo de 18,9" mantém os estáveis 250 ms originais de fábrica, garantindo superioridade balística sem qualquer penalidade de lentidão física.
+
+
+3. ANÁLISE DAS ESTATÍSTICAS E COMPORTAMENTO DA ARMA
+----------------------------------------------------
+3.1. DADOS ALTERADOS DE FORMA DIRETA
+     — Velocidade do Projétil: 670 m/s → 837 m/s (Bônus massivo de +167 m/s)
+       • A 837 m/s, o tempo de viagem do projétil é quase imperceptível. O jogador não precisa compensar a distância em alvos móveis (dar lead) em combates de até 60–70 metros.
+       • Reduz sensivelmente o caimento físico da bala por gravidade (bullet drop) em distâncias extremas.
+
+3.2. IMPACTO REAL BALÍSTICO VS. INTERFACE
+     — A interface de estatísticas exibe o Alcance de Dano Máximo nominal travado em 54 metros e o Dano Mínimo estabilizado em 16.
+     — Na prática, porém, o aumento para 837 m/s altera de forma expressiva o volume de acertos reais a 60–80 metros. A precisão balística prática é amplificada: o jogador consegue cravar mais disparos consecutivos em alvos distantes em comparação com o cano base ou curto, compensando o decréscimo de dano (para 16) com uma taxa de acerto próxima de 100%.
+
+
+4. QUANDO EQUIPAR — DIRETRIZES COMPETITIVAS
+--------------------------------------------
+✔ Recomendado como escolha prioritária para a maioria das configurações de médio e longo alcance (combates de 25 a 60+ metros).
+✔ Essencial para ditar o ritmo de jogo em áreas abertas do mapa Fort Lyndon no REDSEC.
+✔ Excelente investimento de 15 pontos no Pick 100, já que não impõe nenhuma penalidade de mobilidade geral ou velocidade de ADS.
+
+✘ Não traz vantagens se a sua build for puramente focada em combates de curto alcance dentro de edifícios (CQC / Hipfire), onde o bônus de velocidade de projétil é nulo e 15 pontos seriam melhor aproveitados em empunhaduras e lasers.

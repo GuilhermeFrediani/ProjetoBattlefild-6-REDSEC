@@ -1,0 +1,21 @@
+RPK-74M — CARREGADOR DE 50 PROJÉTEIS (10 PONTOS)
+================================================
+Pasta: Classes de Armas › ML › RPK-74M › Acessórios para  RPK-74M › Acessórios especificos da RPK-74M › Carregador › Carregador personalizado especifico para RPK-74M › Carregador de 50 Projéteis — (10) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Carregador estendido alongado que aumenta a capacidade às custas de peso."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CAPACIDADE LEVEMENTE AUMENTADA
+     — Carregador: 45 → 50 (+5)
+     — Mobilidade: 52 → 50 (-2)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+Apenas +5 projéteis com penalidades baixas. Pouco recomendado frente ao carregador de 60 projéteis.

@@ -1,0 +1,87 @@
+RPK-74M — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+=============================================================
+Pasta: Classes de Armas › ML › RPK-74M › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 30 (Curta Distância)
+     — Garante letalidade em exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 20 (Piso Mínimo)
+     — O dano decai progressivamente para 20 em longas distâncias.
+     — Garante letalidade em exatamente 5 tiros no peito (5 BTK) em combates distantes sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 30 x 1,34 = 40,2 de dano por tiro na cabeça (efetivamente 40 na prática).
+
+1.4. CAD (Cadência de Disparo): 600 RPM
+     — Cadência controlada de 600 RPM. Proporciona um excelente controle e estabilidade de rajadas contínuas. Esvazia o carregador padrão de 45 balas em aproximadamente 4,50 segundos de fogo contínuo.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 65 metros
+     — Retém o dano máximo de 30 até 65 metros de distância linear.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 250 metros
+     — Limite da trajetória física da bala.
+
+1.7. VELOCIDADE DO PROJÉTIL: 730 m/s (Física de Bala)
+     — Velocidade balística inicial excelente, garantindo tiros precisos sem necessidade de grande compensação de movimento inimigo.
+
+1.8. MULTIPLICADOR COLATERAL: x0,85
+     — Excelente poder de penetração de corpos (retém 85% do dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 280 ms
+     — Entrada de mira de 280 ms, padrão da categoria ML.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 200 ms
+     — Atraso mecânico de 200 ms ao sair da corrida.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,50
+     — Velocidade de caminhada lateral sob mira retida em 50%.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 45 Projéteis / 2,850 segundos
+     — Equipado com carregador padrão alongado de 45 projéteis.
+     — Recarga tática rápida de 2,850 segundos devido ao design de caixa de fuzil.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 52
+     — Mobilidade ligeiramente superior à de outras metralhadoras leves de tambor maior devido ao design ergonômico herdado da plataforma Kalashnikov.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 30
+     — Dispersão ampla e imprecisa ao disparar sem mirar.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 46
+     — Excelente precisão mecânica inicial de dispersão.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 62
+     — Excelente estabilidade base. É a ML mais estável e fácil de controlar da classe.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,65° por disparo
+     — Coice vertical muito baixo e macio para a categoria.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 35,0° (Padrão Quase Totalmente Vertical)
+     — Excelente controle de oscilação lateral (35,0°), permitindo agrupamento concentrado com correções mínimas.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura tática inimiga por 5,0 segundos ao causar dano.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — Exige sair do modo ADS.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A RPK-74M vem equipada de fábrica com:
+5.1. CANO PADRÃO DE 521MM — BÁSICO (10 Pontos)
+5.2. CARREGADOR PADRÃO DE 45 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO + SLOTS INICIAIS (10 Pontos)

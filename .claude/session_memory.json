@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-06-10T20:37:40.856Z",
+    "text": "User wants color-coding in TTK Analysis tables matching spreadsheet logic: light green=extremely good/low, dark green=good/low, yellow=medium, orange=high, red=extremely bad. Tabs: TTK CLASS, TTK ALL, TTK + ADS, TTK 140HP, TTK 180HP, HEADSHOT TTK, HS STATS 1.5, HS TTK 1.5, HS STATS 1.75, HS TTK 1.75. Plus reactive graph in TTK GRAPH tab showing weapons by class with colored lines."
+  },
+  {
+    "timestamp": "2026-06-10T21:17:39.134Z",
+    "text": "BUG FOUND: startRow detection matches row 0 (title row \"BATTLEFIELD 6 SEASON 3 WEAPON TTK...\") because it contains 'ttk'. This makes headers = title text, not actual column names. Distance columns (0, 10, 20, etc.) are never detected, so no coloring happens. Fix: detect header row by counting how many cells match known header keywords, not just first cell."
+  },
+  {
+    "timestamp": "2026-06-10T22:22:02.052Z",
+    "text": "CORRECTION: The spreadsheet uses a relative bucket system, NOT normalized 0-1. Colors are fixed +50ms steps from the best (minimum) value: Red=BEST, Orange=+50, Yellow=+100, Green=+150, DarkGreen=+200, Cyan=+250, Blue=+300, Purple=+350, Gray=+400, DarkGray=+450, Black=500+. Need to rewrite getTTKColor() and CSS."
+  },
+  {
+    "timestamp": "2026-06-10T22:29:34.017Z",
+    "text": "TTK GRAPH issue: The renderTTKGraph depends on a \"TTK class graph\" sheet existing in the Excel file. If that sheet doesn't exist or has wrong structure, no graph appears. Better approach: parse TTK class sheet data and build chart dynamically by weapon class, just like the spreadsheet does (separate charts per class)."
+  },
+  {
+    "timestamp": "2026-06-10T23:06:10.737Z",
+    "text": "BUG: renderTTKGraph error paths set ttkChartContainer.innerHTML which destroys the <canvas> element. On next call, ttkChartCanvas is a stale DOM reference, getContext() fails, chart never renders. Fix: recreate canvas at start of function, or don't use innerHTML for errors."
+  },
+  {
+    "timestamp": "2026-06-11T02:54:31.927Z",
+    "text": "Accessory image paths use .jpeg extension, not .png. Real folders: Bocal(10), Munição(6), Mira Telescópia(17), Cano Inferior(14), Acessórios Superiores(6 lasers), Acessórios Direito(3), Ergonomia(5). Cano/Carregador are weapon-specific (no generic folder)."
+  }
+]

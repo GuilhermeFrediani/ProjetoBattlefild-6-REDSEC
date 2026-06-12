@@ -1,0 +1,122 @@
+VSR-2 — CURVA DE RECUO E ROTAS DE BUILD
+==========================================
+
+
+PARTE 1: ANÁLISE DO SPRAY DA VSR-2
+-------------------------------------
+
+1.1. PARÂMETROS DE RECUO
+     — Quantidade de Recuo: 0,8° por tiro (padrão AR)
+     — Variação de Recuo: 64,9° (variação extrema)
+     — Cadência: 900 RPM (66,7 ms entre tiros — a mais rápida)
+
+1.2. FASES DO SPRAY
+
+     FASE 1 — SUBIDA VERTICAL RÁPIDA (Tiros 1-5)
+     Com 0,8° por tiro a 900 RPM, a subida vertical é RÁPIDA:
+     — 5 tiros em apenas 267ms acumulam 4,0° de subida
+     — A 900 RPM, a VSR-2 dispara 7 tiros em apenas 400ms
+     — A Fase 1 é curta não pelo acúmulo vertical, mas pela transição
+       RÁPIDA para a Fase 2 — a 900 RPM, o limiar é atingido mais cedo
+
+     A boa notícia: o recuo de 0,8° é padrão e controlável. Se você
+     puxar o mouse para baixo, consegue manter os 5 primeiros tiros
+     no alvo com prática.
+
+     FASE 2 — SERPENTINA HORIZONTAL EXTREMA (Tiros 6+)
+     A variação de 64,9° é BRUTAL. Para contexto:
+     — 64,9° de variação horizontal é extremamente alta
+     — A dispersão lateral é muito ampla
+
+     Na prática, a Fase 2 da VSR-2 é INCONTROLÁVEL:
+     — Os tiros 6-30 vão para TODOS os lados
+     — A oscilação horizontal é tão grande que a mira "dança" na tela
+     — Mesmo com compensação ativa de recuo, é impossível manter
+       o spray centralizado após o 6º tiro
+
+     Resultado: ~60% das balas do carregador são DESPERDIÇADAS em
+     sprays longos. A VSR-2 PRECISA ser atirada em bursts curtos.
+
+1.3. BURST DISCIPLINE — A CHAVE DA VSR-2
+     A VSR-2 DEVE ser atirada em bursts de 4-5 tiros:
+     — 4 tiros a 900 RPM = 200ms de burst (praticamente instantâneo)
+     — Dentro de 200ms, a Fase 1 ainda domina e os tiros ficam no alvo
+     — Após o burst, SOLTE o gatilho e deixe a mira recuperar
+     — Repita
+
+     Com 30 balas a 4-5 por burst: 6-7 bursts por carregador.
+     Se cada burst mata 1 inimigo: 6-7 kills por carregador.
+     Se fizer sprays longos: ~3 kills por carregador (muitos misses).
+
+     A VSR-2 é a AR que MAIS PUNE sprays longos e MAIS RECOMPENSA
+     bursts disciplinados.
+
+
+PARTE 2: ROTAS DE BUILD
+--------------------------
+
+ROTA 1 — RUSH / CQC (0-20m) — "A PREDADORA" ★ RECOMENDADA
+Objetivo: Maximizar a cadência de 900 RPM e hipfire 47 em combate fechado
+
+A VSR-2 é devastadora no CQC. 900 RPM + hipfire 47 = devastação.
+
+Build sugerida (Pick 100):
+  Cano Básico 18              10 pts (ou Cano de Fábrica 15 pts)
+  Esconde-Flash              10 pts
+  Empunhadura Dobrável       10 pts
+  Invólucro de Polímero      10 pts (strafe x0,70)
+  FMJ Padrão                  5 pts
+  Carregador Padrão           5 pts
+  ─────────────────────────────
+  Total: 50 pts (sobram 50 pts!)
+
+Com o Polímero (strafe x0,70), a VSR-2 em ADS tem mobilidade de SMG.
+O hipfire 47 permite duelos sem mira. E a cadência de 900 RPM garante
+que QUALQUER tiro que acerte cause dano massivo em fração de segundo.
+
+ROTA 2 — FIELD CONTROL / MÉDIO (20-54m) — "O DOMADOR"
+Objetivo: Domar a variação de 64,9° para médio alcance
+
+A variação de 64,9° é o inimigo número 1. Precisamos reduzi-la:
+
+Build sugerida (Pick 100):
+  Cano Estendido 20              5 pts (880 m/s!)
+  Compensador de Flash           20 pts (-25% vert)
+  Empunhadura Angular Fino       25 pts (-15% vert, -25% horiz)
+  FMJ Padrão                      5 pts
+  Carregador Rápido de 30        10 pts
+  ─────────────────────────────────
+  Total: 75 pts
+
+Com Comp. Flash + Angular Fino:
+— Recuo: 0,8° × 0,75 × 0,85 = 0,51° por tiro (excelente!)
+— Variação: 64,9° × 0,75 × 0,75 = 36,5° (variação muito controlada!)
+— Vel. Projétil: 880 m/s (velocidade de projétil muito alta)
+
+A VSR-2 domada vira uma AR de alta cadência com precisão de laser
+e velocidade de projétil absurda. É a build mais cara mas a mais
+poderosa quando montada.
+
+ROTA 3 — SNIPER SUPPORT / LONGO (54m+) — "NÃO RECOMENDADA"
+A VSR-2 é a PIOR AR para longo alcance:
+— Velocidade de 563 m/s (lenta = muito drop)
+— Variação de 64,9° (horizontal impossível a longa distância)
+— Cadência de 900 RPM (desperdiça balas a longa distância)
+
+Mesmo com o Cano Estendido (880 m/s), a variação de 64,9° torna
+tiros precisos a 54m+ extremamente difíceis. Outras ARs são
+infinitamente melhores para essa função.
+
+SE INSISTIR: use a mesma build da ROTA 2 com mira 4,00X+ e
+Ponta Oca para maximizar o dano de headshot. A VSR-2
+não é recomendada para essa função.
+
+
+PARTE 3: NOTA SOBRE AS IMAGENS DE RECUO
+-----------------------------------------
+As 4 imagens de trajetória de recuo na pasta mostram o spray visual
+da VSR-2 sem acessórios. A análise acima foi derivada dos valores
+numéricos de recuo (0,8°) e variação (64,9°), que devem mostrar:
+— Padrão vertical rápido nos primeiros tiros
+— Transição PRECOCE para serpentina horizontal EXTREMA
+— Dispersão muito ampla na Fase 2 — confirmação visual da variação

@@ -1,0 +1,4 @@
+node_modules/
+*.db
+redsec_backup.json
+.vscode/

@@ -1,0 +1,33 @@
+SVDM — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+======================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO CENTRALIZADOR RÁPIDO
+     — Apresenta recuo vertical forte de 1,2° por disparo, gerando um pulo visual perceptível na mira a cada clique de gatilho.
+     — No entanto, a variação horizontal é moderada (45,0°) e a arma possui uma excelente velocidade de recuperação visual (re-centering speed), fazendo o retículo retornar para a posição inicial quase instantaneamente se o jogador cadenciar os disparos.
+     — O recuo acumula e desvia lateralmente apenas se o jogador disparar no limite máximo de cadência de 300 RPM de forma descuidada.
+
+1.2. CONCLUSÃO PRÁTICA
+     A SVDM recompensa a precisão de gatilho cadenciado. Ideal para combates de média/longa distância onde rajadas precisas de 3 disparos eliminam o alvo de forma rápida.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA DMR
+------------------------------------------------
+A SVDM destaca-se pela excelente consistência linear (3 BTK a qualquer distância) e excelente capacidade de conversão para tiros de 2 BTK com o carregador de 20 projéteis de alto calibre.
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "2-TAP LETAILIDADE" (Dano Máximo / Combate Médio)
+     • Cano: Cano Curto de 550 MM De Fábrica — 15 pts
+     • Carregador: Carregador de 20 Projéteis — 45 pts
+     • Mira: Mira holográfica tática — 10 pts
+     — Objetivo: Alcançar 52 de dano base para garantir eliminações com 2 tiros no peito (2 BTK) a curta distância, utilizando o cano curto para mitigar o coice vertical (1,02°).
+
+3.2. BUILD "ATIRADOR DE FLANCO ÁGIL" (Mobilidade CQC / Média)
+     • Cano: Cano Leve de 565 MM — 20 pts
+     • Carregador: Carregador Rápido de 10 Projéteis — 10 pts
+     — Objetivo: Reduzir o tempo de ADS para 200 ms e recarga rápida para 1,800s, com mobilidade de 64. Transforma a SVDM em um rifle tático extremamente dinâmico e veloz.

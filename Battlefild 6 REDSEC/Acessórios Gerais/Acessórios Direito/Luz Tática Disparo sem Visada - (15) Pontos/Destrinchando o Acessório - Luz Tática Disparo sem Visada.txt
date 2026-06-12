@@ -1,0 +1,63 @@
+LUZ TÁTICA DISPARO SEM VISADA — (15) PONTOS
+=============================================
+Pasta: Acessórios Gerais › Acessórios Direito
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Luz de alta intensidade ativada automaticamente ao disparar sem mirar. Melhora
+significativamente a precisão e dispersão do tiro no quadril (hip-fire)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Luz Tática para Disparo sem Visada é o acessório definitivo de cano direito para
+builds agressivas e focadas em "Run & Gun" (correr e atirar da cintura):
+
+2.1. PRECISÃO EXTREMA NO HIP-FIRE (Tiro no Quadril)
+     Diferente da lanterna comum que atua na recuperação, este acessório reduz
+     diretamente o diâmetro (cone) inicial da dispersão do hip-fire.
+     — Seus disparos sem mirar saem consideravelmente mais centralizados.
+     — Aumenta a consistência e a área de acerto efetiva em CQB de 0 a 15 metros,
+       permitindo duelos rápidos sem a necessidade de gastar tempo entrando em ADS.
+
+2.2. ATIVAÇÃO INTELIGENTE (Auto-On ao Atirar)
+     Para mitigar o risco de revelar a posição constantemente, a luz de alta intensidade
+     só é ligada automaticamente quando você pressiona o gatilho sem mirar:
+     — Durante o movimento ou posicionamento tático (com a luz apagada), você permanece oculto.
+     — No momento em que inicia o combate sem visar, o feixe acende instantaneamente,
+       cegando e ofuscando a visão do oponente na linha de tiro.
+
+2.3. Risco Crítico de Combate ⚠️
+     Ao atirar, o clarão contínuo emitido pela luz tática faz de você um farol brilhante,
+     facilitando que outros inimigos ao redor localizem seu posicionamento e façam
+     fogo de cobertura para ajudar o aliado sob ofuscamento.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Precisão de Mira (ADS): Neutra (sem bônus de estabilidade ou zoom)
+— Tempo de ADS: Sem penalidades
+— Recuo Vertical/Horizontal: Sem alterações
+— Velocidade do Projétil: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ SMGs e ARs ágeis focadas em combate corpo a corpo tático em ambientes confinados
+✔ Combinação perfeita com o Supressor para Curta Distância (CQB) para criar uma build
+  totalmente letal no hip-fire sem revelar a posição antes do primeiro tiro
+✔ Estilos de jogo reativos e agressivos em corredores e escadarias (Fort Lyndon)
+
+✘ Não utilize em fuzis de precisão (DMR/Sniper) ou armas de longa distância
+✘ Evite se você joga exclusivamente em modo ADS (use a Luz Tática Mirada no lugar)
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DIREITOS
+----------------------------------------------
+   Acessório                             | Custo | Efeito Visual        | Benefício Balístico    | Visibilidade Inimiga
+   --------------------------------------|-------|----------------------|------------------------|----------------------
+   Luz Tática Mirada                     |  5 pt | Ofuscamento em ADS   | Redução de Tremor ADS  | Alta (apenas ao mirar)
+   Lanterna                              | 10 pt | Ofuscamento Contínuo | Recuperação de Hip-Fire | Altíssima (Contínua)
+   Luz Tática Disparo sem Visada         | 15 pt | Ofuscamento no Hip   | Precisão de Hip-Fire   | Média-Alta (em disparo)

@@ -1,0 +1,50 @@
+COMPARATIVO - CANO CRIO (20 PONTOS) vs CANOS EXISTENTES - USG-90
+
+=== CANO CRIO (20 PONTOS) ===
+- Custo: 20 Pontos
+- Efeito Principal: Redução de calor máxima, Cadência +5%
+- Tipo: Cano Criogênico
+- Vantagem: Permite disparos prolongados sem overheating, aumenta DPS sustentado
+
+=== CANOS EXISTENTES NA USG-90 ===
+
+1. Cano EXT. Pesado 407mm (10pts)
+   - Vel +30% (520 m/s), Recuo Vert -15% (0.51°), ADS +16ms, Mob -2
+   - Foco: Velocidade + controle de recuo
+
+2. Cano Pesado 264mm (10pts)
+   - Variação -15% (34.0°), Controle +3 (61)
+   - Foco: Controle de recuo
+
+3. Cano Leve 264mm (20pts)
+   - Mobilidade +4 (72), ADS Strafe +10.6% (x0.83), ADS -12ms (155ms)
+   - Foco: Mobilidade
+
+=== ANÁLISE COMPARATIVA ===
+
+CUSTO-BENEFÍCIO:
+- Cano Crio (20pts) vs Cano Leve (20pts): Mesmo custo, focos diferentes
+  * Crio: DPS sustentado (cadência +5%)
+  * Leve: Mobilidade
+
+- Cano Crio (20pts) vs Canos de 10pts: Custo maior
+  * Crio: Suppressão prolongada
+  * EXT. Pesado: Velocidade + controle
+  * Pesado: Controle puro
+
+USO IDEAL:
+- Cano Crio: Suppressão prolongada, combate contra múltiplos alvos
+- Cano EXT. Pesado: Engajamentos de média distância com controle
+- Cano Pesado: Controle de recuo puro
+- Cano Leve: Rush e mobilidade
+
+RECOMENDAÇÃO:
+- Para builds de suppressão: Cano Crio
+- Para builds de controle: Cano EXT. Pesado ou Pesado
+- Para builds de rush: Cano Leve
+
+=== IMPACTO NO META ===
+- USG-90 já tem cadência alta (900 RPM)
+- Cano Crio aumenta para ~945 RPM (900 * 1.05)
+- Carregador de 50 projéteis + cadência alta = suppressão devastadora
+- Sinergia com empunhaduras de controle e bocais de supressor

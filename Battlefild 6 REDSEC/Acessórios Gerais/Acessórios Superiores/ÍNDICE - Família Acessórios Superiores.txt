@@ -1,0 +1,55 @@
+ÍNDICE GERAL — FAMÍLIA: ACESSÓRIOS SUPERIORES (LAZERS)
+=======================================================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+Total de lasers documentados: 6
+Sistema de custo: Pick 100 (pontos por acessório equipado)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TABELA COMPARATIVA DE MIRAS LASER
+══════════════════════════════════════════════════════════════════════════════════════════════════
+ # | Laser                 | Pts | Foco Principal         | Intensidade Bônus  | Visível ao Inimigo
+---|-----------------------|-----|------------------------|--------------------|--------------------
+ 1 | Laser Vermelho        | 10  | Tiro sem Mirar (Hip)   | + Leve             | ✘ Não (Furtivo)
+ 2 | 5 MW Laser Verde      | 10  | Tiro sem Mirar (Hip)   | ++ Moderado        | ✔ Sim (Ponto na parede)
+ 3 | 50 MW Lazer Violeta   | 10  | Mira (ADS) em Movimento| ++ Moderado        | ✘ Não (Furtivo)
+ 4 | 50 MW Laser Verde     | 20  | Tiro sem Mirar (Hip)   | +++ Alto           | ✔ Sim (Feixe + Ponto)
+ 5 | 50 MW Laser Azul      | 20  | ADS + Hip-fire Inicial | ++ Híbrido         | ✔ Sim (Feixe + Ponto)
+ 6 | 120 MW Laser Azul     | 30  | Mira (ADS) em Movimento| ++++ Extremo       | ✔ Sim (Feixe forte)
+══════════════════════════════════════════════════════════════════════════════════════════════════
+
+Legenda:
+  ✔ Sim = O feixe de laser e/ou ponto de mira na parede são visíveis para inimigos (revela posição).
+  ✘ Não = O feixe e ponto de mira são visíveis apenas para o próprio jogador (100% de discrição).
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GUIA DE ESCOLHA RÁPIDA — QUAL LASER USAR?
+══════════════════════════════════════════
+
+► QUERO JOGAR COM TOTAL FURTIVIDADE (SEM REVELAR POSIÇÃO):
+    → Foco em Tiro Livre (Hip-fire): Use Laser Vermelho (10 pts)
+    → Foco em Mira Óptica (ADS): Use 50 MW Lazer Violeta (10 pts)
+
+► MEU FOCO É CORRER E ATIRAR (HIP-FIRE AGRESSIVO):
+    → Orçamento básico (10 pts): Use 5 MW Laser Verde
+    → Orçamento premium (20 pts): Use 50 MW Laser Verde (Máxima dispersão reduzida)
+
+► SOU UM ATIRADOR DE ADS EM MOVIMENTO (STRAFE DUELING):
+    → Furtividade + Custo-benefício (10 pts): Use 50 MW Lazer Violeta (Invisível)
+    → Estabilidade Extrema (30 pts): Use 120 MW Laser Azul (Alta visibilidade, mas estabilização máxima)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CONTROLE MANUAL DE LAZERS (TECLA "T")
+=======================================
+Todos os acessórios de laser e lanterna compartilham a mesma tecla de ativação rápida in-game:
+  • Tecla padrão de atalho: "T" (alterna entre Ligado/Desligado).
+  • Quando desligado manualmente, o laser para de projetar o feixe (ficando invisível aos inimigos),
+    mas você perde temporariamente todos os bônus balísticos associados até ativá-lo novamente.
+
+Fonte: Patch Notes 1.3.1.5 (22/05/2026) + Comunidade Steam + Reddit r/Battlefield6

@@ -1,0 +1,52 @@
+ÍNDICE GERAL — FAMÍLIA: ACESSÓRIOS DIREITOS
+=============================================
+Pasta: Acessórios Gerais › Acessórios Direito
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+Total de acessórios documentados: 3
+Sistema de custo: Pick 100 (pontos por acessório equipado)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TABELA COMPARATIVA DA CATEGORIA (TRILHO DIREITO)
+══════════════════════════════════════════════════════════════════════════════════════════════════
+ # | Acessório                     | Pts | Modo Ativação    | Efeito Balístico       | Ofuscamento Inimigo
+---|-------------------------------|-----|------------------|------------------------|---------------------
+ 1 | Luz Tática Mirada             |  5  | Ao Mirar (ADS)   | ↓ Tremor (Idle Sway)   | Ativo em mira
+ 2 | Lanterna                      | 10  | Contínuo (Manual)| ↑ Recuperação Hip-fire | Ativo constante
+ 3 | Luz Tática Disparo sem Visada | 15  | Ao Disparar (Hip)| ↑ Precisão Hip-fire    | Ativo ao atirar
+══════════════════════════════════════════════════════════════════════════════════════════════════
+
+Legenda:
+  ✔ Ativo = O feixe brilha projetando luz para frente e ofuscando a visão dos alvos atingidos.
+  ↑ Melhora / Aumenta    |    ↓ Reduz / Piora    |    = Neutro (sem alteração)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GUIA DE ESCOLHA RÁPIDA — QUAL ACESSÓRIO DIREITO USAR?
+══════════════════════════════════════════════════════
+
+► MEU FOCO É COMBATE REATIVO CQB (Corrida e Tiro Sem Mirar):
+    → Use Luz Tática Disparo sem Visada (15 pts) — Melhora o diâmetro da dispersão do hip-fire e
+      só ativa a luz tática ao atirar, evitando que você seja visto de antemão.
+
+► MEU ESTILO DE JOGO É COM MIRA METÓDICA (ADS constante a média distância):
+    → Use Luz Tática Mirada (5 pts) — Estabiliza a arma em mira e custa extremamente pouco (5 pts),
+      ideal para completar builds que estouraram o orçamento de pontos.
+
+► SOU SUPORTE OU INVASOR DE AMBIENTES (Iluminação e Ofuscamento Geral):
+    → Use Lanterna (10 pts) — Ofuscamento constante e manual, muito útil para avanços rápidos
+      em conjunto com o squad para neutralizar defensores e usuários de mira térmica.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COMPORTAMENTO TÁTICO & TECLA DE ATALHO ("T")
+==============================================
+Todos os acessórios de iluminação e lanterna podem ser controlados manualmente in-game:
+  • Tecla padrão de atalho: "T" (alterna entre Ligado/Desligado).
+  • Ao desligar, você desativa tanto o feixe visual quanto os bônus estatísticos do acessório.
+  • Recomendado desligar ao realizar movimentações em rotas de flanqueamento furtivo.
+
+Fonte: Patch Notes 1.3.1.5 (22/05/2026) + Comunidade Steam + Reddit r/Battlefield6

@@ -1,0 +1,26 @@
+DRS-AIR — CANO PESADO DE 16.5 POLEGADAS (10 PONTOS)
+===================================================
+Pasta: Classes de Armas › ML › DRS-AIR › Acessórios para  DRS-AIR › Acessórios especificos da DRS-AIR › Cano › Canos personalizado especificos para DRS-AIR › Cano Pesado de 16.5 — (10) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano reforçado que reduz o recuo da arma ao custo de velocidade de mira."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. CONTROLE DE RECUO MELHORADO
+     — Recuo Vertical: 0,8° → 0,68° (-15%)
+     — Variação de Recuo Horizontal: 52,0° → 46,8° (-10%)
+     Melhora o controle geral do recuo para rajadas contínuas mais estáveis.
+
+2.2. PENALIDADE DE VELOCIDADE DE MIRA
+     — Tempo de ADS: 280 ms → 305 ms (+25 ms)
+     Exige posicionamento mais defensivo e antecipação.
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Recomendado para builds de suporte e defesa de posição, onde a estabilidade de tiro é mais importante que a agilidade de entrada em mira.

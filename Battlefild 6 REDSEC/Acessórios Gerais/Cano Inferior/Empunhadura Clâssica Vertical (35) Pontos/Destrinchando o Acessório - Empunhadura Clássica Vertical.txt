@@ -1,0 +1,60 @@
+EMPUNHADURA CLÁSSICA VERTICAL — (35) PONTOS
+============================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura vertical robusta tradicional. Melhora significativamente o controle
+do recuo vertical. Penaliza moderadamente a dispersão (spread) ao mirar em movimento."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura Clássica Vertical é a escolha de força bruta para travar o coice vertical:
+
+2.1. REDUÇÃO SEVERA DE RECUO VERTICAL ✔
+     Ao contrário da 6H64 que equilibra os dois eixos, a Clássica canaliza toda a sua eficiência
+     no eixo Y:
+     — Reduz severamente o recuo vertical, tornando fuzis pesados fáceis de controlar
+       mesmo em rajadas contínuas muito longas.
+     — A retícula de mira praticamente não "escala" verticalmente.
+
+2.2. PENALIDADE MODERADA DE DISPERSÃO EM MOVIMENTO ⚠️
+     O peso estrutural desse acessório rígido no cano inferior afeta negativamente a precisão
+     quando você se move mirando:
+     — O diâmetro do spread (bloom) sob ADS aumenta consideravelmente se você disparar caminhando
+       ou fazendo strafe lateral.
+     — Exige posicionamento firme (atirar parado ou agachado) para garantir a eficiência máxima do tiro.
+
+2.3. CUSTO ELEVADO (35 Pontos)
+     Consumir 35 pontos exige planejamento cuidadoso do seu loadout Pick 100, já que restam menos
+     pontos para outras áreas de performance.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Recuo Horizontal: Sem alterações (não atua de forma direta no desvio lateral)
+— Tempo de Entrada em ADS: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Armas com cadência altíssima ou calibre pesado que possuem recuo vertical violento de fábrica
+✔ Combates a distâncias maiores onde você pode atirar parado ou agachado a partir de coberturas
+✔ Para jogadores que têm dificuldade em compensar o recuo vertical arrastando o controle/mouse
+
+✘ Não use se você atira constantemente em movimento lateral tático (strafe)
+✘ Evite se você precisa economizar pontos para carregar acessórios de bocal ou carregador premium
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Recuo Vert. | Recuo Horiz. | ADS Speed | Precisão em ADS Mov.
+   ----------------------------|-------|-------------|--------------|-----------|----------------------
+   Empunhadura Slim            | 15 pt | Neutro      | ↓ Reduz      | = Neutro  | = Neutro
+   Empunhadura 6H64 Vertical   | 20 pt | ↓ Reduz     | ↓ Reduz      | = Neutro  | ⚠️ Piora Leve
+   Empunhadura Clássica Vert.  | 35 pt | ↓↓↓ MÁXIMO  | Neutro       | = Neutro  | ⚠️ Piora Moderada
+   Empunhadura Perfil Discreto | 45 pt | ↓ Reduz     | Neutro       | ↑ Aumenta | = Neutro

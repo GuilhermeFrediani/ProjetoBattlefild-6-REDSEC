@@ -1,0 +1,24 @@
+SGX — CANO CURTO DE 4.5 POLEGADAS (15 PONTOS)
+=============================================
+Pasta: Classes de Armas › SMT › SGX › Acessórios para SGX › Acessórios especificos da SGX › Cano › Canos personalizado especifico para SGX › Cano Curto de 4.5 - (15) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano reduzido que melhora a mobilidade geral e a velocidade de corrida da arma ao custo de velocidade balística."
+
+
+2. ENGENHARIA E IMPACTO
+------------------------
+2.1. MOBILIDADE E ADS MELHORADOS ✔
+     — Mobilidade: 68 → 71 (+3)
+     — Tempo de ADS: 167 ms → 150 ms (-17 ms), entrada em mira mais rápida para CQC.
+
+2.2. PENALIDADE BALÍSTICA
+     — Velocidade do Projétil: 380 m/s → 323 m/s (-15%), irrelevante em CQC fechado.
+
+
+3. ANÁLISE E USO
+------------------
+✔ Perfeito para builds de CQC ultra agressivas e ambientes fechados, onde a velocidade de mira e mobilidade são mais importantes que velocidade de projétil.

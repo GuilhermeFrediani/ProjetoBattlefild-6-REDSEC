@@ -1,0 +1,88 @@
+QBZ-192 — FICHA TÉCNICA E ESTATÍSTICA DETALHADA Sem Acessórios
+==========================================================
+Pasta: Classes de Armas › Carabinas › QBZ-192 › Métricas e Estátisticas Base da arma sem Acessórios
+Última revisão: Patch 1.3.1.5 — 22/05/2026 (Temporada 3)
+Estado da arma: Baseline Estável (sem alterações diretas no Patch 1.3.1.5)
+
+
+1. MÉTRICAS BALÍSTICAS E LETAIS
+-------------------------------
+1.1. DAN (Dano Base): 25 (Curta Distância)
+     — Garante letalidade em exatamente 4 tiros no peito (4 Bullets-to-Kill / BTK) contra alvos de 100 de vida padrão a curta distância.
+
+1.2. DANO DE LONGA DISTÂNCIA: 14 (Piso Mínimo)
+     — O dano decai progressivamente para 14 em longas distâncias.
+     — Garante letalidade em exatamente 8 tiros no peito (8 BTK) em combates distantes sem o auxílio de modificadores.
+
+1.3. MULTIPLICADOR HEADSHOT: x1,34
+     — Aplica 25 x 1,34 = 33,5 de dano por tiro na cabeça (efetivamente 34 na prática).
+
+1.4. CAD (Cadência de Disparo): 771 RPM
+     — Cadência confiável de 771 RPM. Oferece excelente balanço entre DPS no CQC e controle de rajadas. Esvazia o carregador padrão de 30 balas em aproximadamente 2,33 segundos.
+
+1.5. ALCANCE 3D (Queda de Dano Máximo): 54 metros
+     — Retém o dano máximo de 25 até 54 metros de distância linear.
+
+1.6. ALCANCE 2D (Precisão Balística Mecânica): 150 metros
+     — Limite da trajetória física da bala.
+
+1.7. VELOCIDADE DO PROJÉTIL: 644 m/s (Física de Bala)
+     — Velocidade balística inicial sólida para a classe de carabinas, oferecendo consistência média-longa.
+
+1.8. MULTIPLICADOR COLATERAL: x0,75
+     — Penetração de corpos padrão da classe (retém 75% do dano).
+
+
+2. MANUSEIO E MOBILIDADE
+------------------------
+2.1. TEMPO DE ADS (Entrada em Mira): 200 ms
+     — Entrada de mira ágil de 200 ms, padrão ágil de carabina.
+
+2.2. RECUPERAÇÃO DE CORRIDA (Sprint-to-Fire): 133 ms
+     — Transição rápida de corrida para disparo em 133 ms.
+
+2.3. VELOCIDADE EM ADS (ADS Strafe Speed): x0,67
+     — Velocidade de caminhada lateral sob mira retida em ótimos 67%.
+
+2.4. CARREGADOR E TEMPO DE RECARGA TÁTICA: 30 Projéteis / 2,567 segundos
+     — Carregador padrão de 30 projéteis.
+     — Recarga tática rápida de 2,567 segundos.
+
+2.5. MOBILIDADE GERAL (Escala 0–100): 60
+     — Excelente agilidade geral e velocidade de movimento.
+
+
+3. PRECISÃO, DISPERSÃO E RECUO
+-------------------------------
+3.1. DISPARO SEM VISADA (Hipfire - Escala 0–100): 47
+     — Dispersão tática de quadril estreita e confiável.
+
+3.2. PRECISÃO BASE (Spread / Bloom - Escala 0–100): 31
+     — Excelente precisão mecânica inicial.
+
+3.3. CONTROLE DE RECUO (Escala 0–100): 38
+     — Controle moderado de recuo base.
+
+3.4. FORÇA DE RECUO VERTICAL: 0,8° por disparo
+     — Coice vertical de 0,8° por tiro.
+
+3.5. VARIAÇÃO DE RECUO HORIZONTAL: 23,5°
+     — Desvio lateral controlado de 23,5° com tendência de recuo predominantemente vertical.
+
+
+4. MECÂNICAS TÁTICAS EXCLUSIVAS
+--------------------------------
+4.1. ATRASO NA REGENERAÇÃO DE VIDA INIMIGA: 5,0 segundos
+     — Bloqueio de cura por 5,0 segundos.
+
+4.2. RECARGA EM MIRA ABERTA: NÃO
+     — Necessita sair da mira aberta para concluir a recarga.
+
+
+5. ANÁLISE DA CONFIGURAÇÃO DE FÁBRICA (Consumo de 25 Pontos)
+-------------------------------------------------------------
+A QBZ-192 Carabina vem equipada de fábrica com:
+5.1. CANO DE FÁBRICA 10.5 — BÁSICO (10 Pontos)
+5.2. CARREGADOR PADRÃO DE 30 PROJÉTEIS — PADRÃO (5 Pontos)
+5.3. MIRA ABERTA PADRÃO — MIRA (5 Pontos)
+5.4. MUNIÇÃO PADRÃO FMJ — MUNIÇÃO (5 Pontos)

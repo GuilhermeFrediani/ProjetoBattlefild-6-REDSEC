@@ -1,0 +1,55 @@
+EMPUNHADURA COM NERVURA — (20) PONTOS
+======================================
+Pasta: Acessórios Gerais › Cano Inferior
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Empunhadura de cano inferior com padrão frisado e ranhuras antiderrapantes.
+Melhora moderadamente a precisão e controle geral ao atirar sem mirar (hip-fire)."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Empunhadura com Nervura (Ribbed Grip) é o acessório básico de cano inferior
+destinado a aprimorar as capacidades de tiro livre de forma equilibrada:
+
+2.1. MELHORIA MULTIFUNCIONAL NO HIP-FIRE (Tiro no Quadril) ✔
+     As ranhuras táticas profundas garantem um manuseio mais firme do cano quando a arma
+     não está apoiada na bochecha/ombro (ADS):
+     — Melhora a precisão do hip-fire ao reduzir o diâmetro inicial da retícula.
+     — Aumenta a velocidade de recuperação da dispersão (bloom recovery) do hip-fire após cessar o disparo.
+     — Ideal para garantir rajadas eficientes de curto alcance em momentos de surpresa.
+
+2.2. COMPARATIVO DE CUSTO-BENEFÍCIO (20 Pontos)
+     Ela serve como uma alternativa de trilho inferior ao laser vermelho (10 pts) ou
+     ao laser verde 50 MW (20 pts). A grande vantagem é que, por estar posicionada no
+     cano inferior, ela NÃO projeta feixes visíveis para os inimigos, sendo 100% furtiva.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Precisão ao Mirar (ADS): Sem alterações ou penalidades de bloom
+— Recuo Vertical/Horizontal: Sem alterações
+— Tempo de Entrada em ADS: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Builds furtivas (com silenciadores) que querem bônus de hip-fire sem o risco de
+  usar lasers que revelam a posição nas paredes
+✔ SMGs ou ARs de combate próximo em mapas fechados (Fort Lyndon)
+
+✘ Não recomendado se você joga exclusivamente no modo ADS a médias e longas distâncias
+✘ Evite se o recuo vertical/horizontal for a prioridade de ajuste da sua arma
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS DE CANO INFERIOR
+------------------------------------------------------
+   Empunhadura                 | Custo | Recuo Vert. | Recuo Horiz. | Hip-fire   | Visibilidade Inimiga
+   ----------------------------|-------|-------------|--------------|------------|---------------------
+   Empunhadura Slim            | 15 pt | Neutro      | ↓ Reduz      | Neutro     | ✘ Nenhuma (Furtivo)
+   Empunhadura Com Nervura     | 20 pt | Neutro      | Neutro       | ↓ Melhora  | ✘ Nenhuma (Furtivo)
+   Empunhadura 6H64 Vertical   | 20 pt | ↓ Reduz     | ↓ Reduz      | Neutro     | ✘ Nenhuma (Furtivo)
+   Empunhadura Perfil Discreto | 45 pt | ↓ Reduz     | Neutro       | Neutro     | ✘ Nenhuma (Furtivo)

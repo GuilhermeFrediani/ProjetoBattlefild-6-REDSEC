@@ -1,0 +1,38 @@
+SGX — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+======================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO DIAGONAL OSCILANTE
+     — A variação de recuo horizontal de 45,5° puxa diagonalmente para a direita após os primeiros 3 a 5 disparos.
+     — O coice vertical inicial de 0,65° por disparo acumula moderadamente.
+     — A cadência de 850 RPM cria uma dispersão intermediária entre a CZEA1 (981 RPM) e a MP5A3 (771 RPM).
+
+1.2. CONCLUSÃO PRÁTICA
+     O recuo da SGX exige um leve puxão para baixo e para a esquerda durante disparos contínuos. É uma curva de aprendizado média, muito estável se utilizada em rajadas controladas de até 8 projéteis em médias distâncias.
+
+
+2. COMPARATIVO COM OUTRAS SMTs
+-------------------------------
+     Arma    | Cadência | Recuo Vert. | Variação Horiz. | Controle
+     ---------|----------|-------------|-----------------|----------
+     CZEA1   | 981 RPM  | 0,7°        | 59,1°           | 50
+     KV9     | 1080 RPM | 0,5°        | 57,6°           | 62
+     MP5A3   | 771 RPM  | 0,6°        | 33,2°           | 53
+     SGX     | 850 RPM  | 0,65°       | 45,5°           | 56
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "STAY-AGILE TÁTICO" (Foco em Mobilidade e Flanco)
+     • Cano: Cano Curto de 4.5 — 15 pts
+     • Carregador: Carregador Padrão Rápido de 30 Projéteis — 10 pts
+     • Mira: Mira holográfica básica — 10 pts
+     — Objetivo: Entrada de mira (ADS) de 150 ms combinada com recarga super rápida de 1,980s. Mobilidade elevada para 71. Ideal para rush agressivo e flancos.
+
+3.2. BUILD "EQUILÍBRIO E CONTROLE" (Foco em Precisão e Médias Distâncias)
+     • Cano: Cano Leve de 6 — 20 pts
+     • Carregador: Carregador de 36 Projéteis — 15 pts
+     — Objetivo: Reduzir a variação horizontal para 39,2° e ter 36 balas. Estabilidade excelente com volume de fogo ideal para confrontos sustentados.

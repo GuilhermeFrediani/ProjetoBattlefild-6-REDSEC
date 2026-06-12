@@ -1,0 +1,90 @@
+KTS-100 — CANOS PERSONALIZADOS ESPECÍFICOS
+===========================================
+
+1. CANO EXT. PESADO 508MM MK8 — (5) PONTOS
+-------------------------------------------
+Descrição oficial: "Cano pesado estendido que melhora a velocidade do projétil e o controle vertical, ao custo de velocidade de mira."
+
+TABELA COMPARATIVA:
+     Métrica              | KTS-100 Base  | + Cano EXT. MK8       | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 720 m/s       | ▲ 936 m/s (+30%)      | Velocidade balística ultra rápida
+     Recuo Vertical       | 0,7°          | ▼ 0,60° (-14,3%)      | Coice vertical reduzido
+     Tempo de ADS         | 280 ms        | ⚠️ 305 ms (+25 ms)     | Entrada em mira mais lenta
+
+ANÁLISE: Transforma a KTS-100 em uma excelente opção de laser balístico a longas distâncias, com velocidade de projétil superando a marca de 900 m/s. Excelente custo-benefício por apenas 10 pontos.
+
+
+2. CANO CURTO 330MM MK3 — (15) PONTOS
+-------------------------------------
+Descrição oficial: "Cano compacto e aliviado para maior mobilidade geral ao custo de velocidade balística."
+
+TABELA COMPARATIVA:
+     Métrica              | KTS-100 Base  | + Cano Curto MK3      | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 48            | ▲ 52 (+4)             | Movimentação ligeiramente melhor
+     Tempo de ADS         | 280 ms        | ▼ 250 ms (-30 ms)     | Mira mais reativa
+     Veloc. do Projétil   | 720 m/s       | ▼ 612 m/s (-15%)      | Perda de velocidade balística
+
+ANÁLISE: Recomendado para jogadores que desejam usar a KTS-100 de forma mais móvel, reduzindo o tempo de ADS para 250 ms.
+
+
+KTS-100 — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+==================================================
+
+1. CARREGADOR DE 45 PROJÉTEIS — (5) PONTOS
+------------------------------------------
+Descrição oficial: "Carregador tático reduzido que diminui o peso e melhora a agilidade de movimento geral da metralhadora."
+
+TABELA COMPARATIVA:
+     Métrica              | KTS-100 Base  | + Carregador de 45     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 60            | ▼ 45 (-15)             | Menor capacidade de fogo
+     Mobilidade           | 48            | ▲ 52 (+4)              | Aumento significativo de agilidade
+     Tempo de Recarga     | 3,450 s       | ▼ 2,900 s (-550 ms)    | Recarga muito mais veloz
+     ADS Strafe Speed     | x0,50         | ▲ x0,56 (+12%)         | Caminhada lateral mais rápida
+
+ANÁLISE: Uma conversão extremamente recomendada para transformar a KTS-100 em um fuzil de assalto de tambor leve. Sacrifica 15 projéteis em troca de excelente mobilidade e recarga abaixo dos 3 segundos.
+
+
+2. CARREGADOR DE 45 PROJÉTEIS RÁPIDO — (10) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador reduzido de recarga rápida tática com sistema de puxador rápido (mag pull)."
+
+TABELA COMPARATIVA:
+     Métrica              | KTS-100 Base  | + Carregador 45 Rápido | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 60            | ▼ 45 (-15)             | Menor capacidade de fogo
+     Tempo de Recarga     | 3,450 s       | ▼ 2,450 s (-1,000 ms)  | Recarga 29% mais rápida (1 segundo a menos)
+     Mobilidade           | 48            | ▲ 51 (+3)              | Melhor agilidade geral
+     Sprint-to-Fire       | 200 ms        | ⚠️ 210 ms (+10 ms)     | Leve impacto na corrida
+
+ANÁLISE: A melhor opção para quem quer dinamismo e recargas ultra rápidas (reduzidas em 1 segundo completo), permitindo manter a KTS-100 ativa no combate contínuo.
+
+
+3. CARREGADOR DE 50 PROJÉTEIS — (5) PONTOS
+------------------------------------------
+Descrição oficial: "Carregador intermediário que equilibra capacidade e agilidade."
+
+TABELA COMPARATIVA:
+     Métrica              | KTS-100 Base  | + Carregador de 50     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 60            | ▼ 50 (-10)             | Leve redução de capacidade
+     Mobilidade           | 48            | ▲ 50 (+2)              | Leve ganho de agilidade
+     Tempo de Recarga     | 3,450 s       | ▼ 3,100 s (-350 ms)    | Recarga ligeiramente melhor
+
+ANÁLISE: Um meio-termo conservador para quem quer um pouco mais de mobilidade sem abrir mão de um grande volume de fogo.
+
+
+4. CARREGADOR DE 60 PROJÉTEIS — (10) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador padrão aprimorado com design ergonômico para melhorias sutis de recarga."
+
+TABELA COMPARATIVA:
+     Métrica              | KTS-100 Base  | + Carregador de 60     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 60            | 60 (igual)             | Mesma capacidade máxima
+     Tempo de Recarga     | 3,450 s       | ▼ 3,250 s (-200 ms)    | Leve redução no tempo de recarga
+     Mobilidade           | 48            | 48 (igual)             | Sem alteração
+
+ANÁLISE: Custo de 10 pontos apenas para obter uma redução sutil de 200 ms no tempo de recarga tática do tambor de 60 projéteis.

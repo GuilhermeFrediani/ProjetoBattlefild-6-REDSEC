@@ -1,0 +1,76 @@
+SVDM — CANOS PERSONALIZADOS ESPECÍFICOS
+======================================
+
+1. CANO ESTENDIDO 620 MM CLÁSSICO — (5) PONTOS
+-----------------------------------------------
+Descrição oficial: "Cano longo de precisão clássica que maximiza a velocidade do projétil e estende a letalidade."
+
+TABELA COMPARATIVA:
+     Métrica              | SVDM Base     | + Cano Estendido 620mm| Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Veloc. do Projétil   | 800 m/s       | ▲ 1000 m/s (+25%)     | Velocidade balística extrema, sem lead
+     Alcance 3D           | 75 m          | ▲ 90 m (+20%)         | Dano máximo mantido por mais tempo
+     Tempo de ADS         | 230 ms        | ⚠️ 250 ms (+20 ms)     | Entrada de mira ligeiramente mais lenta
+
+ANÁLISE: Excelente escolha para combates de longa distância. O projétil atinge 1000 m/s e o alcance estende-se para 90m com baixíssima penalidade de ADS.
+
+
+2. CANO CURTO DE 550 MM DE FÁBRICA — (15) PONTOS
+------------------------------------------------
+Descrição oficial: "Cano encurtado robusto que melhora o controle de recuo vertical."
+
+TABELA COMPARATIVA:
+     Métrica              | SVDM Base     | + Cano Curto 550mm    | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Recuo Vertical       | 1,2°          | ▼ 1,02° (-15%)        | Melhor estabilidade vertical
+     Veloc. do Projétil   | 800 m/s       | ▼ 760 m/s (-5%)       | Leve perda de velocidade balística
+     Tempo de ADS         | 230 ms        | 230 ms (igual)        | Sem alteração
+
+ANÁLISE: Excelente custo-benefício de 15 pontos para jogadores que sentem dificuldades com a subida vertical da arma, melhorando a velocidade de centralização de mira entre disparos.
+
+
+3. CANO LEVE DE 565 MM — (20) PONTOS
+------------------------------------
+Descrição oficial: "Cano estriado de design aliviado projetado para agilidade e strafe speed mirando."
+
+TABELA COMPARATIVA:
+     Métrica              | SVDM Base     | + Cano Leve 565mm     | Impacto
+     ---------------------|---------------|-----------------------|---------------------------
+     Mobilidade           | 58            | ▲ 61 (+3)             | Maior mobilidade geral
+     ADS Strafe Speed     | x0,60         | ▲ x0,68 (+13,3%)      | Esquiva lateral mais rápida mirando
+     Tempo de ADS         | 230 ms        | ▼ 210 ms (-20 ms)     | Entrada em mira mais veloz
+
+ANÁLISE: Custo de 20 pontos de build elevado, mas otimiza muito o manuseio da SVDM em distâncias curtas e médias, convertendo-a em uma DMR altamente móvel e reativa.
+
+
+SVDM — CARREGADORES PERSONALIZADOS ESPECÍFICOS
+===============================================
+
+1. CARREGADOR RÁPIDO DE 10 PROJÉTEIS — (10) PONTOS
+--------------------------------------------------
+Descrição oficial: "Carregador tático compacto de alta velocidade de recarga."
+
+TABELA COMPARATIVA:
+     Métrica              | SVDM Base     | + Carregador Rápido 10 | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▼ 10 (-20)             | Redução substancial de capacidade
+     Tempo de Recarga     | 2,600 s       | ▼ 1,800 s (-800 ms)    | Recarga extremamente veloz (sub-2s)
+     Mobilidade           | 58            | ▲ 64 (+6)              | Agilidade geral excelente
+     Tempo de ADS         | 230 ms        | ▼ 200 ms (-30 ms)      | Mira muito rápida
+
+ANÁLISE: Transforma a SVDM em um rifle tático extremamente leve. Sacrificar 20 projéteis compensa com velocidade de mira reduzida para 200 ms e recarga sub-2s.
+
+
+2. CARREGADOR DE 20 PROJÉTEIS — (45) PONTOS
+-------------------------------------------
+Descrição oficial: "Carregador de tambor de alta capacidade e balística aprimorada de letalidade."
+
+TABELA COMPARATIVA:
+     Métrica              | SVDM Base     | + Carregador de 20     | Impacto
+     ---------------------|---------------|------------------------|---------------------------
+     Carregador           | 30            | ▼ 20 (-10)             | Redução moderada de capacidade
+     Dano Base (DAN)      | 48            | ▲ 52 (+4)              | Letalidade ampliada (2 BTK CQC limpo)
+     Mobilidade           | 58            | ▼ 54 (-4)              | Perda de mobilidade geral
+     Tempo de Recarga     | 2,600 s       | ⚠️ 3,000 s (+400 ms)   | Recarga ligeiramente mais lenta
+
+ANÁLISE: Custo massivo de 45 pontos de build. No entanto, o ganho de dano para 52 permite eliminar inimigos com exatamente 2 tiros no peito (2 BTK) a curta distância de forma garantida (52 x 2 = 104), tornando a SVDM uma das armas mais letais do jogo a curta/média distância.

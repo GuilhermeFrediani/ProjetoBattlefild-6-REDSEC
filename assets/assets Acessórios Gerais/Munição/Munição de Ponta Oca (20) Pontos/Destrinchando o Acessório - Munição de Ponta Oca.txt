@@ -1,0 +1,55 @@
+MUNIÇÃO DE PONTA OCA — (20) PONTOS
+===================================
+Pasta: Acessórios Gerais › Munição
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Munição de penetração padrão com dano ligeiramente melhorado para tiros na cabeça."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+A Munição de Ponta Oca (Hollow Point) de 20 pontos atua como um intermediário eficiente entre a munição FMJ e a Ponta Sintética, melhorando o dano crítico com custo moderado:
+
+2.1. MULTIPLICADOR DE HEADSHOT INTERMEDIÁRIO (x1,50) ✔
+     Esta munição oferece uma recompensa sólida para disparos na cabeça sem o custo exorbitante de 30 pontos:
+     — Aumenta o multiplicador de headshot de x1,35 para x1,50.
+     — Em fuzis com dano base de 25 (como exemplo), o dano na cabeça sobe de 33,75 (34 na prática) para 37,5 (38 na prática).
+     — Permite que uma combinação de 2 headshots + 1 tiro no peito reduza o número de tiros necessários para matar (Bullets-to-Kill / BTK) de 4 para 3 no curto alcance (em armas com dano base de 25, onde 38 + 38 + 25 = 101 de dano para 3 BTK).
+     — Garante que o TTK seja reduzido em confrontos reais onde o spray atinge tanto o tórax quanto a cabeça do oponente.
+
+2.2. PRESERVAÇÃO DA PENETRAÇÃO PADRÃO
+     Ao contrário de títulos de tiro tradicionais onde projéteis de ponta oca reduzem a penetração de armadura ou paredes, no REDSEC esta munição preserva a penetração de corpos (multiplicador colateral de x0,75) e varamento padrão.
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Dano Base no Corpo: Inalterado (mantém o valor nativo da arma)
+— Recuo Físico: Inalterado (comportamento de subida idêntico ao padrão)
+— Tempo de Entrada em ADS: Inalterado
+— Disparo sem Visada (Hip-fire): Neutro
+— Velocidade do Projétil: Inalterado
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Para jogadores que desejam reduzir o TTK na cabeça, mas não querem comprometer 30 pontos no sistema Pick 100 com a Ponta Sintética
+✔ Em combates de curto alcance, onde os multiplicadores ajudam a encerrar disputas rapidamente
+✔ Em armas de cadência média-alta que se beneficiam muito da mistura de tiros na cabeça e tronco
+
+✘ Não use se sua mira foca quase exclusivamente no peito ou pernas do oponente
+✘ Não recomendado se sua build necessita economizar cada ponto disponível (use FMJ Padrão de 5 pontos)
+
+
+5. COMPARATIVO RÁPIDO — FAMÍLIA MUNIÇÃO
+----------------------------------------
+   Acessório                       | Custo | Efeito Principal            | Benefício Prático      | Impacto no Recuo
+   --------------------------------|-------|-----------------------------|------------------------|------------------
+   Munição FMJ Padrão              |  5 pt | Baseline Balístico / Padrão | Economia no Pick 100   | Neutro
+   Munição Núcleo de Tungstênio    |  5 pt | ↑ Penetração (Colateral x0,95)| Vara barreiras leves | +5% Recuo Vert.
+   Munição Invólucro de Polímero   | 10 pt | ↑ Velocidade de Strafe (ADS)| Mais esquiva lateral   | Neutro
+   Munição de Ponta Oca            | 20 pt | ↑ Headshot de x1,35 para x1,50| Reduz BTK com headshot | Neutro
+   Munição Fragmentável            | 20 pt | ↑ Atraso de Regen. (+3,0s)  | Pressão tática longa   | Neutro
+   Munição Ponta Sintética         | 30 pt | ↑ Headshot de x1,35 para x1,75| TTK mínimo em headshot | Neutro

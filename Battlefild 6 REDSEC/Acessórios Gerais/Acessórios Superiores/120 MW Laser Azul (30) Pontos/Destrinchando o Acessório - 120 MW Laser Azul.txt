@@ -1,0 +1,65 @@
+120 MW LASER AZUL — (30) PONTOS
+===============================
+Pasta: Acessórios Gerais › Acessórios Superiores
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Projeta um feixe e ponto laser azul brilhante de extrema potência. Melhora
+significativamente a precisão ao mirar (ADS) em movimento e estabilidade."
+
+
+2. O QUE ELE FAZ DE FATO — ENGENHARIA DO ACESSÓRIO
+----------------------------------------------------
+O 120 MW Laser Azul é o acessório de trilho superior mais potente do jogo focado
+em estabilização e precisão em movimento:
+
+2.1. PRECISÃO EM MOVIMENTO MÁXIMA SOB ADS
+     A altíssima potência de 120 MW permite a máxima estabilização mecânica e visual
+     durante a mira em deslocamento:
+     — Reduz severamente a dispersão de projéteis ao andar lateralmente (strafe) em ADS.
+     — Aumenta drasticamente a estabilidade ociosa (redução de idle sway) durante a mira,
+       permitindo que a retícula fique praticamente imóvel mesmo em movimentação.
+     — Ideal para garantir headshots limpos durante trocas de tiros ativas a médias
+       e longas distâncias (30–60m+).
+
+2.2. RISCO DE VISIBILIDADE CRÍTICO ⚠️
+     A potência massiva de 120 MW gera um feixe azul espesso e brilhante no ar que
+     é visível para qualquer inimigo em um ângulo de até 180 graus à sua frente.
+     — Funciona quase como um indicador linear de onde você está mirando.
+     — Qualquer quina segurada revelará sua exata localização e intenção.
+     — Recomenda-se o controle manual rigoroso de desligamento (tecla "T") fora de combate.
+
+2.3. CUSTO PREMIUM (30 Pontos)
+     É o acessório mais caro do trilho superior, exigindo sacrifícios no sistema Pick 100
+     para ser equipado (geralmente obrigando o jogador a usar carregadores padrão ou bocais mais simples).
+
+
+3. O QUE NÃO MUDA AO EQUIPAR ESTE ACESSÓRIO
+---------------------------------------------
+— Tempo de Entrada em ADS: Sem alterações
+— Disparo sem Visada (Hip-fire): Neutro (não possui o bônus de dispersão sustentada do laser verde)
+— Recuo Vertical/Horizontal: Sem alterações
+
+
+4. QUANDO USAR — SITUAÇÕES COMPETITIVAS (REDSEC)
+--------------------------------------------------
+✔ Fuzis de Assalto e DMRs de alta precisão em combates de média/longa distância
+✔ Jogadores que utilizam muito a movimentação lateral agressiva durante miras ópticas
+✔ Duelos onde a precisão absoluta do primeiro tiro em movimento é o fator de vitória
+
+✘ Não use em builds de flanco furtivo (o feixe denuncia você imediatamente)
+✘ Não recomendado se o foco principal for o disparo sem mirar (hip-fire) de curta distância
+
+
+5. COMPARATIVO RÁPIDO — ACESSÓRIOS SUPERIORES (LAZERS)
+---------------------------------------------------------
+   Laser                         | Custo | Foco Estatístico      | Visível ao Inimigo | Feixe Projetado
+   ------------------------------|-------|-----------------------|--------------------|-----------------
+   Laser Vermelho                | 10 pt | Hip-fire (Básico)     | ✘ Não              | Inexistente (Invisível)
+   5 MW Laser Verde              | 10 pt | Hip-fire (Médio)      | ✔ Sim              | Muito Fraco
+   50 MW Laser Verde             | 20 pt | Hip-fire (Alto)       | ✔ Sim              | Moderado
+   50 MW Lazer Violeta           | 10 pt | ADS em Movimento (Méd)| ✘ Não              | Inexistente (Invisível)
+   50 MW Laser Azul              | 20 pt | ADS/Hip em Movimento  | ✔ Sim              | Moderado
+   120 MW Laser Azul             | 30 pt | ADS em Movimento (Alto)| ✔ Sim              | Muito Forte

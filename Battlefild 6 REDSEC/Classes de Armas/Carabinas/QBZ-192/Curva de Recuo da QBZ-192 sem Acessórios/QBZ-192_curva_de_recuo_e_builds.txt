@@ -1,0 +1,38 @@
+QBZ-192 — ANÁLISE DE CURVA DE RECUO E CONFIGURAÇÃO TÁTICA
+======================================================
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. COMPORTAMENTO DO RECUO SEM ACESSÓRIOS
+-----------------------------------------
+1.1. PADRÃO PREDOMINANTEMENTE VERTICAL COM BAIXO DESVIO LATERAL
+     — Apresenta recuo vertical de 0,8° por disparo, gerando um coice inicial pronunciado para cima.
+     — A variação horizontal é de apenas 23,5°, o que resulta em um padrão de recuo muito reto e estreito se comparado a outras carabinas.
+     — Devido à cadência de 771 RPM e baixo desvio lateral, a arma é extremamente previsível. O operador precisa apenas puxar a mira consistentemente para baixo para manter os disparos agrupados.
+
+1.2. CONCLUSÃO PRÁTICA
+     A QBZ-192 brilha no combate de média distância por conta de sua estabilidade horizontal. Embora tenha um coice vertical perceptível de 0,8°, a baixíssima variação horizontal de 23,5° torna seu padrão fácil de domesticar, sendo altamente letal quando controlada adequadamente.
+
+
+2. COMPARATIVO COM OUTRAS ARMAS DA CATEGORIA CARABINAS
+------------------------------------------------------
+     Arma    | Cadência | Recuo Vert. | Variação Horiz. | ADS     | Carregador
+     ---------|----------|-------------|-----------------|---------|------------
+     GRT-BC  | 750 RPM  | 0,7°        | 48,0°           | 200 ms  | 30
+     M433    | 800 RPM  | 0,72°       | 50,0°           | 190 ms  | 20
+     M4A1    | 780 RPM  | 0,68°       | 45,0°           | 200 ms  | 30
+     QBZ-192 | 771 RPM  | 0,8°        | 23,5°           | 200 ms  | 30
+
+
+3. BUILDS COMPETITIVAS
+-----------------------
+3.1. BUILD "BALÍSTICA DE LONGA DISTÂNCIA" (Foco em Alcance e Precisão)
+     • Cano: Cano 14.5 Comum Estendido — 15 pts
+     • Boca: Compensador Linear — 10 pts
+     • Carregador: Carregador Rápido de 30 Projéteis — 10 pts
+     — Objetivo: Elevar a velocidade do projétil para 805 m/s e reduzir a variação horizontal para insignificantes 18,0°. Oferece precisão cirúrgica a médias-longas distâncias com recarga ágil de ~2,100s.
+
+3.2. BUILD "CQC INFILTRATION" (Foco em Furtividade e Volume de Fogo)
+     • Boca: Supressor Padrão — 20 pts
+     • Carregador: Carregador de 36 Projéteis — 15 pts
+     — Objetivo: Manter o operador oculto no minimapa e no mundo, aumentando o carregador para 36 balas (suave perda de mobilidade para 58). Ideal para flanquear e sustentar tiroteios furtivos a curta distância.

@@ -1,0 +1,22 @@
+M2010 ESR — CANO LEVE DE 24" (20 PONTOS)
+================================================
+Pasta: Classes de Armas › Fuzil de Precição › M2010 ESR › Acessórios para  M2010 ESR › Acessórios especificos da M2010 ESR › Cano › Canos personalizado especificos para M2010 ESR › Cano Leve de 24 — (20) Pontos
+Última revisão: Patch 1.3.1.5 — 22/05/2026
+
+
+1. DESCRIÇÃO OFICIAL DO JOGO
+-----------------------------
+"Cano com design aliviado estriado de tamanho completo que melhora a velocidade de mira e a mobilidade sem comprometer o alcance."
+
+
+2. ENGENHARIA DO ACESSÓRIO E IMPACTO REAL
+------------------------------------------
+2.1. MOBILIDADE E ADS
+     — Tempo de ADS: 420 ms → 380 ms (-40 ms)
+     — Mobilidade: 40 → 43 (+3)
+     — Veloc. do Projétil: 850 m/s → 850 m/s (igual)
+
+
+3. ANÁLISE DE USO COMPETITIVO
+------------------------------
+✔ Altamente recomendado para estilos de jogo de franco-atirador ativo (quick scoping / agilidade).
