@@ -398,6 +398,51 @@ select option:hover {
     font-family: 'Space Mono', monospace;
 }
 
+/* Weapon Card Stats */
+.weapon-card-stats {
+    padding: 0 0.75rem 0.5rem;
+}
+
+.weapon-card-stat-row {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.25rem;
+}
+
+.weapon-card-stat-label {
+    font-size: 0.6rem;
+    color: #849495;
+    min-width: 32px;
+    text-transform: uppercase;
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 0.05em;
+}
+
+.weapon-card-stat-bar {
+    flex: 1;
+    height: 4px;
+    background-color: #3b494b;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.weapon-card-stat-fill {
+    height: 100%;
+    border-radius: 0;
+    background: linear-gradient(90deg, #00dbe9, #32ff00);
+    transition: width 0.5s ease;
+}
+
+.weapon-card-stat-val {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #e5e2e3;
+    min-width: 28px;
+    text-align: right;
+    font-family: 'Space Mono', monospace;
+}
+
 /* === REDSEC TACTICAL TERMINAL === */
 .weapon-detail {
     position: fixed;
@@ -1543,6 +1588,107 @@ select option:hover {
 
 .chat-stat-arrow.bad {
     color: #ff3333;
+}
+
+/* Rich Weapon Card in Chat */
+.rich-weapon-card {
+    display: flex;
+    gap: 1rem;
+    background: linear-gradient(135deg, #0A0A0B 0%, #1c1b1c 100%);
+    border: 1px solid #3b494b;
+    border-left: 3px solid #00dbe9;
+    padding: 0.75rem;
+    margin: 0.5rem 0;
+    align-items: flex-start;
+}
+
+.rich-weapon-img {
+    width: 140px;
+    height: 80px;
+    object-fit: contain;
+    background: rgba(0, 219, 233, 0.05);
+    border: 1px solid #3b494b;
+    padding: 0.25rem;
+    flex-shrink: 0;
+}
+
+.rich-weapon-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.rich-weapon-name {
+    font-family: 'Archivo Narrow', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #00dbe9;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.rich-weapon-class {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    color: #849495;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+}
+
+.rich-weapon-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.25rem 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.rich-stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.rich-stat-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    color: #849495;
+    text-transform: uppercase;
+}
+
+.rich-stat-val {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #e5e2e3;
+}
+
+.rich-excel-data {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.6rem;
+    color: #b9cacb;
+    padding: 0.35rem 0.5rem;
+    background: rgba(0, 219, 233, 0.05);
+    border: 1px solid rgba(0, 219, 233, 0.2);
+    margin-top: 0.25rem;
+}
+
+.rich-excel-label {
+    color: #00dbe9;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .rich-weapon-card {
+        flex-direction: column;
+    }
+    .rich-weapon-img {
+        width: 100%;
+        height: 100px;
+    }
+    .rich-weapon-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .typing-indicator {

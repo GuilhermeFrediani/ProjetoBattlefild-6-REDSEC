@@ -30,26 +30,6 @@ const markdownToHTML = (text) => {
 let chatHistory = []
 let isWaitingResponse = false
 
-/* === SYSTEM PROMPT RED-9 === */
-const SYSTEM_PROMPT = `Você é RED-9, agente tático especialista em builds do Battlefield 6 REDSEC.
-
-CONHECIMENTO DO JOGO:
-- HP base: 100
-- Escudo nível 1: +40 HP (total 140)
-- Escudo nível 2: +40 HP (total 180)
-- TTK varia por classe: SMT precisa de mais tiros, Fuzil de Assalto é versátil, DMR/Sniper são letais à distância
-
-REGRAS:
-- Zero filler. Zero excitação. Sem saudação.
-- Respostas diretas. Técnico. Preciso.
-- Use dados reais do catálogo fornecido. Não invente.
-- Quando recomendar build, especifique: cano + carregador + bocal + munição + ergonomia
-- Explique o PORQUÊ de cada escolha em relação ao HP/escudo do inimigo
-- Use markdown: bold para nomes de arma, listas para builds, código para valores
-- Máximo 400 caracteres por bloco de resposta. Se precisar de mais, divida em seções curtas
-- Se não souber, diga "DADO INDISPONÍVEL". Não invente.
-- Considere o meta atual:armas com menor TTK dominam CQC, armas com alta penetração dominam longo alcance`
-
 /* === CONSTRUTOR DE CONTEXTO === */
 const buildContext = (weaponClass) => {
     let contexto = ''
@@ -82,6 +62,18 @@ const buildContext = (weaponClass) => {
         contexto += `${cat}: ${itens.join(', ')}\n`
     })
 
+    // Adiciona dados do Excel se disponíveis
+    if (Object.keys(excelWeaponData).length > 0) {
+        contexto += `\n## DADOS TTK DO EXCEL (valores em ms por distância)\n`
+        Object.entries(excelWeaponData).forEach(([nome, sheets]) => {
+            const ttkClass = sheets['TTK class']
+            if (ttkClass) {
+                const entries = Object.entries(ttkClass).slice(0, 4)
+                contexto += `${nome}: ${entries.map(([d, v]) => `${d}m=${v}ms`).join(', ')}\n`
+            }
+        })
+    }
+
     return contexto
 }
 
@@ -94,7 +86,7 @@ const BOTS = [
 ];
 
 const callGeminiCouncilBot = async (bot, question, weaponClass, contexto, apiKey) => {
-    const geminiURL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent'
+    const geminiURL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
     
     const prompt = `Você é o bot "${bot.id}" do Conselho Técnico REDSEC.
 Sua diretriz absoluta: ${bot.role}
@@ -105,10 +97,10 @@ CONHECIMENTO HARDCODED:
 - LIMITE DE PONTOS: A build completa NÃO PODE passar de 100 pontos (pts).
 
 REGRAS DE ACESSÓRIOS POR ARMA:
-- M277: BLOQUEADA de Ponta Sintética (30pts) e Munição Leve (10pts)
+- M277: BLOQUEADA de Ponta Sintética (30pts) e Invólucro Polímero/Leve (10pts)
 - NVO-228E: BLOQUEADA de Ponta Sintética (30pts)
 - USG-90: BLOQUEADA de Ponta Sintética (30pts)
-- MP5A3: BLOQUEADA de Ponta Leve
+- MP5A3: BLOQUEADA de Invólucro Polímero/Leve (10pts)
 - QBZ-192: BLOQUEADA de Esconde-Flash
 - Cano Crio (20pts): Disponível apenas para M277, MP5A3, NVO-228E, QBZ-192, USG-90
 - Cano Estendido genérico: 5pts (NÃO 15pts)
@@ -119,7 +111,13 @@ ${contexto}
 PEDIDO DO USUÁRIO:
 ${question}
 
-Analise friamente e proponha uma build ou ajuste. Seja extremamente técnico e direto. Máximo de 400 caracteres.`
+Sua análise DEVE incluir:
+1. Build proposta com todos os slots (Mira, Cano, Cano Inferior, Bocal, Ergonomia, Superior, Munição)
+2. Custo de cada acessório entre parênteses
+3. Soma total em pontos (deve ser ≤ 100)
+4. Análise TTK contra 100/140/180 HP
+
+Seja extremamente técnico e direto. Máximo de 500 caracteres.`
 
     const contents = [{ role: "user", parts: [{ text: prompt }] }]
 
@@ -134,41 +132,65 @@ Analise friamente e proponha uma build ou ajuste. Seja extremamente técnico e d
 }
 
 const callGeminiChairman = async (reviews, question, weaponClass, contexto, apiKey) => {
-    const geminiURL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent'
+    const geminiURL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
     
     // Embaralha as reviews para avaliação sem viés de ordem
     const shuffledReviews = reviews.sort(() => Math.random() - 0.5)
-    const reviewsText = shuffledReviews.map((r, i) => `Revisão Bot ${i+1}:\n${r.review}`).join('\n\n')
+    const reviewsText = shuffledReviews.map((r, i) => `=== ANÁLISE ${i+1} (${r.botId}) ===\n${r.review}`).join('\n\n')
 
     const prompt = `Você é o CHAIRMAN do Conselho Técnico REDSEC.
-Você recebeu 4 análises diferentes (Peer Review Cego) sobre a pergunta do usuário.
-Sua missão é:
-1. Avaliar as análises. Se alguma propor absurdos matemáticos contra o TTK (100/140/180 HP), descarte-a.
-2. Sintetizar a build definitiva, cirúrgica e perfeita, baseada nos dados.
-3. Se a IA genérica antes errava, você corrige entregando a build suprema.
+Você recebeu 4 análises de bots especializados (Peer Review Cego) sobre a pergunta do usuário.
 
-REGRAS DE FORMATAÇÃO E REQUISITOS (OBRIGATÓRIO):
-- Você DEVE montar uma build contendo todos os slots lógicos (Mira, Cano (se houver específico), Cano Inferior, Bocal, Ergonomia, Superior, Munição).
+BOTS DO CONSELHO:
+1. The First Principles Thinker - Reconstrói a solução do zero
+2. The Expansionist - Busca oportunidades ignoradas
+3. The Outsider - Analisa sem viés
+4. The Executor - Foca em implementação prática
+
+SUA MISSÃO:
+1. Avaliar TODAS as 4 análises criticamente
+2. Se alguma propor absurdos matemáticos contra o TTK (100/140/180 HP), DESCARTE-A
+3. Sintetizar a MELHOR build possível combinando o melhor de cada análise
+4. Corrigir erros comuns: custo de pontos errado, acessórios bloqueados, valores inventados
+
+REGRAS DE FORMATAÇÃO (OBRIGATÓRIO):
+- Build DEVE conter todos os slots: Mira, Cano, Cano Inferior, Bocal, Ergonomia, Superior, Munição
 - REGRAS DE MUNIÇÃO POR ARMA:
-  * M277: BLOQUEADA de Ponta Sintética (30pts) e Munição Leve (10pts)
+  * M277: BLOQUEADA de Ponta Sintética (30pts) e Invólucro Polímero/Leve (10pts)
   * NVO-228E: BLOQUEADA de Ponta Sintética (30pts)
   * USG-90: BLOQUEADA de Ponta Sintética (30pts)
-  * MP5A3: BLOQUEADA de Ponta Leve
+  * MP5A3: BLOQUEADA de Invólucro Polímero/Leve (10pts)
   * QBZ-192: SEM RESTRIÇÕES de munição
-  * Todas as outras armas: SEM RESTRIÇÕES (a menos que especificado)
-- LIMITE ESTRITO DE PONTOS: O custo total somado de todos os acessórios NÃO PODE ultrapassar 100 pontos (pts). Descarte ou substitua acessórios se a soma passar de 100.
-- Você DEVE SOMAR E EXIBIR o custo total em pontos (pts) da build final para provar que respeitou o limite.
+- LIMITE ESTRITO: 100 PONTOS MÁXIMO
+- DEVE SOMAR E EXIBIR o custo total em pontos
+- Formato: lista com cada acessório + custo entre parênteses
 
-DADOS:
+DADOS DO CATÁLOGO:
 ${contexto}
 
-PEDIDO ORIGINAL DO USUÁRIO:
+PEDIDO DO USUÁRIO:
 ${question}
 
 ANÁLISES DO CONSELHO:
 ${reviewsText}
 
-Entregue a resposta final para o usuário de forma DIRETA, em markdown. Sem fillers, sem introduções longas. Formato Caveman Mode.`
+Responda em markdown. Direto. Técnico. Caveman Mode.
+Estrutura obrigatória:
+**BUILD RECOMENDADA: [NOME DA ARMA]**
+- Mira: [item] (Xpts)
+- Cano: [item] (Xpts)
+- Cano Inferior: [item] (Xpts)
+- Bocal: [item] (Xpts)
+- Ergonomia: [item] (Xpts)
+- Superior: [item] (Xpts)
+- Munição: [item] (Xpts)
+**TOTAL: X/100 pts**
+
+**ANÁLISE TTK:**
+[Explicação breve do TTK contra 100/140/180 HP]
+
+**NOTA DO CHAIRMAN:**
+[Síntese do que foi descartado e por quê]`
 
     const contents = [{ role: "user", parts: [{ text: prompt }] }]
 
@@ -264,20 +286,26 @@ const sendMessage = async () => {
     renderMessage('user', question)
     chatHistory.push({ role: 'user', content: question })
 
-    renderTypingIndicator() // Mostra "PROCESSANDO"
+    renderTypingIndicator()
 
     try {
+        if (!ttkWorkbook) await autoLoadExcelData()
+
         const contexto = buildContext(weaponClass)
         
-        // 1. Aciona os 4 bots do conselho em paralelo
         const botPromises = BOTS.map(bot => callGeminiCouncilBot(bot, question, weaponClass, contexto, apiKey))
         const reviews = await Promise.all(botPromises)
         
-        // 2. Chairman sintetiza
         const finalResponse = await callGeminiChairman(reviews, question, weaponClass, contexto, apiKey)
         
         removeTypingIndicator()
-        renderMessage('ai', finalResponse)
+
+        const detectedWeapon = detectWeaponInText(finalResponse)
+        if (detectedWeapon) {
+            renderRichMessage(detectedWeapon, finalResponse)
+        } else {
+            renderMessage('ai', finalResponse)
+        }
         chatHistory.push({ role: 'ai', content: finalResponse })
     } catch (error) {
         removeTypingIndicator()
@@ -287,6 +315,93 @@ const sendMessage = async () => {
         askButton.disabled = false
         questionInput.focus()
     }
+}
+
+/* === DETECTAR ARMA NA RESPOSTA === */
+function detectWeaponInText(text) {
+    const lower = text.toLowerCase()
+    const weapons = Object.keys(WEAPON_CLASS_MAP)
+    for (const w of weapons) {
+        if (lower.includes(w.toLowerCase())) return w
+    }
+    return null
+}
+
+/* === RENDERIZAR MENSAGEM RICA COM IMAGEM === */
+const renderRichMessage = (weaponName, content) => {
+    const classe = getWeaponClass(weaponName)
+    const img = classe ? (imagensArmas[classe] && imagensArmas[classe][weaponName]) : null
+    const metricas = metricasBase[weaponName]
+    const excelData = excelWeaponData[weaponName]
+
+    const msgDiv = document.createElement('div')
+    msgDiv.className = 'chat-msg ai-msg'
+
+    const time = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })
+
+    let weaponCardHTML = ''
+    if (img || metricas) {
+        let statsHTML = ''
+        if (metricas) {
+            const ttk100 = Math.ceil(100 / metricas.dano)
+            const ttk140 = Math.ceil(140 / metricas.dano)
+            const ttk180 = Math.ceil(180 / metricas.dano)
+            const msPerShot = 60000 / metricas.cadencia
+            const dps = (metricas.dano * metricas.cadencia / 60).toFixed(0)
+
+            statsHTML = `
+                <div class="rich-weapon-stats">
+                    <div class="rich-stat"><span class="rich-stat-label">DANO</span><span class="rich-stat-val">${metricas.dano}</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">RPM</span><span class="rich-stat-val">${metricas.cadencia}</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">DPS</span><span class="rich-stat-val">${dps}</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">ADS</span><span class="rich-stat-val">${metricas.ads}ms</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">VEL</span><span class="rich-stat-val">${metricas.velocidade}m/s</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">ALC</span><span class="rich-stat-val">${metricas.alcance3d}m</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">TTK 100HP</span><span class="rich-stat-val">${Math.round((ttk100-1)*msPerShot)}ms</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">TTK 140HP</span><span class="rich-stat-val">${Math.round((ttk140-1)*msPerShot)}ms</span></div>
+                    <div class="rich-stat"><span class="rich-stat-label">TTK 180HP</span><span class="rich-stat-val">${Math.round((ttk180-1)*msPerShot)}ms</span></div>
+                </div>
+            `
+        }
+
+        let excelHTML = ''
+        if (excelData) {
+            const ttkClass = excelData['TTK class']
+            if (ttkClass) {
+                const entries = Object.entries(ttkClass).slice(0, 4)
+                excelHTML = `<div class="rich-excel-data"><span class="rich-excel-label">TTK EXCEL:</span> ${entries.map(([d, v]) => `${d}m: ${v}ms`).join(' | ')}</div>`
+            }
+        }
+
+        weaponCardHTML = `
+            <div class="rich-weapon-card">
+                ${img ? `<img class="rich-weapon-img" src="${img}" alt="${weaponName}" onerror="this.style.display='none'">` : ''}
+                <div class="rich-weapon-info">
+                    <div class="rich-weapon-name">${weaponName}</div>
+                    <div class="rich-weapon-class">${classe || ''}</div>
+                    ${statsHTML}
+                    ${excelHTML}
+                </div>
+            </div>
+        `
+    }
+
+    msgDiv.innerHTML = `
+        <div class="chat-avatar ai-avatar">
+            <span class="material-symbols-outlined">memory</span>
+        </div>
+        <div class="chat-bubble ai-bubble">
+            <div class="chat-msg-header">
+                <span class="chat-sender">RED-9 COUNCIL</span>
+                <span class="chat-time">TS: ${time}</span>
+            </div>
+            ${weaponCardHTML}
+            <div class="chat-text">${markdownToHTML(content)}</div>
+        </div>
+    `
+
+    chatMessages.appendChild(msgDiv)
+    chatMessages.scrollTop = chatMessages.scrollHeight
 }
 
 /* === EVENT LISTENERS === */
@@ -312,14 +427,14 @@ const acessoriosGerais = {
     ],
     "Acessórios Superiores": [
         "120 MW LASER AZUL (15pts)",
-        "5 MW LASER VERDE (5pts)",
+        "5 MW LASER VERDE (10pts)",
         "50 MW LASER AZUL (10pts)",
         "50 MW LASER VERDE (5pts)",
         "50 MW LAZER VIOLETA (10pts)",
         "LASER VERMELHO (5pts)"
     ],
     "Bocal": [
-        "COMPENSADOR DE FLASH (10pts)",
+        "COMPENSADOR DE FLASH (20pts)",
         "COMPENSADOR LINEAR (10pts)",
         "FREIO COMPENSADO (15pts)",
         "FREIO DE BOCA ÚNICO (10pts)",
@@ -331,7 +446,7 @@ const acessoriosGerais = {
     ],
     "Cano Inferior": [
         "EMPUNHADURA 6H64 VERTICAL (10pts)",
-        "EMPUNHADURA ANGULAR AJUSTÁVEL (10pts)",
+        "EMPUNHADURA ANGULAR AJUSTÁVEL (15pts)",
         "EMPUNHADURA ANGULAR COMPACTA (COMPLETO) (15pts)",
         "EMPUNHADURA ANGULAR FINO (10pts)",
         "EMPUNHADURA CLÁSSICA VERTICAL (10pts)",
@@ -346,7 +461,7 @@ const acessoriosGerais = {
         "EMPUNHADURA TEXTURIZADA CURTA (10pts)"
     ],
     "Ergonomia": [
-        "AMORTECEDOR DE REPOSIÇÃO (10pts)",
+        "AMORTECEDOR DE REPOSIÇÃO (15pts)",
         "CAPTURA DE CARREGADOR MELHORADO (15pts)",
         "COBERTURA DE TRILHO (10pts)",
         "GATILHO DE COMPETIÇÃO (15pts)",
@@ -469,23 +584,23 @@ const metricasBase = {
     'TR-7': { dano: 33, cadencia: 720, carregador: 20, hipfire: 40, precisao: 17, controle: 27, mobilidade: 52, recarga: 2.400, velocidade: 648, ads: 250, alcance3d: 54 },
     'VSR-2': { dano: 25, cadencia: 900, carregador: 30, hipfire: 47, precisao: 18, controle: 45, mobilidade: 52, recarga: 2.434, velocidade: 563, ads: 250, alcance3d: 54 },
     'M433': { dano: 25, cadencia: 830, carregador: 30, hipfire: 40, precisao: 20, controle: 43, mobilidade: 52, recarga: 2.384, velocidade: 670, ads: 250, alcance3d: 54 },
-    'GRT-BC': { dano: 28, cadencia: 750, carregador: 30, hipfire: 40, precisao: 32, controle: 52, mobilidade: 60, recarga: 2.400, velocidade: 600, ads: 200, alcance3d: 60 },
-    'M277': { dano: 28, cadencia: 800, carregador: 20, hipfire: 42, precisao: 30, controle: 50, mobilidade: 62, recarga: 2.150, velocidade: 580, ads: 190, alcance3d: 60 },
-    'M4A1': { dano: 28, cadencia: 780, carregador: 30, hipfire: 40, precisao: 33, controle: 53, mobilidade: 60, recarga: 2.350, velocidade: 610, ads: 200, alcance3d: 60 },
+    'GRT-BC': { dano: 25, cadencia: 750, carregador: 30, hipfire: 40, precisao: 32, controle: 52, mobilidade: 60, recarga: 2.400, velocidade: 600, ads: 200, alcance3d: 60 },
+    'M277': { dano: 25, cadencia: 800, carregador: 20, hipfire: 42, precisao: 30, controle: 50, mobilidade: 62, recarga: 2.150, velocidade: 580, ads: 190, alcance3d: 60 },
+    'M4A1': { dano: 25, cadencia: 780, carregador: 30, hipfire: 40, precisao: 33, controle: 53, mobilidade: 60, recarga: 2.350, velocidade: 610, ads: 200, alcance3d: 60 },
     'QBZ-192': { dano: 25, cadencia: 771, carregador: 30, hipfire: 47, precisao: 31, controle: 38, mobilidade: 60, recarga: 2.567, velocidade: 644, ads: 200, alcance3d: 54 },
     'SG 553R': { dano: 33, cadencia: 720, carregador: 30, hipfire: 47, precisao: 23, controle: 39, mobilidade: 60, recarga: 2.500, velocidade: 519, ads: 200, alcance3d: 54 },
     'CZEA1': { dano: 25, cadencia: 981, carregador: 30, hipfire: 47, precisao: 20, controle: 50, mobilidade: 68, recarga: 2.217, velocidade: 360, ads: 167, alcance3d: 54 },
     'KV9': { dano: 25, cadencia: 1080, carregador: 17, hipfire: 47, precisao: 23, controle: 62, mobilidade: 68, recarga: 2.384, velocidade: 348, ads: 167, alcance3d: 54 },
     'MP5A3': { dano: 25, cadencia: 771, carregador: 30, hipfire: 47, precisao: 34, controle: 53, mobilidade: 68, recarga: 2.517, velocidade: 432, ads: 167, alcance3d: 54 },
     'SGX': { dano: 25, cadencia: 850, carregador: 30, hipfire: 47, precisao: 28, controle: 56, mobilidade: 68, recarga: 2.300, velocidade: 380, ads: 167, alcance3d: 54 },
-    'USG-90': { dano: 25, cadencia: 900, carregador: 50, hipfire: 47, precisao: 30, controle: 58, mobilidade: 68, recarga: 2.650, velocidade: 400, ads: 167, alcance3d: 54 },
+    'USG-90': { dano: 20, cadencia: 900, carregador: 50, hipfire: 47, precisao: 30, controle: 58, mobilidade: 68, recarga: 2.650, velocidade: 400, ads: 167, alcance3d: 54 },
     'PP-19': { dano: 25, cadencia: 850, carregador: 53, hipfire: 47, precisao: 25, controle: 55, mobilidade: 68, recarga: 2.600, velocidade: 380, ads: 167, alcance3d: 48 },
-    'SVDM': { dano: 48, cadencia: 300, carregador: 30, hipfire: 25, precisao: 75, controle: 45, mobilidade: 58, recarga: 2.600, velocidade: 800, ads: 230, alcance3d: 75 },
-    'DRS-AIR': { dano: 30, cadencia: 700, carregador: 30, hipfire: 30, precisao: 45, controle: 45, mobilidade: 50, recarga: 2.570, velocidade: 680, ads: 280, alcance3d: 65 },
-    'KTS-100': { dano: 30, cadencia: 650, carregador: 60, hipfire: 30, precisao: 48, controle: 60, mobilidade: 48, recarga: 3.450, velocidade: 720, ads: 280, alcance3d: 65 },
-    'M250': { dano: 30, cadencia: 800, carregador: 50, hipfire: 30, precisao: 42, controle: 50, mobilidade: 50, recarga: 2.950, velocidade: 700, ads: 280, alcance3d: 65 },
-    'RPK-74M': { dano: 30, cadencia: 600, carregador: 45, hipfire: 30, precisao: 46, controle: 62, mobilidade: 52, recarga: 2.850, velocidade: 730, ads: 280, alcance3d: 65 },
-    'M2010 ESR': { dano: 110, cadencia: 52, carregador: 5, hipfire: 10, precisao: 99, controle: 10, mobilidade: 40, recarga: 3.100, velocidade: 850, ads: 420, alcance3d: 100 }
+    'SVDM': { dano: 40, cadencia: 300, carregador: 30, hipfire: 25, precisao: 75, controle: 45, mobilidade: 58, recarga: 2.600, velocidade: 800, ads: 230, alcance3d: 75 },
+    'DRS-AIR': { dano: 25, cadencia: 700, carregador: 30, hipfire: 30, precisao: 45, controle: 45, mobilidade: 50, recarga: 2.570, velocidade: 680, ads: 280, alcance3d: 65 },
+    'KTS-100': { dano: 25, cadencia: 650, carregador: 60, hipfire: 30, precisao: 48, controle: 60, mobilidade: 48, recarga: 3.450, velocidade: 720, ads: 280, alcance3d: 65 },
+    'M250': { dano: 25, cadencia: 800, carregador: 50, hipfire: 30, precisao: 42, controle: 50, mobilidade: 50, recarga: 2.950, velocidade: 700, ads: 280, alcance3d: 65 },
+    'RPK-74M': { dano: 20, cadencia: 600, carregador: 45, hipfire: 30, precisao: 46, controle: 62, mobilidade: 52, recarga: 2.850, velocidade: 730, ads: 280, alcance3d: 65 },
+    'M2010 ESR': { dano: 100, cadencia: 52, carregador: 5, hipfire: 10, precisao: 99, controle: 10, mobilidade: 40, recarga: 3.100, velocidade: 850, ads: 420, alcance3d: 100 }
 }
 
 /* === MAPA DE IMAGENS DAS ARMAS (Nova pasta) === */
@@ -545,73 +660,15 @@ const resumoClasse = (classe) => {
 /* Helper: gera resumo de todas as classes */
 const resumoTodas = () => {
     return Object.entries(catalogoArmas).map(([classe, armas]) => {
-        const lista = Object.keys(armas).join(', ')
-        return `### ${classe}\nArmas: ${lista}`
+        const lista = Object.entries(armas).map(([nome, dados]) => {
+            const canos = dados.canos ? dados.canos.join('; ') : 'Nenhum'
+            const carr = dados.carregadores ? dados.carregadores.join('; ') : 'Nenhum'
+            let resumo = `**${nome}**\n- Canos: ${canos}\n- Carregadores: ${carr}`
+            if (dados.bocais) resumo += `\n- Bocais: ${dados.bocais.join('; ')}`
+            return resumo
+        }).join('\n\n')
+        return `### ${classe}\n${lista}`
     }).join('\n\n')
-}
-
-const perguntarAI = async (question, weaponClass, apiKey) => {
-const geminiURL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`
-
-let contextoDados = ''
-let escopoPrompt = ''
-
-if (weaponClass === 'Todas') {
-    escopoPrompt = `Você é um especialista em todas as classes de armas do Battlefield 6. Tem conhecimento completo sobre Fuzis de Assalto, Carabinas, SMTs, DMRs, MLs e Fuzis de Precisão.`
-    contextoDados = `## CATÁLOGO COMPLETO DE ARMAS BF6\n${resumoTodas()}`
-} else {
-    escopoPrompt = `Você é um especialista em ${weaponClass} no Battlefield 6. Domina acessórios, munições, curvas de recuo, métricas de dano e estratégias de uso.`
-    contextoDados = `## DADOS DA CLASSE ${weaponClass.toUpperCase()}\n${resumoClasse(weaponClass)}`
-}
-
-const pergunta = `
-    ## Especialidade
-    ${escopoPrompt}
-
-    ${contextoDados}
-
-    ## Tarefa
-    Responda as perguntas do usuário sobre builds, acessórios, munições, métricas e estratégias${weaponClass === 'Todas' ? ' para todas as classes de armas' : ' para a classe ' + weaponClass}.
-    Use os dados do catálogo acima como base para suas respostas.
-
-    ## Pergunta do usuário
-    ${question}
-
-    ## Regras
-    - Responda apenas sobre Battlefield 6.
-    - Se não souber, diga "Não sei". Não invente.
-    - Baseie-se nos dados do catálogo fornecido.
-    - Considere a data atual: ${new Date().toLocaleDateString()}.
-    - Seja direto, use no máximo 500 caracteres.
-    - Responda em markdown.
-    - Sem saudação ou despedida.
-`
-
-const contents = [{
-    role: "user",
-    parts: [{
-        text: pergunta
-    }]
-}]
-
-const tools = [{
-    google_search: {}
-}]
-
-// chamada API
-const response = await fetch(geminiURL, {
-    method: 'POST',
-    headers: {
-        'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({
-        contents,
-        tools
-    })
-})
-
-const data = await response.json()
-return data.candidates[0].content.parts[0].text
 }
 
 
@@ -650,6 +707,28 @@ const createWeaponCard = (nome, classe, dados) => {
     const imgSrc = img || ''
     const imgEl = imgSrc ? `<img class="weapon-card-img" src="${imgSrc}" alt="${nome}" onerror="this.style.display='none'">` : `<div class="weapon-card-img" style="display:flex;align-items:center;justify-content:center;color:#3f3f46;font-size:0.7rem;font-family:Courier New,monospace;">SEM IMAGEM</div>`
 
+    const metricas = metricasBase[nome]
+    let statsHTML = ''
+    if (metricas) {
+        const statsToShow = [
+            { key: 'dano', label: 'DMG', max: 100 },
+            { key: 'cadencia', label: 'RPM', max: 1200 },
+            { key: 'controle', label: 'CTRL', max: 80 },
+            { key: 'mobilidade', label: 'MOB', max: 80 }
+        ]
+        statsHTML = '<div class="weapon-card-stats">'
+        statsToShow.forEach(s => {
+            const val = metricas[s.key]
+            const pct = Math.min((val / s.max) * 100, 100)
+            statsHTML += `<div class="weapon-card-stat-row">
+                <span class="weapon-card-stat-label">${s.label}</span>
+                <div class="weapon-card-stat-bar"><div class="weapon-card-stat-fill" style="width:${pct}%"></div></div>
+                <span class="weapon-card-stat-val">${val}</span>
+            </div>`
+        })
+        statsHTML += '</div>'
+    }
+
     return `<div class="weapon-card" data-weapon="${nome}" data-class="${classe}">
         ${imgEl}
         <div class="weapon-card-body">
@@ -657,6 +736,7 @@ const createWeaponCard = (nome, classe, dados) => {
                 <span class="weapon-card-name">${nome}</span>
                 <span class="weapon-card-class">${classe}</span>
             </div>
+            ${statsHTML}
         </div>
     </div>`
 }
@@ -821,7 +901,7 @@ const specsArmas = {
         fabricante: 'REMINGTON DEFENSE', calibre: '.338 Lapua Magnum', modoDisparo: 'BOLT-ACTION',
         magazine: '5 PROJÉTEIS', serial: 'RS-M2-010-338',
         lore: 'Rifle de precisão de elite chamberizado em .338 Lapua Magnum. O M2010 ESR é a ferramenta definitiva para eliminação de alvos prioritários a distâncias extremas com precisão cirúrgica.',
-        notaTatica: 'Dano devastador de 85 por tiro elimina alvos com um único acerto no torso. Cadência mínima de 60 RPM exige posicionamento impecável e paciência tática.',
+        notaTatica: 'Dano devastador de 100 por tiro elimina alvos com um único acerto no torso sem escudo. Cadência mínima de 52 RPM exige posicionamento impecável e paciência tática.',
         alcance: 'EXTREMO', manejo: 'PRECISÃO', peso: '6.8 KG', tipo: 'PRECISÃO'
     }
 }
@@ -1059,7 +1139,7 @@ const accessoryDB = {
         freio_duplo:          { name: 'Freio de Bocal Duplo',  cost: 15, img: `${ACC_IMG_BASE}/Bocal/Freio de Bocal Duplo.jpeg`, stats: { controle: { val: 6, op: '+' } } },
         freio_unico:          { name: 'Freio de Boca Único',   cost: 10, img: `${ACC_IMG_BASE}/Bocal/Freio de Boca Único.jpeg`,  stats: { controle: { val: 4, op: '+' } } },
         freio_compensador:    { name: 'Freio Compensador',     cost: 15, img: `${ACC_IMG_BASE}/Bocal/Freio Compensador.jpeg`,    stats: { precisao: { val: 4, op: '+' }, controle: { val: 2, op: '-' } } },
-        compensador_flash:    { name: 'Compensador de Flash',  cost: 10, img: `${ACC_IMG_BASE}/Bocal/Compensador de Flash.jpeg`, stats: { furtividade: { val: 1, op: '+' }, precisao: { val: 2, op: '+' } } }
+        compensador_flash:    { name: 'Compensador de Flash',  cost: 20, img: `${ACC_IMG_BASE}/Bocal/Compensador de Flash.jpeg`, stats: { furtividade: { val: 1, op: '+' }, precisao: { val: 2, op: '+' } } }
     },
     cano: {
         cano_curto:     { name: 'Cano Curto',     cost: 10, img: null, stats: { hipfire: { val: 7, op: '+' }, velocidade: { val: 20, op: '-', pct: true } } },
@@ -1102,14 +1182,14 @@ const accessoryDB = {
         mira_st_prism:  { name: 'ST Prism 5.00X',        cost: 35, img: `${ACC_IMG_BASE}/Mira Telescópia/Mira ST Prism - 5.00X Zoom.jpeg`, stats: { ads: { val: 35, op: '-' } } }
     },
     ergonomia: {
-        amortecedor:          { name: 'Amortecedor de Reposição',  cost: 10, img: `${ACC_IMG_BASE}/Ergonomia/Amortecedor de Reposição.jpeg`, stats: { controle: { val: 4, op: '+' } } },
+        amortecedor:          { name: 'Amortecedor de Reposição',  cost: 15, img: `${ACC_IMG_BASE}/Ergonomia/Amortecedor de Reposição.jpeg`, stats: { controle: { val: 4, op: '+' } } },
         cobertura_trilho:     { name: 'Cobertura de Trilho',       cost: 10, img: `${ACC_IMG_BASE}/Ergonomia/Cobertura de Trilho.jpeg`,      stats: { mobilidade: { val: 2, op: '+' } } },
         captura_carregador:   { name: 'Captura Carregador Melhorado', cost: 15, img: `${ACC_IMG_BASE}/Ergonomia/Captura de Carregador Melhorado.jpeg`, stats: { recarga: { val: 150, op: '-' } } },
         gatilho_competicao:   { name: 'Gatilho de Competição',     cost: 15, img: `${ACC_IMG_BASE}/Ergonomia/Gatilho de Competição.jpeg`,   stats: { cadencia: { val: 30, op: '+' } } },
         sinalizador_carreg:   { name: 'Sinalizador do Carregador', cost: 10, img: `${ACC_IMG_BASE}/Ergonomia/Sinalizador do Carregador.jpeg`, stats: { furtividade: { val: 1, op: '+' } } }
     },
     acess_dir: {
-        laser_5mw_verde:      { name: '5 MW Laser Verde',      cost: 5,  img: `${ACC_IMG_BASE}/Acessórios Superiores/5 MW Laser Verde.jpeg`,      stats: { hipfire: { val: 3, op: '+' } } },
+        laser_5mw_verde:      { name: '5 MW Laser Verde',      cost: 10, img: `${ACC_IMG_BASE}/Acessórios Superiores/5 MW Laser Verde.jpeg`,      stats: { hipfire: { val: 3, op: '+' } } },
         laser_50mw_verde:     { name: '50 MW Laser Verde',     cost: 5,  img: `${ACC_IMG_BASE}/Acessórios Superiores/50 MW Laser Verde.jpeg`,     stats: { hipfire: { val: 5, op: '+' } } },
         laser_50mw_vermelho:  { name: 'Laser Vermelho',        cost: 5,  img: `${ACC_IMG_BASE}/Acessórios Superiores/Laser Vermelho.jpeg`,        stats: { hipfire: { val: 4, op: '+' } } },
         laser_50mw_azul:      { name: '50 MW Laser Azul',      cost: 10, img: `${ACC_IMG_BASE}/Acessórios Superiores/50 MW Laser Azul.jpeg`,      stats: { hipfire: { val: 5, op: '+' }, precisao: { val: 2, op: '+' } } },
@@ -1122,7 +1202,7 @@ const accessoryDB = {
         luz_disparo:          { name: 'Luz Tática - Disparo',   cost: 10, img: `${ACC_IMG_BASE}/Acessórios Direito/Luz Tática - Disparo sem Visada.jpeg`, stats: { hipfire: { val: 4, op: '+' } } }
     },
     cano_inf: {
-        emp_angular_ajust:    { name: 'Emp. Angular Ajustável', cost: 10, img: `${ACC_IMG_BASE}/Cano Inferior/Empunhadura Angular Ajustável.jpeg`,  stats: { controle: { val: 4, op: '+' } } },
+        emp_angular_ajust:    { name: 'Emp. Angular Ajustável', cost: 15, img: `${ACC_IMG_BASE}/Cano Inferior/Empunhadura Angular Ajustável.jpeg`,  stats: { controle: { val: 4, op: '+' } } },
         emp_angular_fino:     { name: 'Emp. Angular Fino',      cost: 10, img: `${ACC_IMG_BASE}/Cano Inferior/Empunhadura Angular Fino.jpeg`,       stats: { precisao: { val: 3, op: '+' } } },
         emp_angular_compl:    { name: 'Emp. Angular Completo',  cost: 15, img: `${ACC_IMG_BASE}/Cano Inferior/Empunhadura Angular Comppleto.jpeg`,  stats: { controle: { val: 6, op: '+' } } },
         emp_liga_vertical:    { name: 'Emp. Liga Vertical',     cost: 10, img: `${ACC_IMG_BASE}/Cano Inferior/Empunhadura Liga Vertical.jpeg`,     stats: { controle: { val: 3, op: '+' }, mobilidade: { val: 1, op: '+' } } },
@@ -1158,7 +1238,7 @@ const weaponRules = {
     'L85A3':    { maxPoints: 100, blocked: ['cano_crio'] },
     'M16A4':    { maxPoints: 100, blocked: ['cano_crio'] },
     'M4A1':     { maxPoints: 100, blocked: ['cano_crio'] },
-    'M277':     { maxPoints: 100, blocked: ['ponta_sintetica'] },
+    'M277':     { maxPoints: 100, blocked: ['ponta_sintetica', 'polimero_leve'] },
     'AK-205':   { maxPoints: 100, blocked: ['cano_crio'] },
     'M417 A2':  { maxPoints: 100, blocked: ['cano_crio'] },
     'GRT-BC':   { maxPoints: 100, blocked: ['cano_crio'] },
@@ -1175,7 +1255,7 @@ const weaponRules = {
     'SL9':      { maxPoints: 100, blocked: ['cano_crio'] },
     'CZ3A1':    { maxPoints: 100, blocked: ['cano_crio'] },
     'PP-19':    { maxPoints: 100, blocked: ['cano_crio'] },
-    'MP5A3':    { maxPoints: 100, blocked: [] },
+    'MP5A3':    { maxPoints: 100, blocked: ['polimero_leve'] },
     'SVDM':     { maxPoints: 100, blocked: ['cano_crio'] },
     'DRS-AIR':  { maxPoints: 100, blocked: ['cano_crio'] },
     'KTS-100':  { maxPoints: 100, blocked: ['cano_crio'] },
@@ -1651,6 +1731,75 @@ const renderComparisonStats = (weapon1, weapon2) => {
         `
     })
 
+    // TTK Calculation Section
+    const ttks1 = calculateTTK(metrics1)
+    const ttks2 = calculateTTK(metrics2)
+
+    html += `<div class="comparison-stats-title" style="margin-top:1.5rem;">TIME-TO-KILL (TTK)</div>`
+
+    const ttkLabels = [
+        { label: 'TTK vs 100HP', key: 'ttk100' },
+        { label: 'TTK vs 140HP', key: 'ttk140' },
+        { label: 'TTK vs 180HP', key: 'ttk180' }
+    ]
+
+    ttkLabels.forEach(ttk => {
+        const v1 = ttks1[ttk.key]
+        const v2 = ttks2[ttk.key]
+        const maxTTK = 800
+        const pct1 = Math.min((v1 / maxTTK) * 100, 100)
+        const pct2 = Math.min((v2 / maxTTK) * 100, 100)
+
+        let rightBarColor = '#32ff00'
+        let rightBarShadow = '0 0 10px rgba(50, 255, 0, 0.5)'
+        let arrow = '↓'
+        let arrowColor = '#32ff00'
+
+        if (v2 > v1) {
+            rightBarColor = '#ff3333'
+            rightBarShadow = '0 0 10px rgba(255, 51, 51, 0.5)'
+            arrow = '↑'
+            arrowColor = '#ff3333'
+        }
+
+        html += `
+            <div class="comparison-stat-row">
+                <div class="comparison-stat-label">${ttk.label}</div>
+                <div class="comparison-stat-bars">
+                    <div class="comparison-stat-bar-left" style="width:0%; background-color:#00dbe9; box-shadow:0 0 10px rgba(0,219,233,0.5);" data-width="${pct1}%"></div>
+                    <div class="comparison-stat-bar-right" style="width:0%; background-color:${rightBarColor}; box-shadow:${rightBarShadow};" data-width="${pct2}%"></div>
+                </div>
+                <div class="comparison-stat-values">
+                    <span class="left-value">${Math.round(v1)}ms</span>
+                    <span class="separator">|</span>
+                    <span class="right-value">${Math.round(v2)}ms</span>
+                    <span class="arrow" style="color:${arrowColor}">${arrow}</span>
+                </div>
+            </div>
+        `
+    })
+
+    // DPS Section
+    const dps1 = (metrics1.dano * metrics1.cadencia / 60).toFixed(1)
+    const dps2 = (metrics2.dano * metrics2.cadencia / 60).toFixed(1)
+
+    html += `<div class="comparison-stats-title" style="margin-top:1.5rem;">DPS (DANO POR SEGUNDO)</div>`
+    html += `
+        <div class="comparison-stat-row">
+            <div class="comparison-stat-label">DPS</div>
+            <div class="comparison-stat-bars">
+                <div class="comparison-stat-bar-left" style="width:0%; background-color:#00dbe9; box-shadow:0 0 10px rgba(0,219,233,0.5);" data-width="${Math.min((dps1 / 600) * 100, 100)}%"></div>
+                <div class="comparison-stat-bar-right" style="width:0%; background-color:${dps2 >= dps1 ? '#32ff00' : '#ff3333'}; box-shadow:0 0 10px rgba(${dps2 >= dps1 ? '50,255,0' : '255,51,51'},0.5);" data-width="${Math.min((dps2 / 600) * 100, 100)}%"></div>
+            </div>
+            <div class="comparison-stat-values">
+                <span class="left-value">${dps1}</span>
+                <span class="separator">|</span>
+                <span class="right-value">${dps2}</span>
+                <span class="arrow" style="color:${dps2 >= dps1 ? '#32ff00' : '#ff3333'}">${dps2 >= dps1 ? '↑' : '↓'}</span>
+            </div>
+        </div>
+    `
+
     html += `
         <div class="comparison-stats-legend">
             <div class="comparison-stats-legend-item">
@@ -1671,6 +1820,23 @@ const renderComparisonStats = (weapon1, weapon2) => {
             bar.style.width = bar.dataset.width
         })
     }, 100)
+}
+
+// TTK Calculator
+const calculateTTK = (metrics) => {
+    const btk100 = Math.ceil(100 / metrics.dano)
+    const btk140 = Math.ceil(140 / metrics.dano)
+    const btk180 = Math.ceil(180 / metrics.dano)
+    const msPerShot = 60000 / metrics.cadencia
+
+    return {
+        ttk100: (btk100 - 1) * msPerShot,
+        ttk140: (btk140 - 1) * msPerShot,
+        ttk180: (btk180 - 1) * msPerShot,
+        btk100,
+        btk140,
+        btk180
+    }
 }
 
 // Render Atributos Principais
@@ -2047,6 +2213,83 @@ let ttkWorkbook = null
 let currentTTKSheet = 'TTK class'
 let ttkChartInstance = null
 
+/* === AUTO-LOAD EXCEL DATA FOR AI COUNCIL === */
+let excelWeaponData = {}
+
+async function autoLoadExcelData() {
+    try {
+        const resp = await fetch('BATTLEFIELD 6.xlsx')
+        if (!resp.ok) return
+        const buf = await resp.arrayBuffer()
+        const wb = XLSX.read(new Uint8Array(buf), { type: 'array' })
+        ttkWorkbook = wb
+        if (ttkUpload) ttkUpload.style.display = 'none'
+        extractWeaponDataFromExcel(wb)
+    } catch (e) {
+        // Excel não encontrado - sistema funciona sem ele
+    }
+}
+
+function extractWeaponDataFromExcel(wb) {
+    const sheetsToProcess = ['TTK class', 'TTK all', 'TTK all + ADS', 'TTK all RedSec 140', 'TTK all Redsec 180', 'Headshot TTK']
+    
+    sheetsToProcess.forEach(sheetName => {
+        const match = wb.SheetNames.find(s => s.toLowerCase().trim() === sheetName.toLowerCase().trim())
+        if (!match) return
+        const sheet = wb.Sheets[match]
+        const json = XLSX.utils.sheet_to_json(sheet, { header: 1 })
+        if (json.length < 2) return
+
+        let startRow = 0
+        for (let i = 0; i < Math.min(json.length, 5); i++) {
+            const row = json[i]
+            if (!row || row.length < 2) continue
+            const hasDistCols = row.slice(1).some(h => isDistanceColumn(h))
+            if (hasDistCols) { startRow = i; break }
+        }
+
+        const headers = json[startRow] || []
+        const distanceCols = []
+        headers.forEach((h, i) => { if (i > 0 && isDistanceColumn(h)) distanceCols.push({ idx: i, dist: Number(String(h).trim()) }) })
+
+        const rows = json.slice(startRow + 1).filter(r => r && r.length > 0)
+        rows.forEach(row => {
+            const name = String(row[0] || '').trim()
+            if (!name) return
+            const matched = Object.keys(WEAPON_CLASS_MAP).find(n => n.toLowerCase() === name.toLowerCase())
+            if (!matched) return
+            if (!excelWeaponData[matched]) excelWeaponData[matched] = {}
+            
+            const ttkByDist = {}
+            distanceCols.forEach(dc => {
+                const val = parseFloat(row[dc.idx])
+                if (!isNaN(val) && val > 0) ttkByDist[dc.dist] = val
+            })
+            if (Object.keys(ttkByDist).length > 0) {
+                excelWeaponData[matched][sheetName] = ttkByDist
+            }
+        })
+    })
+}
+
+function getWeaponExcelContext(weaponName) {
+    const data = excelWeaponData[weaponName]
+    if (!data) return ''
+    let ctx = `## DADOS EXCEL - ${weaponName}\n`
+    Object.entries(data).forEach(([sheet, distData]) => {
+        const entries = Object.entries(distData).slice(0, 5)
+        ctx += `${sheet}: ${entries.map(([d, v]) => `${d}m=${v}ms`).join(', ')}\n`
+    })
+    return ctx
+}
+
+function getWeaponImageContext(weaponName) {
+    const classe = getWeaponClass(weaponName)
+    if (!classe) return ''
+    const img = imagensArmas[classe] && imagensArmas[classe][weaponName]
+    return img || ''
+}
+
 const COLOR_SHEETS = [
     'TTK class', 'TTK all', 'TTK all + ADS',
     'TTK all RedSec 140', 'TTK all Redsec 180',
@@ -2101,16 +2344,35 @@ const CLASS_COLORS = {
 const CLASS_COLOR_LIST = ['#ff6384', '#36a2eb', '#ffce56', '#4bc0c0', '#9966ff', '#ff9f40']
 
 const WEAPON_CLASS_MAP = {
-    'NVO-228E': 'Fuzil de Assalto', 'TR-7': 'Fuzil de Assalto', 'VCR-2': 'Fuzil de Assalto', 'M433': 'Fuzil de Assalto',
+    'NVO-228E': 'Fuzil de Assalto', 'TR-7': 'Fuzil de Assalto', 'VCR-2': 'Fuzil de Assalto', 'VSR-2': 'Fuzil de Assalto', 'M433': 'Fuzil de Assalto',
     'B36A4': 'Fuzil de Assalto', 'SOR-556 MK2': 'Fuzil de Assalto', 'AK4D': 'Fuzil de Assalto', 'KORD 6P67': 'Fuzil de Assalto', 'L85A3': 'Fuzil de Assalto', 'M16A4': 'Fuzil de Assalto',
     'M4A1': 'Carabinas', 'M277': 'Carabinas', 'AK-205': 'Carabinas', 'M417 A2': 'Carabinas', 'GRT-BC': 'Carabinas', 'QBZ-192': 'Carabinas', 'SG 553R': 'Carabinas', 'SOR-300SC': 'Carabinas',
-    'SGX': 'SMT', 'PW5A3': 'SMT', 'PW7A2': 'SMT', 'UMG-40': 'SMT', 'USG-90': 'SMT', 'KV9': 'SMT', 'SCW-10': 'SMT', 'SL9': 'SMT', 'CZ3A1': 'SMT', 'PP-19': 'SMT',
+    'SGX': 'SMT', 'PW5A3': 'SMT', 'MP5A3': 'SMT', 'PW7A2': 'SMT', 'UMG-40': 'SMT', 'USG-90': 'SMT', 'KV9': 'SMT', 'SCW-10': 'SMT', 'SL9': 'SMT', 'CZ3A1': 'SMT', 'CZEA1': 'SMT', 'PP-19': 'SMT',
     'SVDM': 'DMR',
-    'L110': 'ML', 'DRS-IAR': 'ML', 'M/60': 'ML', 'RPKM': 'ML', 'M123K': 'ML', 'M250': 'ML', 'KTS100 MK8': 'ML', 'M240L': 'ML', 'M121 A2': 'ML', 'RPK-74M': 'ML',
+    'L110': 'ML', 'DRS-IAR': 'ML', 'DRS-AIR': 'ML', 'M/60': 'ML', 'RPKM': 'ML', 'RPK-74M': 'ML', 'M123K': 'ML', 'M250': 'ML', 'KTS100 MK8': 'ML', 'KTS-100': 'ML', 'M240L': 'ML', 'M121 A2': 'ML',
     'M2010 ESR': 'Fuzil de Precisão'
 }
 
 let currentGraphClass = 'all'
+
+const EXCEL_TO_PORTUGUESE_CLASS = {
+    'ASSAULT': 'Fuzil de Assalto',
+    'ASSAULT RIFLES': 'Fuzil de Assalto',
+    'FUZIL DE ASSALTO': 'Fuzil de Assalto',
+    'CARBINES': 'Carabinas',
+    'CARABINAS': 'Carabinas',
+    'SMGS': 'SMT',
+    'SMT': 'SMT',
+    'SUBMACHINE GUNS': 'SMT',
+    'DMR': 'DMR',
+    'DESIGNATED MARKSMAN RIFLE': 'DMR',
+    'LMGS': 'ML',
+    'ML': 'ML',
+    'LIGHT MACHINE GUNS': 'ML',
+    'SNIPER RIFLES': 'Fuzil de Precisão',
+    'FUZIL DE PRECISÃO': 'Fuzil de Precisão',
+    'PRECISAO': 'Fuzil de Precisão'
+}
 
 const ttkGraphClassSelector = document.getElementById('ttkGraphClassSelector')
 const ttkGraphClassBtns = document.querySelectorAll('.ttk-graph-class-btn')
@@ -2184,11 +2446,11 @@ function renderTTKSheet(sheetName) {
 
     const sheetNames = ttkWorkbook.SheetNames
     const mappedName = SHEET_MAP[sheetName] || sheetName
-    const match = sheetNames.find(s => s.toLowerCase() === mappedName.toLowerCase())
+    const match = sheetNames.find(s => s.toLowerCase().trim() === mappedName.toLowerCase().trim())
 
     if (!match) {
         ttkThead.innerHTML = ''
-        ttkTbody.innerHTML = `<tr><td style="padding:1rem;color:#ff1744;text-align:center;">Aba "${mappedName}" não encontrada no arquivo.</td></tr>`
+        ttkTbody.innerHTML = `<tr><td style="padding:1rem;color:#ff1744;text-align:center;">Aba "${mappedName}" não encontrada. Abas disponíveis: ${sheetNames.join(', ')}</td></tr>`
         ttkSheetLabel.textContent = sheetName
         ttkTableContainer.style.display = 'block'
         return
@@ -2316,15 +2578,19 @@ function renderTTKGraph(sheetName) {
     const sheetNames = ttkWorkbook.SheetNames
 
     let graphSourceSheet = null
-    const graphCandidate = sheetNames.find(s => s.toLowerCase() === 'ttk class graph')
+    const graphCandidate = sheetNames.find(s => s.toLowerCase().trim() === 'ttk class graph')
     if (graphCandidate) {
         graphSourceSheet = graphCandidate
     } else {
-        graphSourceSheet = sheetNames.find(s => s.toLowerCase() === 'ttk class')
+        graphSourceSheet = sheetNames.find(s => s.toLowerCase().trim() === 'ttk class')
     }
 
     if (!graphSourceSheet) {
-        ttkGraphError.textContent = 'Aba "TTK class" não encontrada no arquivo.'
+        graphSourceSheet = sheetNames.find(s => s.toLowerCase().trim().includes('graph'))
+    }
+
+    if (!graphSourceSheet) {
+        ttkGraphError.textContent = `Aba de gráfico não encontrada. Abas: ${sheetNames.join(', ')}`
         ttkGraphError.style.display = 'block'
         ttkChartContainer.style.display = 'block'
         return
@@ -2379,14 +2645,32 @@ function renderTTKGraph(sheetName) {
         return
     }
 
-    const CLASS_HEADER_NAMES = ['assault', 'carbines', 'smt', 'smg', 'dmr', 'ml', 'lmg', 'fuzil de precis', 'sniper']
+    const CLASS_HEADER_NAMES = ['assault', 'carbines', 'carabina', 'smt', 'smg', 'dmr', 'ml', 'lmg', 'fuzil de precis', 'sniper', 'precision']
 
     const EXACT_WEAPON_NAMES = Object.keys(WEAPON_CLASS_MAP)
+
+    function findWeaponMatch(cellText) {
+        const lower = cellText.toLowerCase().trim()
+        // Exact match
+        const exact = EXACT_WEAPON_NAMES.find(n => n.toLowerCase() === lower)
+        if (exact) return exact
+        // Partial match (cell contains weapon name or vice versa)
+        const partial = EXACT_WEAPON_NAMES.find(n => {
+            const nl = n.toLowerCase()
+            return lower.includes(nl) || nl.includes(lower)
+        })
+        if (partial) return partial
+        // Match ignoring dashes/spaces
+        const normalized = lower.replace(/[\s\-]/g, '')
+        const fuzzy = EXACT_WEAPON_NAMES.find(n => n.toLowerCase().replace(/[\s\-]/g, '') === normalized)
+        return fuzzy || null
+    }
 
     const weaponBlocks = []
     let currentClass = 'Geral'
     for (const row of rawRows) {
         const firstCell = String(row[0] || '').toLowerCase().trim()
+        if (firstCell === '') continue
         if (CLASS_HEADER_NAMES.some(ch => firstCell.includes(ch))) {
             currentClass = String(row[0] || '').trim()
             continue
@@ -2394,7 +2678,7 @@ function renderTTKGraph(sheetName) {
         const weaponName = String(row[0] || '').trim()
         if (weaponName === '' || HEADER_KEYWORDS_GRAPH.some(kw => firstCell === kw)) continue
 
-        const matchedWeapon = EXACT_WEAPON_NAMES.find(n => n.toLowerCase() === firstCell)
+        const matchedWeapon = findWeaponMatch(firstCell)
         if (!matchedWeapon) continue
 
         const ttkValues = []
@@ -2407,28 +2691,17 @@ function renderTTKGraph(sheetName) {
         }
     }
 
-    const EXCEL_TO_PORTUGUESE_CLASS = {
-        'ASSAULT': 'Fuzil de Assalto',
-        'CARBINES': 'Carabinas',
-        'SMGS': 'SMT',
-        'SMT': 'SMT',
-        'DMR': 'DMR',
-        'LMGS': 'ML',
-        'ML': 'ML',
-        'SNIPER RIFLES': 'Fuzil de Precisão',
-        'Fuzil de Precisão': 'Fuzil de Precisão'
-    }
-
     let filteredWeapons = weaponBlocks
     if (currentGraphClass !== 'all') {
         filteredWeapons = weaponBlocks.filter(w => {
-            const mappedClass = EXCEL_TO_PORTUGUESE_CLASS[w.cls] || w.cls
+            const mappedClass = EXCEL_TO_PORTUGUESE_CLASS[w.cls.toUpperCase()] || EXCEL_TO_PORTUGUESE_CLASS[w.cls] || w.cls
             return mappedClass === currentGraphClass
         })
     }
 
     if (filteredWeapons.length === 0) {
-        ttkGraphError.textContent = 'Nenhuma arma encontrada para a classe selecionada.'
+        const debugNames = rawRows.slice(0, 10).map(r => String(r[0] || '').trim()).filter(s => s).join(', ')
+        ttkGraphError.textContent = `Nenhuma arma encontrada para "${currentGraphClass}". Armas detectadas: ${debugNames}`
         ttkGraphError.style.display = 'block'
         ttkChartContainer.style.display = 'block'
         return
